@@ -1,0 +1,74 @@
+---
+layout: default
+---
+{%- assign c = site.data.contact -%}
+{%- assign lang = page.lang | default: 'en' -%}
+{%- assign L = site.data.i18n[lang] -%}
+{%- if lang == 'es' -%}
+  {%- assign office = c.office_es | default: c.office -%}
+  {%- assign hours = c.office_hours_es | default: c.office_hours -%}
+{%- else -%}
+  {%- assign office = c.office -%}
+  {%- assign hours = c.office_hours -%}
+{%- endif -%}
+<section class="ed-hero" aria-label="{{ page.title }}">
+  <div class="ed-hero__text">
+    <p class="ed-kicker">[ {{ L.kicker_home }} ]</p>
+    <h1 class="ed-hero__name">{{ site.first_name }}<br>{{ site.last_name }}</h1>
+    <p class="ed-hero__role">{{ page.role }}</p>
+    <p class="ed-hero__intro">{{ page.intro }}</p>
+    <p class="ed-hero__actions">
+      <a class="ed-button" href="{{ c.cv_url }}">{{ L.cv_button }} <span aria-hidden="true">&raquo;</span></a>
+      <a class="ed-button ed-button--quiet" href="#contact">{{ L.contact }} <span aria-hidden="true">&raquo;</span></a>
+    </p>
+  </div>
+  <figure class="ed-hero__figure">
+    <img class="ed-hero__ornament" src="{{ '/assets/img/decor/hopf-fibration.svg' | relative_url }}" alt="" aria-hidden="true">
+    <img class="ed-hero__photo" src="{{ '/assets/img/photos/profile.jpg' | relative_url }}" alt="{{ site.first_name }} {{ site.last_name }}" width="1000" height="750">
+  </figure>
+</section>
+
+<section class="ed-about" id="about">
+  <div class="ed-prose">
+    <p class="ed-kicker">[ {{ L.about }} ]</p>
+    {{ content }}
+  </div>
+  <aside class="ed-contact" id="contact" aria-label="{{ L.contact }}">
+    <p class="ed-kicker">[ {{ L.contact }} ]</p>
+    <dl>
+      <dt>{{ L.email }}</dt>
+      <dd><a href="mailto:{{ c.email }}">{{ c.email }}</a></dd>
+      <dt>{{ L.phone }}</dt>
+      <dd>{{ c.phone }}</dd>
+      <dt>{{ L.office }}</dt>
+      <dd>{{ office }}<br>{{ c.institution }}</dd>
+      <dt>{{ L.office_hours }}</dt>
+      <dd>{{ hours | join: '<br>' }}</dd>
+    </dl>
+    <p class="ed-kicker">[ {{ L.profiles }} ]</p>
+    <ul class="ed-links">
+      {%- for p in c.profiles %}
+      <li><a href="{{ p.url }}">{% if lang == 'es' and p.label_es %}{{ p.label_es }}{% else %}{{ p.label }}{% endif %}</a></li>
+      {%- endfor %}
+    </ul>
+  </aside>
+</section>
+
+<nav class="ed-cards" aria-label="{{ L.sections }}">
+  {%- for card in page.cards %}
+  <a class="ed-card" href="{{ card.url | relative_url }}">
+    <div class="ed-card__art"><img src="{{ card.image | prepend: '/assets/img/decor/' | relative_url }}" alt="" aria-hidden="true"></div>
+    <div class="ed-card__head">
+      <h2 class="ed-card__title">{{ card.title }}</h2>
+      <span class="ed-card__num">[0{{ forloop.index }}]</span>
+    </div>
+    <p class="ed-card__text">{{ card.text }}</p>
+  </a>
+  {%- endfor %}
+</nav>
+
+<section class="ed-section" id="news" aria-label="{{ L.news }}">
+  <p class="ed-kicker">[ {{ L.news }} ]</p>
+  {% include ed/news.liquid %}
+  <p class="ed-more"><a href="{{ page.news_url | relative_url }}">{{ L.all_news }} &raquo;</a></p>
+</section>

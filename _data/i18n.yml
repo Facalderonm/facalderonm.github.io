@@ -1,0 +1,125 @@
+# Interface strings of the site, in English (en) and Spanish (es).
+# Pages choose the set with their front matter "lang".
+en:
+  switch_label: ES
+  switch_title: Ver esta página en español
+  toggle_nav: Toggle navigation
+  kicker_home: Mathematics
+  about: About
+  contact: Contact
+  profiles: Profiles
+  news: News
+  all_news: All news
+  email: EMAIL
+  phone: PHONE
+  office: OFFICE
+  office_hours: OFFICE HOURS
+  cv_button: Curriculum vitae
+  open_pdf: Open the PDF
+  broken_note: >-
+    If any of the links listed here is broken, please <a href="/#contact">contact me</a> and I will send you the file.
+  at: At
+  joint_with: Joint with
+  with_word: With
+  and_word: and
+  virtual: Virtual
+  speaker: Speaker
+  number: "No."
+  journal: Journal
+  syllabus: Syllabus
+  website: Website
+  lectures: "Lectures:"
+  preprint: Preprint
+  sections: Sections
+  photos: Photos
+  talk_photo_alt: Fabio Calderón giving a talk
+  blackboard_alt: Blackboard with mathematical notes
+  diagrams_label: String diagrams from my talks
+  diagram_bialgebra: Bialgebra axiom
+  diagram_antipode: Antipode axiom
+  diagram_yang_baxter: Yang–Baxter equation
+  diagram_partial: Partial action
+  labels:
+    Document: Document
+    "Slides (defense)": "Slides (defense)"
+    Poster: Poster
+    Template: Template
+    Original: Original
+    "Document (Spanish)": "Document (Spanish)"
+    Advisor: Advisor
+    Co-Advisor: Co-Advisor
+  kinds:
+    Poster: Poster
+    Minicourse: Minicourse
+  material:
+    Slides: Slides
+    Notes: Notes
+    Abstract: Abstract
+    Poster: Poster
+    Talk: Video
+    "Talk + Slides": "Video + slides"
+  countries: {}
+
+es:
+  switch_label: EN
+  switch_title: View this page in English
+  toggle_nav: Abrir o cerrar el menú
+  kicker_home: Matemáticas
+  about: Perfil
+  contact: Contacto
+  profiles: Perfiles
+  news: Noticias
+  all_news: Todas las noticias
+  email: CORREO
+  phone: TELÉFONO
+  office: OFICINA
+  office_hours: HORARIO DE ATENCIÓN
+  cv_button: Hoja de vida
+  open_pdf: Abrir el PDF
+  broken_note: >-
+    Si algún enlace de esta página no funciona, <a href="/es/#contact">escríbame</a> y le envío el archivo.
+  at: En
+  joint_with: Con
+  with_word: Con
+  and_word: "y"
+  virtual: Virtual
+  speaker: Ponente
+  number: "N.º"
+  journal: Revista
+  syllabus: Programa
+  website: Sitio web
+  lectures: "Clases:"
+  preprint: Preprint
+  sections: Secciones
+  photos: Fotos
+  talk_photo_alt: Fabio Calderón durante una charla
+  blackboard_alt: Tablero con notas de matemáticas
+  diagrams_label: Diagramas de cuerdas de mis charlas
+  diagram_bialgebra: Axioma de biálgebra
+  diagram_antipode: Axioma de la antípoda
+  diagram_yang_baxter: Ecuación de Yang–Baxter
+  diagram_partial: Acción parcial
+  labels:
+    Document: Documento
+    "Slides (defense)": "Diapositivas (sustentación)"
+    Poster: Póster
+    Template: Plantilla
+    Original: Original
+    "Document (Spanish)": Documento
+    Advisor: Director
+    Co-Advisor: Codirector
+  kinds:
+    Poster: Póster
+    Minicourse: Minicurso
+  material:
+    Slides: Diapositivas
+    Notes: Notas
+    Abstract: Resumen
+    Poster: Póster
+    Talk: Video
+    "Talk + Slides": "Video y diapositivas"
+  countries:
+    USA: Estados Unidos
+    Canada: Canadá
+    Belgium: Bélgica
+    Romania: Rumania

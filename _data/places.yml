@@ -1,0 +1,63 @@
+# "Places where math has taken me": photo gallery of the old site (2026-12-08), in its order.
+# Institution names follow the style rules of Profesional/Eventos/AGENTS.md.
+- years: "2019"
+  name: Córdoba
+  image: 01-cordoba.jpg
+- years: "2019"
+  name: Universidad Nacional de Córdoba
+  image: 02-universidad-nacional-de-cordoba.jpg
+- years: "2019"
+  name: Universidad de Talca
+  image: 03-universidad-de-talca.jpg
+- years: "2021–2022"
+  name: Rice University
+  image: 04-rice-university.jpg
+- years: "2022"
+  name: St. Louis University
+  image: 05-st-louis-university.jpg
+- years: "2022"
+  name: Washington D.C.
+  image: 06-washington-dc.jpg
+- years: "2022"
+  name: Pontificia Universidad Javeriana
+  image: 07-pontificia-universidad-javeriana.jpg
+- years: "2022"
+  name: Universidad Técnica Federico Santa María
+  image: 08-universidad-tecnica-federico-santa-maria.jpg
+- years: "2022"
+  name: Universidad de Santiago de Chile
+  image: 09-universidad-de-santiago-de-chile.jpg
+- years: "2022"
+  name: Villa de Leyva
+  image: 10-villa-de-leyva.jpg
+- years: "2023"
+  name: Universidad Pedagógica y Tecnológica de Colombia
+  image: 11-universidad-pedagogica-y-tecnologica-de-colombia.jpg
+- years: "2023"
+  name: Universidad ECCI
+  image: 12-universidad-ecci.jpg
+- years: "2023"
+  name: Université libre de Bruxelles
+  image: 13-universite-libre-de-bruxelles.jpg
+- years: "2012–2023"
+  name: Universidad Nacional de Colombia (Bogotá)
+  image: 14-universidad-nacional-de-colombia.jpg
+- years: "2022, 2024"
+  name: Pontificia Universidad Católica de Chile
+  image: 15-pontificia-universidad-catolica-de-chile.jpg
+- years: "2024"
+  name: Universidad Tecnológica de Bolívar
+  image: 16-universidad-tecnologica-de-bolivar.jpg
+- years: "2024"
+  name: Universidad Nacional de La Plata
+  image: 17-universidad-nacional-de-la-plata.jpg
+- years: "2025"
+  name: Universidad Tecnológica de Pereira
+  image: 18-universidad-tecnologica-de-pereira.jpg
+- years: "2016, 2019, 2023–2025"
+  name: Universidad de los Andes
+  image: 19-universidad-de-los-andes.jpg
+- years: "2023, 2025–present"
+  years_es: "2023, 2025–presente"
+  name: Universidad Industrial de Santander
+  image: 20-universidad-industrial-de-santander.jpg

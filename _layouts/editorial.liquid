@@ -1,0 +1,19 @@
+---
+layout: default
+---
+<header class="ed-page-head">
+  <div>
+    <p class="ed-kicker">[ {{ page.kicker | default: page.title }} ]</p>
+    <h1 class="ed-page-title">{{ page.heading | default: page.title }}</h1>
+    {%- if page.lede %}
+    <p class="ed-lede">{{ page.lede }}</p>
+    {%- endif %}
+  </div>
+  {%- if page.ornament %}
+  <img class="ed-page-head__ornament" src="{{ page.ornament | prepend: '/assets/img/decor/' | relative_url }}" alt="" aria-hidden="true">
+  {%- endif %}
+</header>
+
+<article class="ed-article">
+  {{ content }}
+</article>

@@ -1,0 +1,22 @@
+---
+layout: editorial
+title: CV
+permalink: /es/cv/
+lang: es
+ref: cv
+nav: true
+nav_order: 5
+kicker: CV
+heading: Hoja de vida
+description: Hoja de vida de Fabio Alejandro Calderón Mateus (PDF).
+lede: >-
+  Mi hoja de vida académica, en PDF (en inglés). También está en CvLAC, el sistema nacional de Colombia.
+---
+{%- assign c = site.data.contact -%}
+<p>
+  <a class="ed-button" href="{{ c.cv_url }}">{{ site.data.i18n.es.open_pdf }} <span aria-hidden="true">&raquo;</span></a>
+  {%- for p in c.profiles %}{% if p.label == "CvLAC" %}
+  <a class="ed-button ed-button--quiet" href="{{ p.url }}">CvLAC <span aria-hidden="true">&raquo;</span></a>
+  {%- endif %}{% endfor %}
+</p>
+<iframe class="ed-embed" src="{{ c.cv_preview_url }}" title="Hoja de vida (PDF)" loading="lazy"></iframe>

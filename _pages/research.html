@@ -1,0 +1,38 @@
+---
+layout: editorial
+title: Research
+permalink: /research/
+lang: en
+ref: research
+nav: true
+nav_order: 1
+kicker: Research
+heading: Research &amp; publications
+ornament: hopf-link.svg
+description: Publications, preprints, theses, research project and research groups of Fabio Calderón.
+lede: >-
+  My mathematical research interests are in abstract algebra. Specifically, noncommutative algebra,
+  Hopf algebras (and their generalizations), quantum groups &amp; category theory.
+---
+{% include ed/diagrams.liquid %}
+
+<section class="ed-section" id="publications">
+  <h2 class="ed-section-title"><span class="ed-num">01</span>Publications &amp; preprints</h2>
+  {% include ed/publications.liquid %}
+</section>
+
+<section class="ed-section" id="project">
+  <h2 class="ed-section-title"><span class="ed-num">02</span>Research project &amp; groups</h2>
+  {% include ed/project.liquid %}
+</section>
+
+<section class="ed-section" id="theses">
+  <h2 class="ed-section-title"><span class="ed-num">03</span>Dissertations, theses &amp; final projects</h2>
+  {% include ed/theses.liquid %}
+</section>
+
+<section class="ed-section" id="others">
+  <h2 class="ed-section-title"><span class="ed-num">04</span>Others</h2>
+  <p class="ed-note">{{ site.data.i18n.en.broken_note }}</p>
+  {% include ed/others.liquid %}
+</section>

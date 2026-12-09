@@ -1,0 +1,40 @@
+# Contact data. Email, phone and office hours: the author's official UIS profile, consulted on
+# 2026-12-08 (https://profesores.uis.edu.co/en/school-mathematics/fabio-alejandro-calderon-mateus-en/index.html).
+# Office: given by the author on 2026-12-08.
+email: facalmat@uis.edu.co
+phone: "+57 (607) 634 4000, ext. 2307 – 2316"
+office: "Office 325, Laboratorios Livianos Building"
+office_es: "Oficina 325, edificio de Laboratorios Livianos"
+institution: "Universidad Industrial de Santander, Bucaramanga, Colombia"
+office_hours:
+  - "7:00 a.m. – noon"
+  - "2:00 p.m. – 5:00 p.m."
+office_hours_es:
+  - "7:00 a. m. – 12:00 m."
+  - "2:00 p. m. – 5:00 p. m."
+uis_profile: https://profesores.uis.edu.co/en/school-mathematics/fabio-alejandro-calderon-mateus-en/index.html
+
+# Curriculum vitae (PDF on Google Drive, the same file the old site linked).
+cv_url: https://drive.google.com/file/d/12FW36TPo6vIztJVl8d2PDPNsMotq_O8_/view?usp=sharing
+cv_preview_url: https://drive.google.com/file/d/12FW36TPo6vIztJVl8d2PDPNsMotq_O8_/preview
+
+profiles:
+  - label: ORCID
+    url: https://orcid.org/0000-0003-1777-0805
+  - label: Google Scholar
+    url: https://scholar.google.com/citations?user=Docvj5IAAAAJ
+  - label: arXiv
+    url: https://arxiv.org/search/math?searchtype=author&query=Calder%C3%B3n%2C+F
+  - label: Scopus
+    url: https://www.scopus.com/authid/detail.uri?authorId=57222763474
+  - label: Web of Science
+    url: https://www.webofscience.com/wos/author/record/RDG-7771-2026
+  - label: ResearchGate
+    url: https://www.researchgate.net/profile/Fabio-Calderon-2
+  - label: LinkedIn
+    url: https://www.linkedin.com/in/facalderonm/
+  - label: CvLAC
+    url: https://scienti.minciencias.gov.co/cvlac/visualizador/generarCurriculoCv.do?cod_rh=0000080742
+  - label: UIS profile
+    label_es: Perfil UIS
+    url: https://profesores.uis.edu.co/en/school-mathematics/fabio-alejandro-calderon-mateus-en/index.html

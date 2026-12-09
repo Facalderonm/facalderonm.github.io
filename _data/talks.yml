@@ -1,0 +1,634 @@
+# Generado por herramientas/generar-listas.py desde Profesional/Eventos/Histórico.xlsx.
+# No lo edites a mano: cambia el Histórico y vuelve a correr el guion.
+- number: 1
+  year: '2026'
+  title: Hopf partial actions in braided monoidal categories
+  event: ALTENCOA11
+  event_url: https://www.udenar.edu.co/altencoa-11-2026/
+  institution: Universidad de Nariño
+  country: Colombia
+  date: 5 - 9 Oct, 2026
+  date_es: 5 - 9 oct 2026
+- number: 2
+  year: '2026'
+  title: 'Entre cuerdas: El cálculo gráfico de las categorías'
+  event: Nuestro Encuentro
+  institution: Universidad Pedagógica y Tecnológica de Colombia
+  country: Colombia
+  date: 21 Sep, 2026
+  date_es: 21 sep 2026
+- number: 3
+  year: '2026'
+  title: 'Entre cuerdas: El cálculo gráfico de las categorías'
+  event: Seminario de Álgebra
+  institution: Pontificia Universidad Javeriana
+  country: Colombia
+  date: 11 Aug, 2026
+  date_es: 11 ago 2026
+- number: 4
+  year: '2026'
+  title: 'Heinz Hopf: un puente entre el álgebra y la topología'
+  event: Seminario de Topología Rafael Isaacs
+  event_url: https://jcamargo-bot.github.io/index.html
+  institution: Universidad Industrial de Santander
+  country: Colombia
+  date: 25 May, 2026
+  date_es: 25 mayo de 2026
+  material: Slides
+  material_url: https://drive.google.com/file/d/1CSrGU8UZj0kyCHdj5BxNecg0nwyVEnuS/view?usp=sharing
+- number: 5
+  year: '2025'
+  title: 'Acciones parciales y simetrías cuánticas: de grupos a categorías monoidales'
+  event: XIII Simposio Nororiental de Matemáticas
+  event_url: https://eventos.uis.edu.co/simposio-nororiental-de-matematicas/
+  institution: Universidad Industrial de Santander
+  country: Colombia
+  date: 1 - 5 Dec, 2025
+  date_es: 1 - 5 dic 2025
+  material: Abstract
+  material_url: https://drive.google.com/file/d/16FHG5mC3obextqgNPrwV82PYFSo8SdjF/view?usp=sharing
+- number: 6
+  year: '2025'
+  title: Simetrías cuánticas
+  event: II Encuentro de Matemáticas y Ciencias de La Computación
+  event_url: https://ciencias.bogota.unal.edu.co/eventos/encuentro-de-matematicas-y-ciencias-de-la-computacion/
+  institution: Universidad Nacional de Colombia
+  country: Colombia
+  date: 27 - 28 Nov, 2025
+  date_es: 27 - 28 nov 2025
+  material: Slides
+  material_url: https://drive.google.com/file/d/1CC_4npz_vPzM-EZgYWZ45oAvOX1d6xOp/view?usp=sharing
+- number: 7
+  year: '2025'
+  title: 'Hopf: De la topología al álgebra, y del álgebra a la topología'
+  event: VII Simposio de Topología Carlos Javier Ruiz Salguero
+  event_url: https://ciencias.bogota.unal.edu.co/eventos/simposio_topologia/
+  institution: Universidad Nacional de Colombia
+  country: Colombia
+  date: 9 - 11 Oct, 2025
+  date_es: 9 - 11 oct 2025
+  material: Slides
+  material_url: https://drive.google.com/file/d/1ReDnsxynNMPHi0LTai6NzYbp7JA46S15/view?usp=sharing
+- number: 8
+  year: '2025'
+  title: 'Entre cuerdas: El cálculo gráfico de las categorías'
+  event: Seminario del Grupo de Investigación ALCOM
+  event_url: https://uis.edu.co/fc-gruinv-alcom-es/
+  institution: Universidad Industrial de Santander
+  country: Colombia
+  date: 30 Sep, 2025
+  date_es: 30 sep 2025
+  material: Slides
+  material_url: https://drive.google.com/file/d/1h2ai2spW24rIY62_tVSspe5nxP5PH72y/view?usp=sharing
+- number: 9
+  year: '2025'
+  title: Classification of graded Hopf algebra quotients
+  event: XXIV Congreso Colombiano de Matemáticas
+  event_url: https://scm.org.co/web/congresos/congreso-colombiano-de-matematicas/
+  institution: Universidad Tecnológica de Pereira
+  country: Colombia
+  date: 2 - 6 Jun, 2025
+  date_es: 2 - 6 jun 2025
+  material: Slides
+  material_url: https://drive.google.com/file/d/1ETETkM2WZMErU9FjO0tC0BMnuEa1hYKl/view?usp=sharing
+- number: 10
+  year: '2025'
+  title: Simetrías cuánticas
+  event: Seminario del Grupo de Investigación ALCOM
+  event_url: https://uis.edu.co/fc-gruinv-alcom-es/
+  institution: Universidad Industrial de Santander
+  country: Colombia
+  date: 11 Feb, 2025
+  date_es: 11 feb 2025
+  material: Slides
+  material_url: https://drive.google.com/file/d/11cLfDg6SF4imG2vPsPI_DhT8mjTrJaEP/view?usp=sharing
+- number: 11
+  year: '2024'
+  title: Integrals and differentials on Hopf algebras
+  event: Seminario de Geometría
+  institution: Universidad de los Andes
+  country: Colombia
+  date: 22 Nov, 2024
+  date_es: 22 nov 2024
+  material: Slides
+  material_url: https://drive.google.com/file/d/1N26XZeEBt1wPC7pU2BOAPTOnsnhtzRFg/view?usp=sharing
+- number: 12
+  year: '2024'
+  title: Galois theory for noncommutative algebras
+  event: Seminario de Geometría
+  institution: Universidad de los Andes
+  country: Colombia
+  date: 27 Sep, 2024
+  date_es: 27 sep 2024
+  material: Slides
+  material_url: https://drive.google.com/file/d/1WJlLwGBaR5zXH7pJKMqT6l8GipQP3kMH/view?usp=sharing
+- number: 13
+  year: '2024'
+  title: Álgebras de Hopf y categorías monoidales
+  event: Coloquio del Departamento de Matemáticas
+  event_url: https://math.uniandes.edu.co/app/coloquio/index.php
+  institution: Universidad de los Andes
+  country: Colombia
+  date: 26 Sep, 2024
+  date_es: 26 sep 2024
+  material: Slides
+  material_url: https://drive.google.com/file/d/1xTerPMPGYml5LwZOswUQUy3Jv0i7iZmm/view?usp=sharing
+- number: 14
+  year: '2024'
+  title: Classification of graded Hopf algebra quotients
+  event: Quantum 24 – Colloquium on Algebras and Representations
+  event_url: https://www.mate.unlp.edu.ar/~ggarcia/Quantum24/
+  institution: Universidad Nacional de La Plata
+  country: Argentina
+  date: 21 - 24 Aug, 2024
+  date_es: 21 - 24 ago 2024
+  material: Slides
+  material_url: https://drive.google.com/file/d/1xm_NOizir0m5CG-iWUgbA2I5yLGjH6uK/view?usp=sharing
+- number: 15
+  year: '2024'
+  title: Classification of graded Hopf algebra quotients
+  event: XXIV Coloquio Latinoamericano de Álgebra
+  event_url: https://cla2024.mat.uc.cl/
+  institution: Pontificia Universidad Católica de Chile
+  country: Chile
+  date: 22 - 26 Jul, 2024
+  date_es: 22 - 26 jul 2024
+  material: Slides
+  material_url: https://drive.google.com/file/d/1WCsP0yGp9V6B67pOPnRvM1dVhti3HtK5/view?usp=sharing
+- number: 16
+  year: '2024'
+  title: Grupos cuánticos y sus acciones
+  event: V Encuentro Matemático del Caribe
+  event_url: https://repositorio.utb.edu.co/entities/publication/5de90b30-c79a-40ee-970a-aec7d6f0aaea
+  institution: Universidad Tecnológica de Bolívar
+  country: Colombia
+  date: 2 - 5 Jul, 2024
+  date_es: 2 - 5 jul 2024
+  material: Slides
+  material_url: https://drive.google.com/file/d/1xjeVAE1ykEuNBAZEYm43gKytJ59SQ8_q/view?usp=sharing
+- number: 17
+  year: '2023'
+  kind: Minicourse
+  title: Una invitación a los grupos cuánticos
+  event: XII Simposio Nororiental de Matemática
+  event_url: https://web.archive.org/web/20231208220807/https://eventos.uis.edu.co/simposio-matematicas/
+  institution: Universidad Industrial de Santander
+  country: Colombia
+  date: 4 - 7 Dec, 2023
+  date_es: 4 - 7 dic 2023
+  material: Notes
+  material_url: https://drive.google.com/file/d/11YYNV2Yl92aWJdkp2-EcDJAgRKEea9yI/view?usp=sharing
+- number: 18
+  year: '2023'
+  title: Galois theory for noncommutative algebras
+  event: Seminario de Álgebra
+  event_url: https://sites.google.com/view/seminario-algebra/inicio?authuser=0
+  institution: Universidad de los Andes
+  country: Colombia
+  date: 28 Sep, 2023
+  date_es: 28 sep 2023
+  material: Slides
+  material_url: https://drive.google.com/file/d/18ohF9UDSbWZPCQ_Gnnxsq8sRIFF1qQr6/view?usp=sharing
+- number: 19
+  year: '2023'
+  title: 'Más allá de los grupos: simetrías cuánticas, álgebras de Hopf y grupoides'
+  event: Seminario Jóvenes Investigadores
+  institution: Universidad de los Andes
+  country: Colombia
+  date: Sep, 2023
+  date_es: sep 2023
+  material: Slides
+  material_url: https://drive.google.com/file/d/14QfURJDm81PYWzKdr0AfsXIeMxM77SnE/view?usp=sharing
+- number: 20
+  year: '2023'
+  title: Simetrías cuánticas capturadas por grupoides y sus álgebras
+  event: I Encuentro Nacional en Anillos de Grupos y Tópicos Relacionados (Virtual)
+  event_url: https://sites.google.com/view/1encuentrogr/inicio?authuser=0
+  institution: Universidad Industrial de Santander
+  country: Colombia
+  date: 7 - 8 Sep, 2023
+  date_es: 7 - 8 sep 2023
+  material: Slides
+  material_url: https://drive.google.com/file/d/14TaoJDyXmpsUpyM-47o8qiqTpi7gJw7r/view?usp=sharing
+- number: 21
+  year: '2023'
+  title: On the study of Hopf-like structures and their actions
+  event: Hopf Days in Brussels 2023
+  event_url: https://sites.google.com/view/hopfdaysbrussels2023/home?authuser=0
+  institution: Université libre de Bruxelles
+  country: Belgium
+  date: 4 - 6 Sep, 2023
+  date_es: 4 - 6 sep 2023
+  material: Slides
+  material_url: https://drive.google.com/file/d/132UZj67MSlgmMXjgIY8Gt_7iLjIm77bQ/view?usp=sharing
+- number: 22
+  year: '2023'
+  title: On the study of quantum groupoids and their actions
+  event: XXIII Congreso Colombiano de Matemáticas
+  event_url: https://scm.org.co/eventos/ccm2023/
+  institution: Universidad Pedagógica y Tecnológica de Colombia
+  country: Colombia
+  date: 5 - 9 Jun, 2023
+  date_es: 5 - 9 jun 2023
+  material: Slides
+  material_url: https://drive.google.com/file/d/1qN_7e3Y2-JEyrwWJR1dWIqtM5BagAnje/view?usp=sharing
+- number: 23
+  year: '2022'
+  title: 'Hopf-like actions on algebras: an invitation to quantum groups'
+  event: Seminario de Matemática de Postgrado
+  event_url: https://www.dmcc.usach.cl/seminarios/seminario-de-matematica-de-postgrado/
+  institution: Universidad de Santiago de Chile
+  country: Chile
+  date: Nov, 2022
+  date_es: nov 2022
+  material: Slides
+  material_url: https://drive.google.com/file/d/1x7jY3JCxMSUfG5q6D_HjaZwHv_mu_Byr/view?usp=sharing
+- number: 24
+  year: '2022'
+  kind: Poster
+  title: 'Hopf-like actions on algebras: an invitation to quantum groups'
+  event: Encuentro Nacional de Estudiantes de Matemática
+  event_url: https://sites.google.com/view/enemat2022/inicio
+  institution: Pontificia Universidad Católica de Chile
+  country: Chile
+  date: 2 - 4 Nov, 2022
+  date_es: 2 - 4 nov 2022
+  material: Poster
+  material_url: https://drive.google.com/file/d/1EVTvkV8HVrqeSnx4kyjnfn5YGbYAob9W/view?usp=sharing
+- number: 25
+  year: '2022'
+  title: 'Hopf-like actions on algebras: an invitation to quantum groups'
+  event: Seminario de Estudiantes de Posgrado en Matemáticas
+  event_url: https://sites.google.com/view/sepmat/
+  institution: Pontificia Universidad Católica de Chile
+  country: Chile
+  date: 28 Oct, 2022
+  date_es: 28 oct 2022
+  material: Slides
+  material_url: https://drive.google.com/file/d/1x8RIhC294sYPR-Y-8UXROPJeqnNofOwT/view?usp=sharing
+- number: 26
+  year: '2022'
+  title: 'Hopf-like actions on algebras: an invitation to quantum groups'
+  event: Seminario del Departamento de Matemáticas
+  event_url: https://matematica.usm.cl/
+  institution: Universidad Técnica Federico Santa María
+  country: Chile
+  date: 27 Oct, 2022
+  date_es: 27 oct 2022
+  material: Slides
+  material_url: https://drive.google.com/file/d/1x7jY3JCxMSUfG5q6D_HjaZwHv_mu_Byr/view?usp=sharing
+- number: 27
+  year: '2022'
+  title: Hopf-like actions on algebras
+  event: MiniSimposio Álgebra y Teoría de Categorías
+  event_url: https://drive.google.com/file/d/1wzwUOdnNjEa5LZerNjqB3UMsbzEVkIP_/view?usp=sharing
+  institution: Pontificia Universidad Javeriana
+  country: Colombia
+  date: 24 - 25 Oct, 2022
+  date_es: 24 - 25 oct 2022
+  material: Slides
+  material_url: https://drive.google.com/file/d/1OcxrKu3YXp8I0ekZCmSUIQ6xHcWS_18E/view?usp=sharing
+- number: 28
+  year: '2022'
+  title: Cocommutative Hopf-like actions on algebras
+  event: Noncommutative Geometry and Noncommutative Invariant Theory (Virtual)
+  event_url: http://www.birs.ca/events/2022/5-day-workshops/22w5084
+  institution: Banff International Research Station
+  country: Canada
+  date: 25 - 30 Sep, 2022
+  date_es: 25 - 30 sep 2022
+  material: Talk + Slides
+  material_url: http://www.birs.ca/events/2022/5-day-workshops/22w5084/videos/watch/202209280915-Calderon.html
+- number: 29
+  year: '2022'
+  title: Representations of (weak) Hopf algebras from a categorical point of view
+  event: Categories and Companions Symposium 2022 (Virtual)
+  event_url: https://categories-and-companions.github.io/
+  institution: MATRIX
+  country: Australia
+  date: 19 - 23 Sep, 2022
+  date_es: 19 - 23 sep 2022
+  material: Talk + Slides
+  material_url: https://www.youtube.com/watch?v=kNEzYVppdD0
+- number: 30
+  year: '2022'
+  title: An invitation to the fantastic world of groupoids
+  event: SAC2
+  event_url: https://sites.google.com/view/unal-sac2
+  institution: Universidad Nacional de Colombia
+  country: Colombia
+  date: 29 Aug, 2022
+  date_es: 29 ago 2022
+  material: Notes
+  material_url: https://drive.google.com/file/d/1wPc3uLX3PcaTOJSD6p6R-uhQPbyNuH9U/view?usp=sharing
+- number: 31
+  year: '2022'
+  title: On the study of weak Hopf algebras and their (co)actions
+  event: Hopf Algebras, Monoidal Categories and Related Topics (Virtual)
+  event_url: https://hopfconferencebuch.wixsite.com/website
+  institution: Institute of Mathematics of the Romanian Academy
+  country: Romania
+  date: 27 - 29 Jul, 2022
+  date_es: 27 - 29 jul 2022
+  material: Slides
+  material_url: https://drive.google.com/file/d/10NiT1pyMdwD1kJYbU3hcbNIr1b8fFeXd/view?usp=sharing
+- number: 32
+  year: '2022'
+  title: Una invitación a los grupos cuánticos
+  event: Coloquio de Estudiantes (Virtual)
+  institution: Universidad Nacional de Colombia
+  country: Colombia
+  date: Apr, 2022
+  date_es: abr 2022
+  material: Slides
+  material_url: https://drive.google.com/file/d/1vXjzWd6SBsFFsqZDb9gkySHDgHJlio9e/view?usp=sharing
+- number: 33
+  year: '2022'
+  title: On the study of algebraic properties of universal quantum semigroupoids
+  event: JMM 2022 – Special Session on Hopf Algebras (Virtual)
+  event_url: https://www.jointmathematicsmeetings.org/meetings/national/jmm2022/2268_program_ss55.html#title
+  institution: American Mathematical Society
+  country: USA
+  date: 6 - 9 Apr, 2022
+  date_es: 6 - 9 abr 2022
+  material: Slides
+  material_url: https://drive.google.com/file/d/1vjSlCJa6Voi3KTsTwpPZa5FAXFiNIRKY/view?usp=sharing
+- number: 34
+  year: '2022'
+  title: Una invitación a los grupos cuánticos
+  event: CONVImaTE 2022 (Virtual)
+  event_url: https://sites.google.com/view/convimate
+  institution: Universidad del Valle
+  country: Colombia
+  date: 24 - 28 Jan, 2022
+  date_es: 24 - 28 ene 2022
+  material: Slides
+  material_url: https://drive.google.com/file/d/19hjei_TMSy0sZcfrxrp4nVzW-tgxWVdN/view?usp=sharing
+- number: 35
+  year: '2021'
+  title: On the study of quantum symmetries for non-connected graded algebras
+  event: SAC2 (Virtual)
+  event_url: https://sites.google.com/view/unal-sac2
+  institution: Universidad Nacional de Colombia
+  country: Colombia
+  date: 11 Oct, 2021
+  date_es: 11 oct 2021
+  material: Slides
+  material_url: https://drive.google.com/file/d/19xjiwqRnE8zp6rpqRSvFvNqsmjnAZ7-Y/view?usp=sharing
+- number: 36
+  year: '2021'
+  title: Algebraic properties of universal quantum semigroupoids
+  event: Mathematical Congress of the Americas 2021 (Virtual)
+  event_url: https://web.archive.org/web/20210921075340/https://mca2021.dm.uba.ar/en/
+  institution: Universidad de Buenos Aires
+  country: Argentina
+  date: 12 - 23 Jul, 2021
+  date_es: 12 - 23 jul 2021
+  material: Talk
+  material_url: https://www.youtube.com/watch?v=7wAVftoddCY
+- number: 37
+  year: '2021'
+  title: Some algebraic properties of universal quantum semigroupoids
+  event: Quantum Symmetries Student Seminar (Virtual)
+  event_url: https://u.osu.edu/quantumsymmetriesstudentseminar/activities-for-spring-2021/
+  institution: Ohio State University
+  country: USA
+  date: 23 Apr, 2021
+  date_es: 23 abr 2021
+  material: Slides
+  material_url: https://drive.google.com/file/d/1abjz6KE0Ejg-Ss0fOFPWUJ48F4SiI_qb/view?usp=sharing
+- number: 38
+  year: '2021'
+  title: Algebraic properties of face algebras
+  event: AMS Central Sectional Meeting - 2021 SCSM (Virtual)
+  event_url: http://www.ams.org/meetings/sectional/2286_program_saturday.html#2286:SS5A
+  institution: University of Cincinnati
+  country: USA
+  date: 17 - 18 Apr, 2021
+  date_es: 17 - 18 abr 2021
+  material: Slides
+  material_url: https://drive.google.com/file/d/1akmpKjtxZpDfO0gfcSy8QAY4uJqV6_1B/view?usp=sharing
+- number: 39
+  year: '2021'
+  title: Algebraic properties of face algebras
+  event: AMS Eastern Sectional Meeting - 2021 SECM (Virtual)
+  event_url: http://www.ams.org/meetings/sectional/2284_program.html
+  institution: Brown University
+  country: USA
+  date: 20 - 21 Mar, 2021
+  date_es: 20 - 21 mar 2021
+  material: Slides
+  material_url: https://drive.google.com/file/d/1akmpKjtxZpDfO0gfcSy8QAY4uJqV6_1B/view?usp=sharing
+- number: 40
+  year: '2021'
+  title: Algebraic properties of face algebras
+  event: SAC2 (Virtual)
+  event_url: https://sites.google.com/view/unal-sac2
+  institution: Universidad Nacional de Colombia
+  country: Colombia
+  date: 8 Mar, 2021
+  date_es: 8 mar 2021
+  material: Slides
+  material_url: https://drive.google.com/file/d/1akmpKjtxZpDfO0gfcSy8QAY4uJqV6_1B/view?usp=sharing
+- number: 41
+  year: '2020'
+  title: Algebraic properties of face algebras
+  event: Seattle Noncommutative Algebra Day (Virtual)
+  event_url: https://sites.math.washington.edu/~zhang/SeattleAlgebraDay2020Dec/index.html
+  institution: University of Washington
+  country: USA
+  date: 19 Dec, 2020
+  date_es: 19 dic 2020
+  material: Slides
+  material_url: https://drive.google.com/file/d/1akmpKjtxZpDfO0gfcSy8QAY4uJqV6_1B/view?usp=sharing
+- number: 42
+  year: '2020'
+  title: 'Hopf algebras and where to find them: Part II'
+  event: SAC2 (Virtual)
+  event_url: https://sites.google.com/view/unal-sac2
+  institution: Universidad Nacional de Colombia
+  country: Colombia
+  date: Nov, 2020
+  date_es: nov 2020
+  material: Slides
+  material_url: https://drive.google.com/file/d/1Erces2InAtkLAZior4DPjsiUc8G0Jz66/view?usp=sharing
+- number: 43
+  year: '2020'
+  title: 'Hopf algebras and where to find them: Part I'
+  event: SAC2 (Virtual)
+  event_url: https://sites.google.com/view/unal-sac2
+  institution: Universidad Nacional de Colombia
+  country: Colombia
+  date: Sep, 2020
+  date_es: sep 2020
+  material: Slides
+  material_url: https://drive.google.com/file/d/1F68mGITmsIg4_AcdER7wtfhYctnSxCKy/view?usp=drive_link
+- number: 44
+  year: '2020'
+  title: Some interactions between Hopf-Galois theory and noncommutative rings
+  event: Encuentro Virtual de Álgebra Homológica 2020 (Virtual)
+  event_url: https://sites.google.com/view/evah2020/inicio
+  institution: Universidad Nacional de Mar del Plata
+  country: Argentina
+  date: 19 - 21 Aug, 2020
+  date_es: 19 - 21 ago 2020
+  material: Talk
+  material_url: https://www.youtube.com/watch?v=DyeetchuMPM
+- number: 45
+  year: '2019'
+  title: 'The Geometry of Hopf-Galois extensions and principal fibre bundles: Part II'
+  event: SAC2
+  event_url: https://sites.google.com/view/unal-sac2
+  institution: Universidad Nacional de Colombia
+  country: Colombia
+  date: 18 Nov, 2019
+  date_es: 18 nov 2019
+  material: Slides
+  material_url: https://drive.google.com/file/d/1Nvul7rWDN_OvX_KBMmg46sLb18rklzvV/view?usp=sharing
+- number: 46
+  year: '2019'
+  title: 'The Geometry of Hopf-Galois extensions and principal fibre bundles: Part I'
+  event: SAC2
+  event_url: https://sites.google.com/view/unal-sac2
+  institution: Universidad Nacional de Colombia
+  country: Colombia
+  date: 7 Oct, 2019
+  date_es: 7 oct 2019
+  material: Slides
+  material_url: https://drive.google.com/file/d/1NtgUTfvdv16ZvBUL_NzILhv_8xQ1pRRT/view?usp=sharing
+- number: 47
+  year: '2019'
+  title: Some interactions between Hopf-Galois theory and noncommutative rings
+  event: Seminario Sabanero de Combinatoria
+  event_url: https://sesaco.combinatoria.co/p%C3%A1gina-principal/12-de-septiembre-de-2019
+  institution: Pontificia Universidad Javeriana
+  country: Colombia
+  date: 12 Sep, 2019
+  date_es: 12 sep 2019
+  material: Slides
+  material_url: https://drive.google.com/file/d/1oimniv-jhBz4-JAR6BZDaFRnlKQ_FdPu/view?usp=sharing
+- number: 48
+  year: '2019'
+  kind: Poster
+  title: Hopf-Galois extensions and noncommutative rings
+  event: 'Workshop Interacciones Matemáticas: Geometría y Álgebra'
+  event_url: https://revistas.unal.edu.co/index.php/bolma/article/view/85499
+  institution: Universidad Nacional de Colombia
+  country: Colombia
+  date: 12 - 13 Sep, 2019
+  date_es: 12 - 13 sep 2019
+  material: Poster
+  material_url: https://drive.google.com/file/d/1j7SIiQb2p0c0VLFG_j1mfk3xUeu-SFdg/view?usp=sharing
+- number: 49
+  year: '2019'
+  kind: Poster
+  title: Hopf-Galois extensions and noncommutative rings
+  event: IX Encuentro Nacional de Álgebra
+  event_url: http://elenaix.dm.uba.ar/
+  country: Argentina
+  date: 29 Jul - 2 Aug, 2019
+  date_es: 29 jul - 2 ago 2019
+  material: Poster
+  material_url: https://drive.google.com/file/d/1lS51Q-TpVe9k9tdh4V7zNn0W2NJJGHse/view?usp=sharing
+- number: 50
+  year: '2019'
+  kind: Poster
+  title: Hopf-Galois extensions and noncommutative rings
+  event: 'CIMPA School: Hopf Algebras and Tensor Categories'
+  event_url: https://www.cimpa.info/en/node/6226
+  institution: Universidad Nacional de Córdoba
+  country: Argentina
+  date: 29 Jul - 5 Aug, 2019
+  date_es: 29 jul - 5 ago 2019
+  material: Poster
+  material_url: https://drive.google.com/file/d/1lS51Q-TpVe9k9tdh4V7zNn0W2NJJGHse/view?usp=sharing
+- number: 51
+  year: '2019'
+  kind: Poster
+  title: Hopf-Galois extensions and noncommutative rings
+  event: 'CIMPA Research School: Quantum Symmetries'
+  event_url: https://www.cimpa.info/en/node/6214
+  institution: Universidad de los Andes
+  country: Colombia
+  date: 24 Jun - 5 Jul, 2019
+  date_es: 24 jun - 5 jul 2019
+  material: Poster
+  material_url: https://drive.google.com/file/d/1j7SIiQb2p0c0VLFG_j1mfk3xUeu-SFdg/view?usp=sharing
+- number: 52
+  year: '2019'
+  title: Some interactions between Hopf-Galois theory and noncommutative rings
+  event: XXII Congreso Colombiano de Matemáticas
+  event_url: https://scm.org.co/ccm2019/
+  institution: Universidad del Cauca
+  country: Colombia
+  date: 10 - 14 Jun, 2019
+  date_es: 10 - 14 jun 2019
+  material: Slides
+  material_url: https://drive.google.com/file/d/1_BnmT2hTQPN4w8FsuNjQ_zJOu8I-6sbd/view?usp=sharing
+- number: 53
+  year: '2019'
+  title: Some interactions between Hopf-Galois theory and noncommutative rings
+  event: SAC2
+  event_url: https://sites.google.com/view/unal-sac2
+  institution: Universidad Nacional de Colombia
+  country: Colombia
+  date: 27 May, 2019
+  date_es: 27 mayo de 2019
+  material: Slides
+  material_url: https://drive.google.com/file/d/1NNaqhdpIsu2ZEE2BYlz0RZluyfLBgtEn/view?usp=sharing
+- number: 54
+  year: '2018'
+  title: On Hopf-Galois extensions
+  event: SAC2
+  event_url: https://sites.google.com/view/unal-sac2
+  institution: Universidad Nacional de Colombia
+  country: Colombia
+  date: 29 Oct, 2018
+  date_es: 29 oct 2018
+  material: Slides
+  material_url: https://drive.google.com/file/d/1Oz1nUGL1EYZFR0YgDQSFl_RZ0CGmDGsE/view?usp=sharing
+- number: 55
+  year: '2017'
+  title: Panov's theorem on iterated Hopf-Ore extensions
+  event: XXI Congreso Colombiano de Matemáticas
+  event_url: http://www.scm.org.co/eventos/ccm2017/
+  institution: Universidad Nacional de Colombia
+  country: Colombia
+  date: 5 - 9 Jun, 2017
+  date_es: 5 - 9 jun 2017
+  material: Slides
+  material_url: https://drive.google.com/file/d/1f8_Eo99IcA3YeWFArilEeg4x9r38EZPa/view?usp=sharing
+- number: 56
+  year: '2016'
+  kind: Poster
+  title: Construcción de álgebras de Hopf mediante extensiones de Ore
+  event: Matemáticas por Estudiantes III
+  event_url: https://www.facebook.com/matematicasporestudiantes
+  institution: Universidad de los Andes
+  country: Colombia
+  date: 28 Nov, 2016
+  date_es: 28 nov 2016
+  material: Poster
+  material_url: https://drive.google.com/file/d/1E-cUCphp9oRqyf8T6J_shALfc5qkNrIf/view?usp=sharing
+- number: 57
+  year: '2016'
+  title: 'Noncommutative extensions of Hopf algebras: Part II'
+  event: SAC2
+  event_url: https://sites.google.com/view/unal-sac2
+  institution: Universidad Nacional de Colombia
+  country: Colombia
+  date: 3 Oct, 2016
+  date_es: 3 oct 2016
+  material: Slides
+  material_url: https://drive.google.com/file/d/13JtQ_iC2wGxuBT3tOQn7hiwfkbh0kh2T/view?usp=sharing
+- number: 58
+  year: '2016'
+  title: 'Noncommutative extensions of Hopf algebras: Part I'
+  event: SAC2
+  event_url: https://sites.google.com/view/unal-sac2
+  institution: Universidad Nacional de Colombia
+  country: Colombia
+  date: 19 Sep, 2016
+  date_es: 19 sep 2016
+  material: Slides
+  material_url: https://drive.google.com/file/d/13UhxwsRfwimvqXr7ntKgXIEPTilwpLI5/view?usp=sharing

@@ -1,0 +1,51 @@
+# Dissertations, theses and final projects, newest first (content of the old site, 2026-12-08).
+- year: 2023
+  degree: Doctor of Science – Mathematics
+  degree_es: Doctorado en Ciencias – Matemáticas
+  title: Algebraic properties of weak quantum symmetries
+  honor: Meritorious Mention
+  honor_es: Mención Meritoria
+  advisors:
+    - role: Advisor
+      name: Dr. Chelsea Walton
+      url: https://math.rice.edu/~notlaw
+    - role: Co-Advisor
+      name: Dr. Armando Reyes
+      url: http://www.hermes.unal.edu.co/pages/Docentes/Docente.jsf?u=mareyesv
+  links:
+    - label: Document
+      url: https://repositorio.unal.edu.co/bitstream/handle/unal/84376/_FC__Doctoral_Dissertation.pdf?sequence=2
+    - label: Slides (defense)
+      url: https://drive.google.com/file/d/1nwlfH2ahR2q0IqvsQfUw98SRnjZ0h6nP/view?usp=sharing
+
+- year: 2019
+  degree: Master of Science – Mathematics
+  degree_es: Maestría en Ciencias – Matemáticas
+  title: Hopf Galois extensions and noncommutative rings
+  honor: Meritorious Mention
+  honor_es: Mención Meritoria
+  advisors:
+    - role: Advisor
+      name: Dr. Armando Reyes
+  links:
+    - label: Document
+      url: https://repositorio.unal.edu.co/bitstream/handle/unal/77051/00Tesis.pdf?sequence=1&isAllowed=y
+    - label: Slides (defense)
+      url: https://drive.google.com/file/d/1v1e-7nMIblawKfduQIEFJqttv0Q5bqiE/view?usp=sharing
+
+- year: 2016
+  degree: Bachelor in Mathematics
+  degree_es: Pregrado en Matemáticas
+  title: Construcción de álgebras de Hopf mediante extensiones de Ore
+  translation: construction of Hopf algebras through Ore extensions
+  advisors:
+    - role: Advisor
+      name: Dr. Armando Reyes
+      url: http://www.hermes.unal.edu.co/pages/Docentes/Docente.jsf?u=mareyesv
+  links:
+    - label: Document
+      url: https://drive.google.com/file/d/19G4s0HLfPmICO_8GoDTa61m0DBj0IoDM/view?usp=sharing
+    - label: Slides (defense)
+      url: https://drive.google.com/file/d/15E9FTLddTOhNq1z0EKKZqOk1PimBJLc2/view?usp=sharing
+    - label: Poster
+      url: https://drive.google.com/file/d/12sSVYbNgIxAy6BuIOZOv_HWpjQYunD7U/view?usp=sharing

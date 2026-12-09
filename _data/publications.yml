@@ -1,0 +1,45 @@
+# Publications and preprints, newest first (content of the old site, 2026-12-08).
+# The 2026 preprints were checked on the arXiv API on 2026-12-08.
+- year: 2026
+  title: Globalization of partial Hopf actions in braided monoidal categories
+  venue: Preprint
+  arxiv: https://arxiv.org/abs/2612.06807
+  coauthors:
+    - name: Héctor Pinedo
+
+- year: 2026
+  title: Quotients of graded quasi-Hopf algebras
+  venue: Preprint
+  arxiv: https://arxiv.org/abs/2607.14381
+  coauthors:
+    - name: César Galindo
+      url: https://academia.uniandes.edu.co/AcademyCv/cn.galindo1116
+
+- year: 2024
+  title: Symmetries of algebras captured by actions of weak Hopf algebras
+  venue: Algebras and Representation Theory
+  url: https://link.springer.com/article/10.1007/s10468-024-10295-5
+  coauthors:
+    - name: Hongdi Huang
+      url: https://math.rice.edu/~hh40/
+    - name: Elizabeth Wicks
+      url: https://www.linkedin.com/in/elizabeth-wicks/
+    - name: Robert Won
+      url: https://math.columbian.gwu.edu/robert-won
+
+- year: 2023
+  title: Algebraic properties of face algebras
+  venue: Journal of Algebra and Its Applications
+  url: https://www.worldscientific.com/doi/abs/10.1142/S0219498823500767
+  arxiv: https://arxiv.org/abs/2105.12042
+  coauthors:
+    - name: Chelsea Walton
+      url: https://math.rice.edu/~notlaw
+
+- year: 2022
+  title: Some interactions between Hopf Galois extensions and noncommutative rings
+  venue: Universitas Scientiarum
+  url: https://revistas.javeriana.edu.co/index.php/scientarium/article/view/33551
+  coauthors:
+    - name: Armando Reyes
+      url: https://www.linkedin.com/in/armando-reyes-9922b15a/

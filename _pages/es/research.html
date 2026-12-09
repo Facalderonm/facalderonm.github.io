@@ -1,0 +1,38 @@
+---
+layout: editorial
+title: Investigación
+permalink: /es/investigacion/
+lang: es
+ref: research
+nav: true
+nav_order: 1
+kicker: Investigación
+heading: Investigación y publicaciones
+ornament: hopf-link.svg
+description: Publicaciones, preprints, tesis, proyecto y grupos de investigación de Fabio Calderón.
+lede: >-
+  Mis intereses de investigación están en el álgebra abstracta; en particular, el álgebra no conmutativa,
+  las álgebras de Hopf (y sus generalizaciones), los grupos cuánticos y la teoría de categorías.
+---
+{% include ed/diagrams.liquid %}
+
+<section class="ed-section" id="publications">
+  <h2 class="ed-section-title"><span class="ed-num">01</span>Publicaciones y preprints</h2>
+  {% include ed/publications.liquid %}
+</section>
+
+<section class="ed-section" id="project">
+  <h2 class="ed-section-title"><span class="ed-num">02</span>Proyecto y grupos de investigación</h2>
+  {% include ed/project.liquid %}
+</section>
+
+<section class="ed-section" id="theses">
+  <h2 class="ed-section-title"><span class="ed-num">03</span>Tesis y trabajos de grado</h2>
+  {% include ed/theses.liquid %}
+</section>
+
+<section class="ed-section" id="others">
+  <h2 class="ed-section-title"><span class="ed-num">04</span>Otros trabajos</h2>
+  <p class="ed-note">{{ site.data.i18n.es.broken_note }}</p>
+  {% include ed/others.liquid %}
+</section>

@@ -1,0 +1,11 @@
+{%- assign lang = page.lang | default: 'en' -%}
+{%- assign news = site.news | reverse -%}
+{%- assign n = page.news_limit | default: 1000 -%}
+<ol class="ed-list ed-news">
+  {%- for item in news limit: n %}
+  <li class="ed-item">
+    <span class="ed-item__when">[{{ item.date | date: '%Y-%m' }}]</span>
+    <div class="ed-item__title">{% if lang == 'es' and item.es %}{{ item.es | markdownify | remove: '<p>' | remove: '</p>' | strip }}{% else %}{{ item.content | remove: '<p>' | remove: '</p>' | strip }}{% endif %}</div>
+  </li>
+  {%- endfor %}
+</ol>

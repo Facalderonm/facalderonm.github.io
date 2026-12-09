@@ -1,0 +1,34 @@
+---
+layout: editorial
+title: Talks
+permalink: /talks/
+lang: en
+ref: talks
+nav: true
+nav_order: 2
+kicker: Talks
+heading: Talks &amp; events attended
+ornament: trefoil.svg
+description: Talks, minicourses and posters by Fabio Calderón, and the conferences and seminars he attended.
+lede: >-
+  Talks, minicourses and posters since 2016, each in the language in which I gave it, followed by the
+  conferences, seminars and workshops I have attended.
+---
+<p class="ed-note">{{ site.data.i18n.en.broken_note }}</p>
+
+{% include ed/talk-photos.liquid %}
+
+<section class="ed-section" id="talks" style="margin-top: 3rem">
+  <h2 class="ed-section-title"><span class="ed-num">01</span>Talks, minicourses &amp; posters <span class="ed-item__kind">({{ site.data.talks | size }})</span></h2>
+  {% include ed/talks.liquid %}
+</section>
+
+<section class="ed-section" id="attended">
+  <h2 class="ed-section-title"><span class="ed-num">02</span>Conferences, seminars &amp; workshops attended <span class="ed-item__kind">({{ site.data.attended | size }})</span></h2>
+  {% include ed/attended.liquid %}
+</section>
+
+<section class="ed-section" id="places">
+  <h2 class="ed-section-title"><span class="ed-num">03</span>Places where math has taken me…</h2>
+  {% include ed/places.liquid %}
+</section>

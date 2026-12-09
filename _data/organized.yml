@@ -1,0 +1,32 @@
+# Events co-organized by the author, newest first (content of the old site, 2026-12-08:
+# the "Events" page and the list on the home page, merged).
+- years: "2024"
+  name: Seminario de Geometría
+  institution: Universidad de los Andes
+  with:
+    - name: Mikhail Malakhaltsev
+      url: https://matematicas.uniandes.edu.co/es/profesores/mikhail-malakhaltsev
+    - name: Andrés Rubiano
+      url: https://co.linkedin.com/in/andr%C3%A9s-alejandro-rubiano-suarez
+
+- years: "2023"
+  name: Seminario de Álgebra
+  url: https://sites.google.com/view/seminario-algebra
+  institution: Universidad de los Andes
+  with:
+    - name: Juan Camilo Arias
+      url: https://pure.urosario.edu.co/es/persons/juan-camilo-arias-uribe
+    - name: César Galindo
+      url: https://academia.uniandes.edu.co/AcademyCv/cn.galindo1116
+
+- years: "2021–2023"
+  name: "SAC²: Seminario de Álgebra Constructiva"
+  url: https://sites.google.com/view/unal-sac2
+  institution: Universidad Nacional de Colombia
+  with:
+    - name: Armando Reyes
+      url: http://www.hermes.unal.edu.co/pages/Docentes/Docente.jsf?u=mareyesv
+
+- years: "2022"
+  name: Coloquio de Matemáticas por Estudiantes
+  institution: Universidad Nacional de Colombia

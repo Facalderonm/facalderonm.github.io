@@ -1,0 +1,12 @@
+{%- assign lang = page.lang | default: 'en' -%}
+<ul class="ed-photos">
+  {%- for p in site.data.places %}
+  {%- if lang == 'es' %}{% assign years = p.years_es | default: p.years %}{% else %}{% assign years = p.years %}{% endif %}
+  <li>
+    <figure>
+      <img src="{{ '/assets/img/places/thumbs/' | append: p.image | relative_url }}" data-zoom-src="{{ '/assets/img/places/' | append: p.image | relative_url }}" data-zoomable alt="{{ p.name }}" loading="lazy">
+      <figcaption><span>[{{ years }}]</span> {{ p.name }}</figcaption>
+    </figure>
+  </li>
+  {%- endfor %}
+</ul>

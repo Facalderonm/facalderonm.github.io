@@ -1,0 +1,17 @@
+{%- assign lang = page.lang | default: 'en' -%}
+{%- assign L = site.data.i18n[lang] -%}
+<ol class="ed-list">
+  {%- for t in site.data.theses %}
+  {%- if lang == 'es' %}{% assign degree = t.degree_es | default: t.degree %}{% assign honor = t.honor_es | default: t.honor %}{% else %}{% assign degree = t.degree %}{% assign honor = t.honor %}{% endif %}
+  <li class="ed-item">
+    <span class="ed-item__when">[{{ t.year }}]</span>
+    <div>
+      <p class="ed-item__title">{{ t.title }}{% if t.translation and lang != 'es' %} <span class="ed-item__kind">({{ t.translation }})</span>{% endif %}</p>
+      <p class="ed-item__meta">{{ degree }}{% if honor %} · <b>{{ honor }}</b>{% endif %}{% for a in t.advisors %} · {{ L.labels[a.role] | default: a.role }}: {% if a.url %}<a href="{{ a.url }}">{{ a.name }}</a>{% else %}{{ a.name }}{% endif %}{% endfor %}</p>
+    </div>
+    <span class="ed-item__links">
+      {%- for l in t.links %}<a href="{{ l.url }}">{{ L.labels[l.label] | default: l.label }} &raquo;</a>{% endfor -%}
+    </span>
+  </li>
+  {%- endfor %}
+</ol>

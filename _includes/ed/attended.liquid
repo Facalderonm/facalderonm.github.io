@@ -1,0 +1,15 @@
+{%- assign lang = page.lang | default: 'en' -%}
+{%- assign L = site.data.i18n[lang] -%}
+<ol class="ed-list ed-list--compact">
+  {%- for e in site.data.attended %}
+  {%- if lang == 'es' %}{% assign date = e.date_es | default: e.date %}{% assign country = L.countries[e.country] | default: e.country %}{% else %}{% assign date = e.date %}{% assign country = e.country %}{% endif %}
+  <li class="ed-item">
+    <span class="ed-item__when">[{{ e.year }}]</span>
+    <div>
+      <p class="ed-item__title">{% if e.event_url %}<a href="{{ e.event_url }}">{{ e.event }}</a>{% else %}{{ e.event }}{% endif %}</p>
+      <p class="ed-item__meta">{% if e.institution %}{{ e.institution }}, {% endif %}{% if country %}{{ country }} · {% endif %}{{ date }}{% if e.virtual %} · {{ L.virtual }}{% endif %}</p>
+    </div>
+    <span class="ed-item__links">{% if e.talk %}<span class="ed-item__kind">{{ L.speaker }}</span>{% endif %}</span>
+  </li>
+  {%- endfor %}
+</ol>

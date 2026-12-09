@@ -1,0 +1,97 @@
+# Courses taught, by institution, newest first.
+# 2025 and earlier: content of the old site (2026-12-08).
+# 2026: course folders of Profesional/UIS/UIS 2026-1 and UIS 2026-2 in the author's Drive (2026-12-08).
+- institution: Universidad Industrial de Santander
+  period: 2025–present
+  period_es: 2025–presente
+  courses:
+    - term: 2026-II
+      name: Cálculo II
+    - term: 2026-II
+      name: Álgebra lineal II
+    - term: 2026-II
+      name: Álgebra moderna I
+    - term: 2026-I
+      name: Cálculo II
+    - term: 2026-I
+      name: Teoría de conjuntos
+    - term: 2026-I
+      name: Álgebra moderna I
+    - term: 2025-II
+      name: Cálculo I
+      syllabus: https://drive.google.com/file/d/1TcImA6U7wfhVgfYfXuiInhzEO-p8ODai/view?usp=sharing
+    - term: 2025-II
+      name: Teoría de conjuntos
+      syllabus: https://drive.google.com/file/d/1Sl2dEG2OZkJf6E4z72F1MFqxQ0YZGFCc/view?usp=sharing
+    - term: 2025-I
+      name: Álgebra lineal I
+      syllabus: https://drive.google.com/file/d/15CPO0ytpBUT976OJMY8bufQI00vNvpOQ/view?usp=sharing
+    - term: 2025-I
+      name: Teoría de conjuntos
+      syllabus: https://drive.google.com/file/d/1sCKZKvk6szP6eWz6CGUJxLxyixavwjXy/view?usp=sharing
+  photos:
+    - uis-1.jpg
+    - uis-2.jpg
+
+- institution: Universidad de los Andes
+  period: 2023–2025
+  courses:
+    - term: 2024-II
+      name: Cálculo diferencial
+      syllabus: https://drive.google.com/file/d/1a__ee4fqL0vTdiS7MP2etRduzUwtF8oc/view?usp=sharing
+    - term: 2024-I
+      name: Cálculo diferencial
+      syllabus: https://drive.google.com/file/d/1Ao53-plEnTX7V3Ib5X0nuDXJGlMFQPBx/view?usp=sharing
+    - term: 2024-I
+      name: Álgebra abstracta I
+      syllabus: https://drive.google.com/file/d/19gwZ_2vuo0b8k5V5JitK2vdcCkUsY_kI/view?usp=sharing
+    - term: 2023-II
+      name: Cálculo diferencial
+      syllabus: https://drive.google.com/file/d/14DKz4Z25CI2slOX90CvD8Mye029FNmvS/view?usp=sharing
+
+- institution: Universidad ECCI
+  period: "2023"
+  courses:
+    - term: 2023-I
+      name: Álgebra lineal
+      syllabus: https://drive.google.com/file/d/1aMuhAtr1qtOFmi_glWwDDeNtpvBX_3k_/view?usp=sharing
+    - term: 2023-I
+      name: Cálculo integral
+      syllabus: https://drive.google.com/file/d/1Rp-i78A9MwGN_oR22K9Of5i0hyhL3Nxk/view?usp=sharing
+    - term: 2023-I
+      name: Ecuaciones diferenciales
+      syllabus: https://drive.google.com/file/d/1_sQ3ejLvFVLb_T2Z5RE0HP-ncbunfyIs/view?usp=sharing
+    - term: 2023-I
+      name: Estadística
+      syllabus: https://drive.google.com/file/d/1RzkQO6HI-1xeMAC6aaEJQ37k6WzJP_SN/view?usp=sharing
+    - term: 2023-I
+      name: Métodos numéricos
+      syllabus: https://drive.google.com/file/d/1_SDAlHhpqlWoe729DHiyu8xrdlCi-OKx/view?usp=sharing
+    - term: 2023-I
+      name: Matemáticas especiales I
+      syllabus: https://drive.google.com/file/d/1SRCfSmtAmbbPyaficJuAC_SozMNN-Qv1/view?usp=sharing
+  photos:
+    - ecci-1.jpg
+    - ecci-2.jpg
+
+- institution: Universidad Nacional de Colombia
+  period: 2017–2023
+  courses:
+    - term: 2022-II
+      name: Álgebra lineal
+    - term: 2021-II
+      name: "Tópicos avanzados de álgebra I: Álgebras de Hopf"
+    - term: 2021-I
+      name: Cálculo diferencial
+    - term: 2020-II
+      name: Cálculo diferencial
+    - term: 2020-I
+      name: Cálculo integral
+    - term: 2019-II
+      name: Álgebra lineal
+    - term: 2018-II
+      name: Cálculo diferencial
+    - term: 2018-I
+      name: Álgebra lineal
+    - term: 2017-II
+      name: Cálculo integral

@@ -1,0 +1,557 @@
+# Generado por herramientas/generar-listas.py desde Profesional/Eventos/Histórico.xlsx.
+# No lo edites a mano: cambia el Histórico y vuelve a correr el guion.
+- number: 1
+  year: '2026'
+  event: ALTENCOA11
+  event_url: https://www.udenar.edu.co/altencoa-11-2026/
+  institution: Universidad de Nariño
+  country: Colombia
+  date: October 2026
+  date_es: octubre de 2026
+  talk: true
+- number: 2
+  year: '2026'
+  event: Nuestro Encuentro
+  institution: Universidad Pedagógica y Tecnológica de Colombia
+  country: Colombia
+  virtual: true
+  date: September 2026
+  date_es: septiembre de 2026
+  talk: true
+- number: 3
+  year: '2026'
+  event: Seminario de Álgebra
+  institution: Pontificia Universidad Javeriana
+  country: Colombia
+  virtual: true
+  date: August 2026
+  date_es: agosto de 2026
+  talk: true
+- number: 4
+  year: '2026'
+  event: ICMAM Latin America 2026
+  event_url: https://sites.google.com/view/icmamlatinamerica2026/home
+  institution: Universidad Pedagógica y Tecnológica de Colombia
+  country: Colombia
+  virtual: true
+  date: July 2026
+  date_es: julio de 2026
+- number: 5
+  year: '2026'
+  event: Seminario de Topología Rafael Isaacs
+  event_url: https://jcamargo-bot.github.io/index.html
+  institution: Universidad Industrial de Santander
+  country: Colombia
+  date: 2026-1
+  date_es: 2026-1
+  talk: true
+- number: 6
+  year: '2025'
+  event: XIII Simposio Nororiental de Matemáticas
+  event_url: https://eventos.uis.edu.co/simposio-nororiental-de-matematicas/
+  institution: Universidad Industrial de Santander
+  country: Colombia
+  date: December 2025
+  date_es: diciembre de 2025
+  talk: true
+- number: 7
+  year: '2025'
+  event: II Encuentro de Matemáticas y Ciencias de La Computación
+  event_url: https://ciencias.bogota.unal.edu.co/eventos/encuentro-de-matematicas-y-ciencias-de-la-computacion/
+  institution: Universidad Nacional de Colombia
+  country: Colombia
+  date: November 2025
+  date_es: noviembre de 2025
+  talk: true
+- number: 8
+  year: '2025'
+  event: VII Simposio de Topología Carlos Javier Ruiz Salguero
+  event_url: https://ciencias.bogota.unal.edu.co/eventos/simposio_topologia/
+  institution: Universidad Nacional de Colombia
+  country: Colombia
+  date: October 2025
+  date_es: octubre de 2025
+  talk: true
+- number: 9
+  year: '2025'
+  event: Seminario del Grupo de Investigación ALCOM
+  event_url: https://uis.edu.co/fc-gruinv-alcom-es/
+  institution: Universidad Industrial de Santander
+  country: Colombia
+  date: 2025-2
+  date_es: 2025-2
+  talk: true
+- number: 10
+  year: '2025'
+  event: XXIV Congreso Colombiano de Matemáticas
+  event_url: https://scm.org.co/web/congresos/congreso-colombiano-de-matematicas/
+  institution: Universidad Tecnológica de Pereira
+  country: Colombia
+  date: June 2025
+  date_es: junio de 2025
+  talk: true
+- number: 11
+  year: '2025'
+  event: Seminario del Grupo de Investigación ALCOM
+  event_url: https://uis.edu.co/fc-gruinv-alcom-es/
+  institution: Universidad Industrial de Santander
+  country: Colombia
+  date: 2025-1
+  date_es: 2025-1
+  talk: true
+- number: 12
+  year: '2024'
+  event: Quantum 24 – Colloquium on Algebras and Representations
+  event_url: https://www.mate.unlp.edu.ar/~ggarcia/Quantum24/
+  institution: Universidad Nacional de La Plata
+  country: Argentina
+  date: August 2024
+  date_es: agosto de 2024
+  talk: true
+- number: 13
+  year: '2024'
+  event: XXIV Coloquio Latinoamericano de Álgebra
+  event_url: https://cla2024.mat.uc.cl/
+  institution: Pontificia Universidad Católica de Chile
+  country: Chile
+  date: July 2024
+  date_es: julio de 2024
+  talk: true
+- number: 14
+  year: '2024'
+  event: V Encuentro Matemático del Caribe
+  event_url: https://repositorio.utb.edu.co/entities/publication/5de90b30-c79a-40ee-970a-aec7d6f0aaea
+  institution: Universidad Tecnológica de Bolívar
+  country: Colombia
+  date: July 2024
+  date_es: julio de 2024
+  talk: true
+- number: 15
+  year: '2023'
+  event: XII Simposio Nororiental de Matemática
+  event_url: https://matematicas.uis.edu.co/?q=node/734
+  institution: Universidad Industrial de Santander
+  country: Colombia
+  date: December 2023
+  date_es: diciembre de 2023
+  talk: true
+- number: 16
+  year: '2023'
+  event: I Encuentro Nacional en Anillos de Grupos y Tópicos Relacionados
+  event_url: https://sites.google.com/view/1encuentrogr/inicio?authuser=0
+  institution: Universidad Industrial de Santander
+  country: Colombia
+  virtual: true
+  date: September 2023
+  date_es: septiembre de 2023
+  talk: true
+- number: 17
+  year: '2023'
+  event: Hopf Days in Brussels 2023
+  event_url: https://sites.google.com/view/hopfdaysbrussels2023/home?authuser=0
+  institution: Université libre de Bruxelles
+  country: Belgium
+  date: September 2023
+  date_es: septiembre de 2023
+  talk: true
+- number: 63
+  year: '2023'
+  event: ICMAM Satellite Conference on Algebra, Combinatorics and Number Theory 2023
+  event_url: https://sites.google.com/view/icmam-latin-america/home
+  virtual: true
+  date: September 2023
+  date_es: septiembre de 2023
+- number: 18
+  year: '2023'
+  event: XXIII Congreso Colombiano de Matemáticas
+  event_url: https://scm.org.co/eventos/ccm2023/
+  institution: Universidad Pedagógica y Tecnológica de Colombia
+  country: Colombia
+  date: June 2023
+  date_es: junio de 2023
+  talk: true
+- number: 19
+  year: '2022'
+  event: Winter School on Noncommutative Geometry and Geometric Analysis
+  event_url: https://villadeleyvaschool.uniandes.edu.co/SummerSchool/summer-2022/
+  institution: Villa de Leyva
+  country: Colombia
+  date: December 2022
+  date_es: diciembre de 2022
+- number: 20
+  year: '2022'
+  event: Encuentro Nacional de Estudiantes de Matemática
+  event_url: https://sites.google.com/view/enemat2022/inicio
+  institution: Pontificia Universidad Católica de Chile
+  country: Chile
+  date: November 2022
+  date_es: noviembre de 2022
+  talk: true
+- number: 21
+  year: '2022'
+  event: 'Quantum Symmetries: Tensor Categories, TQFT, Vertex Algebras'
+  event_url: https://sites.google.com/view/crm-2022-qs/home
+  institution: Centre de Recherches Mathématiques
+  country: Canada
+  virtual: true
+  date: Oct–Nov 2022
+  date_es: oct–nov 2022
+- number: 22
+  year: '2022'
+  event: MiniSimposio Álgebra y Teoría de Categorías
+  event_url: https://drive.google.com/file/d/1wzwUOdnNjEa5LZerNjqB3UMsbzEVkIP_/view?usp=sharing
+  institution: Pontificia Universidad Javeriana
+  country: Colombia
+  date: October 2022
+  date_es: octubre de 2022
+  talk: true
+- number: 23
+  year: '2022'
+  event: ICMAM – Int. Conf. on Multidisciplinary Aspects in Mathematics
+  event_url: https://web.archive.org/web/20230331092944/https://sites.google.com/view/matematicasunivalleicmam2022/home
+  institution: Universidad del Valle
+  country: Colombia
+  virtual: true
+  date: October 2022
+  date_es: octubre de 2022
+- number: 24
+  year: '2022'
+  event: Noncommutative Geometry and Noncommutative Invariant Theory
+  event_url: http://www.birs.ca/events/2022/5-day-workshops/22w5084
+  institution: Banff International Research Station
+  country: Canada
+  virtual: true
+  date: September 2022
+  date_es: septiembre de 2022
+  talk: true
+- number: 25
+  year: '2022'
+  event: Categories and Companions Symposium 2022
+  event_url: https://categories-and-companions.github.io/
+  institution: MATRIX
+  country: Australia
+  virtual: true
+  date: September 2022
+  date_es: septiembre de 2022
+  talk: true
+- number: 26
+  year: '2022'
+  event: Hopf Algebras, Monoidal Categories and Related Topics
+  event_url: https://hopfconferencebuch.wixsite.com/website
+  institution: Institute of Mathematics of the Romanian Academy
+  country: Romania
+  virtual: true
+  date: July 2022
+  date_es: julio de 2022
+  talk: true
+- number: 27
+  year: '2022'
+  event: Fulbright Enrichment Seminar
+  event_url: https://web.cvent.com/event/ee64804c-1fe0-4ab8-bd8b-7562dce0d147
+  institution: Washington, D.C.
+  country: USA
+  date: May 2022
+  date_es: mayo de 2022
+- number: 28
+  year: '2022'
+  event: Rice AG-NT Seminar
+  event_url: https://math.rice.edu/~notlaw/AGNTseminar.html
+  institution: Rice University
+  country: USA
+  date: Spring 2022
+  date_es: primavera de 2022
+- number: 29
+  year: '2022'
+  event: Coloquio de Matemáticas – Estudiantes
+  institution: Universidad Nacional de Colombia
+  country: Colombia
+  virtual: true
+  date: April 2022
+  date_es: abril de 2022
+  talk: true
+- number: 30
+  year: '2022'
+  event: Joint Mathematics Meetings (AMS)
+  event_url: https://www.jointmathematicsmeetings.org/meetings/national/jmm2022/2268_intro
+  institution: American Mathematical Society
+  country: USA
+  virtual: true
+  date: April 2022
+  date_es: abril de 2022
+  talk: true
+- number: 31
+  year: '2022'
+  event: CONVImaTE 2022
+  event_url: https://sites.google.com/view/convimate
+  institution: Universidad del Valle
+  country: Colombia
+  virtual: true
+  date: January 2022
+  date_es: enero de 2022
+  talk: true
+- number: 32
+  year: '2021'
+  event: Rice AG-NT Seminar
+  event_url: https://math.rice.edu/~notlaw/AGNTseminar.html
+  institution: Rice University
+  country: USA
+  date: Fall 2021
+  date_es: otoño de 2021
+- number: 33
+  year: '2021'
+  event: V Simposio de Topología Carlos Javier Ruiz Salguero
+  event_url: https://ciencias.bogota.unal.edu.co/wp-content/uploads/Programacion_5_simposio_de_topologia.pdf
+  institution: Universidad Nacional de Colombia
+  country: Colombia
+  virtual: true
+  date: September 2021
+  date_es: septiembre de 2021
+- number: 34
+  year: '2021'
+  event: VI CLAM – Congreso Latinoamericano de Matemáticos
+  event_url: https://clam2021.cmat.edu.uy/
+  country: Uruguay
+  virtual: true
+  date: September 2021
+  date_es: septiembre de 2021
+- number: 35
+  year: '2021'
+  event: Mathematical Congress of the Americas
+  event_url: https://web.archive.org/web/20210921075340/https://mca2021.dm.uba.ar/en/
+  institution: Universidad de Buenos Aires
+  country: Argentina
+  virtual: true
+  date: July 2021
+  date_es: julio de 2021
+  talk: true
+- number: 36
+  year: '2021'
+  event: Categories and Companions Symposium 2021
+  event_url: https://www.matrix-inst.org.au/events/phd-student-symposium-categories-and-companions/
+  institution: MATRIX
+  country: Australia
+  virtual: true
+  date: June 2021
+  date_es: junio de 2021
+- number: 37
+  year: '2021'
+  event: AMS Central Sectional Meeting
+  event_url: http://www.ams.org/meetings/sectional/2286_program_saturday.html#2286:SS5A
+  institution: University of Cincinnati
+  country: USA
+  virtual: true
+  date: April 2021
+  date_es: abril de 2021
+  talk: true
+- number: 38
+  year: '2021'
+  event: AMS Eastern Sectional Meeting
+  event_url: http://www.ams.org/meetings/sectional/2284_program.html
+  institution: Brown University
+  country: USA
+  virtual: true
+  date: March 2021
+  date_es: marzo de 2021
+  talk: true
+- number: 39
+  year: '2021'
+  event: AMS Joint Mathematics Meetings
+  event_url: https://jointmathematicsmeetings.org/meetings/national/jmm2021/2247_intro
+  institution: American Mathematical Society
+  country: USA
+  virtual: true
+  date: January 2021
+  date_es: enero de 2021
+- number: 40
+  year: '2020'
+  event: SNAD – Seattle Noncommutative Algebra Day
+  event_url: https://sites.math.washington.edu/~zhang/SeattleAlgebraDay2020Dec/index.html
+  institution: University of Washington
+  country: USA
+  virtual: true
+  date: December 2020
+  date_es: diciembre de 2020
+  talk: true
+- number: 41
+  year: '2020'
+  event: Online CIMPA Pre-School "Algebraic Methods in Topology"
+  event_url: https://web.archive.org/web/20250520160202/https://www.cimpa.info/en/node/6988
+  institution: Universidad de El Salvador
+  country: El Salvador
+  virtual: true
+  date: December 2020
+  date_es: diciembre de 2020
+- number: 42
+  year: '2020'
+  event: IV International Colloquium Alexander Zavadskij
+  event_url: https://researchseminars.org/seminar/ICRAAZ
+  institution: Universidad Nacional de Colombia
+  country: Colombia
+  virtual: true
+  date: November 2020
+  date_es: noviembre de 2020
+- number: 43
+  year: '2020'
+  event: ICMAM – Multidisciplinary Aspects in Mathematics
+  event_url: https://sites.google.com/view/math08conference
+  institution: Universidad del Valle
+  country: Colombia
+  virtual: true
+  date: October 2020
+  date_es: octubre de 2020
+- number: 44
+  year: '2020'
+  event: Escuela de Álgebra Amarun (1st Ed.)
+  event_url: https://amarun.org/index.php/actividades/cursos
+  institution: Escuela Politécnica Nacional
+  country: Ecuador
+  virtual: true
+  date: October 2020
+  date_es: octubre de 2020
+- number: 45
+  year: '2020'
+  event: EVAH – Encuentro Virtual de Álgebra Homológica
+  event_url: https://sites.google.com/view/evah2020/inicio
+  institution: Universidad de Buenos Aires, Universidad Nacional de Mar del Plata, Universidad Nacional del Sur
+  country: Argentina
+  virtual: true
+  date: August 2020
+  date_es: agosto de 2020
+  talk: true
+- number: 46
+  year: '2020'
+  event: IV Simposio de Topología Carlos Javier Ruiz Salguero
+  event_url: https://ciencias.bogota.unal.edu.co/wp-content/uploads/Afiche_IV_Simposio_de_Topologia.pdf
+  institution: Universidad Nacional de Colombia
+  country: Colombia
+  date: January 2020
+  date_es: enero de 2020
+- number: 47
+  year: '2019'
+  event: CIMPA School "IV Escuela Latinoamericana de Geometría Algebraica"
+  event_url: https://cimpa.info/en/node/6233
+  institution: Universidad de Talca
+  country: Chile
+  date: December 2019
+  date_es: diciembre de 2019
+- number: 48
+  year: '2019'
+  event: 'Workshop "Interacciones Matemáticas: Geometría y Álgebra"'
+  event_url: https://revistas.unal.edu.co/index.php/bolma/article/view/85499
+  institution: Universidad Nacional de Colombia
+  country: Colombia
+  date: September 2019
+  date_es: septiembre de 2019
+  talk: true
+- number: 49
+  year: '2019'
+  event: elENA – IX Encuentro Nacional de Álgebra
+  event_url: http://elenaix.dm.uba.ar/
+  institution: La Falda
+  country: Argentina
+  date: July–August 2019
+  date_es: julio–agosto de 2019
+  talk: true
+- number: 50
+  year: '2019'
+  event: CIMPA School "Hopf Algebras and Tensor Categories"
+  event_url: https://www.cimpa.info/en/node/6226
+  institution: Universidad Nacional de Córdoba
+  country: Argentina
+  date: July–August 2019
+  date_es: julio–agosto de 2019
+  talk: true
+- number: 51
+  year: '2019'
+  event: CIMPA Research School "Quantum Symmetries"
+  event_url: https://www.cimpa.info/en/node/6214
+  institution: Universidad de los Andes
+  country: Colombia
+  date: June–July 2019
+  date_es: junio–julio de 2019
+  talk: true
+- number: 52
+  year: '2019'
+  event: XXII Congreso Colombiano de Matemáticas
+  event_url: https://scm.org.co/ccm2019/
+  institution: Universidad del Cauca
+  country: Colombia
+  date: June 2019
+  date_es: junio de 2019
+  talk: true
+- number: 53
+  year: '2018'
+  event: XIV Seminario de Formación Docente
+  institution: Universidad Nacional de Colombia
+  country: Colombia
+  date: July 2018
+  date_es: julio de 2018
+- number: 54
+  year: '2018'
+  event: UN Encuentro de Matemáticas
+  institution: Universidad Nacional de Colombia
+  country: Colombia
+  date: July 2018
+  date_es: julio de 2018
+- number: 55
+  year: '2018'
+  event: XIII Seminario de Formación Docente
+  institution: Universidad Nacional de Colombia
+  country: Colombia
+  date: January 2018
+  date_es: enero de 2018
+- number: 56
+  year: '2018'
+  event: Primer Encuentro de Álgebra y Topología
+  event_url: https://sites.google.com/view/algebra-and-topology/inicio
+  institution: Universidad Nacional de Colombia
+  country: Colombia
+  date: January 2018
+  date_es: enero de 2018
+- number: 57
+  year: '2017'
+  event: XII Seminario de Formación Docente – Tertulias Académicas
+  institution: Universidad Nacional de Colombia
+  country: Colombia
+  date: September - November 2017
+  date_es: septiembre - noviembre de 2017
+- number: 58
+  year: '2017'
+  event: III Simposio de Topología Carlos Javier Ruiz Salguero
+  event_url: https://ciencias.bogota.unal.edu.co/wp-content/uploads/Afiche_III_Simposio_de_Topologia.pdf
+  institution: Universidad Nacional de Colombia
+  country: Colombia
+  date: September 2017
+  date_es: septiembre de 2017
+- number: 59
+  year: '2017'
+  event: XXI Congreso Colombiano de Matemáticas
+  event_url: http://www.scm.org.co/eventos/ccm2017/
+  institution: Universidad Nacional de Colombia
+  country: Colombia
+  date: June 2017
+  date_es: junio de 2017
+  talk: true
+- number: 60
+  year: '2016'
+  event: Matemáticas por Estudiantes
+  event_url: https://www.facebook.com/matematicasporestudiantes
+  institution: Universidad de los Andes
+  country: Colombia
+  date: November 2016
+  date_es: noviembre de 2016
+  talk: true
+- number: 61
+  year: '2016'
+  event: II International Colloquium Alexander Zavadskij
+  institution: Universidad Nacional de Colombia
+  country: Colombia
+  date: October 2016
+  date_es: octubre de 2016
+- number: 62
+  year: '2016'
+  event: UN Encuentro de Matemáticas
+  institution: Universidad Nacional de Colombia
+  country: Colombia
+  date: June 2016
+  date_es: junio de 2016

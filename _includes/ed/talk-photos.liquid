@@ -1,0 +1,7 @@
+{%- assign lang = page.lang | default: 'en' -%}
+{%- assign L = site.data.i18n[lang] -%}
+<ul class="ed-photos ed-photos--wide" aria-label="{{ L.photos }}">
+  <li><figure><img src="{{ '/assets/img/photos/thumbs/talk-1.jpg' | relative_url }}" data-zoom-src="{{ '/assets/img/photos/talk-1.jpg' | relative_url }}" data-zoomable alt="{{ L.talk_photo_alt }}" loading="lazy"></figure></li>
+  <li><figure><img src="{{ '/assets/img/photos/thumbs/talk-2.jpg' | relative_url }}" data-zoom-src="{{ '/assets/img/photos/talk-2.jpg' | relative_url }}" data-zoomable alt="{{ L.talk_photo_alt }}" loading="lazy"></figure></li>
+  <li><figure><img src="{{ '/assets/img/photos/thumbs/blackboard.jpg' | relative_url }}" data-zoom-src="{{ '/assets/img/photos/blackboard.jpg' | relative_url }}" data-zoomable alt="{{ L.blackboard_alt }}" loading="lazy"></figure></li>
+</ul>

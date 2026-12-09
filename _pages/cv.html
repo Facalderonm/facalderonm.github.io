@@ -1,0 +1,22 @@
+---
+layout: editorial
+title: CV
+permalink: /cv/
+lang: en
+ref: cv
+nav: true
+nav_order: 5
+kicker: CV
+heading: Curriculum vitae
+description: Curriculum vitae of Fabio Alejandro Calderón Mateus (PDF).
+lede: >-
+  My academic curriculum vitae, as a PDF. It is also available in CvLAC, Colombia's national system.
+---
+{%- assign c = site.data.contact -%}
+<p>
+  <a class="ed-button" href="{{ c.cv_url }}">{{ site.data.i18n.en.open_pdf }} <span aria-hidden="true">&raquo;</span></a>
+  {%- for p in c.profiles %}{% if p.label == "CvLAC" %}
+  <a class="ed-button ed-button--quiet" href="{{ p.url }}">CvLAC <span aria-hidden="true">&raquo;</span></a>
+  {%- endif %}{% endfor %}
+</p>
+<iframe class="ed-embed" src="{{ c.cv_preview_url }}" title="Curriculum vitae (PDF)" loading="lazy"></iframe>

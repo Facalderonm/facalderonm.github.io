@@ -1,0 +1,91 @@
+{%- comment -%}
+  Local override of the al_folio_core header.
+  Adds the English/Spanish switch: each page declares "lang" (en or es) and "ref"
+  (the same key in both languages). The menu shows only the pages of the current language.
+{%- endcomment -%}
+{%- assign page_lang = page.lang | default: site.lang -%}
+{%- assign L = site.data.i18n[page_lang] -%}
+{%- if page_lang == 'es' -%}{%- assign alt_lang = 'en' -%}{%- else -%}{%- assign alt_lang = 'es' -%}{%- endif -%}
+{%- assign home_page = site.pages | where: 'ref', 'about' | where: 'lang', page_lang | first -%}
+{%- assign alt_page = nil -%}
+{%- if page.ref -%}
+  {%- assign alt_page = site.pages | where: 'ref', page.ref | where: 'lang', alt_lang | first -%}
+{%- endif -%}
+{%- if alt_page -%}
+  {%- assign alt_url = alt_page.url | relative_url -%}
+{%- else -%}
+  {%- assign alt_home = site.pages | where: 'ref', 'about' | where: 'lang', alt_lang | first -%}
+  {%- assign alt_url = alt_home.url | relative_url -%}
+{%- endif -%}
+<header>
+  <nav id="navbar" class="navbar navbar-light navbar-expand-sm {% if site.navbar_fixed %}fixed-top{% else %}sticky-top{% endif %}" role="navigation">
+    <div class="container">
+      <a class="navbar-brand title font-weight-lighter" href="{{ home_page.url | relative_url }}">{{ site.title }}</a>
+      <button
+        class="navbar-toggler collapsed navbar-toggler-main"
+        type="button"
+        data-nav-toggle="navbarNav"
+        aria-controls="navbarNav"
+        aria-expanded="false"
+        aria-label="{{ L.toggle_nav }}"
+      >
+        <span class="sr-only">{{ L.toggle_nav }}</span>
+        <span class="icon-bar top-bar"></span>
+        <span class="icon-bar middle-bar"></span>
+        <span class="icon-bar bottom-bar"></span>
+      </button>
+      <div class="collapse navbar-collapse navbar-collapse-main" id="navbarNav">
+        <ul class="navbar-nav navbar-menu-list flex-nowrap">
+          {%- assign sorted_pages = site.pages | sort: 'nav_order' -%}
+          {%- for p in sorted_pages -%}
+            {%- if p.nav and p.lang == page_lang -%}
+              {%- assign active = false -%}
+              {%- if page.url == p.url -%}
+                {%- assign active = true -%}
+              {%- elsif p.ref != 'about' and page.url contains p.url -%}
+                {%- assign active = true -%}
+              {%- endif %}
+          <li class="nav-item{% if active %} active{% endif %}">
+            <a class="nav-link" href="{{ p.url | relative_url }}"{% if active %} aria-current="page"{% endif %}>{{ p.title }}</a>
+          </li>
+            {%- endif -%}
+          {%- endfor %}
+          <li class="nav-item ed-lang">
+            <a class="nav-link" href="{{ alt_url }}" hreflang="{{ alt_lang }}" lang="{{ alt_lang }}" title="{{ L.switch_title }}" data-lang-switch="{{ alt_lang }}">{{ L.switch_label }}</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+</header>
+<script>
+  /* Language choice. An explicit choice (the ES/EN link) is kept in localStorage and wins.
+     Without one, a first visit to an English page goes to the Spanish version when the
+     visitor's time zone is in a Spanish-speaking country or the browser's first language is
+     Spanish. No data leaves the browser. */
+  (function () {
+    var KEY = "site-lang";
+    var current = "{{ page_lang }}";
+    var target = "{% if alt_page %}{{ alt_url }}{% endif %}";
+    document.addEventListener("click", function (e) {
+      var a = e.target && e.target.closest ? e.target.closest("[data-lang-switch]") : null;
+      if (a) {
+        try { localStorage.setItem(KEY, a.getAttribute("data-lang-switch")); } catch (err) {}
+      }
+    });
+    if (!target) return;
+    var chosen = null;
+    try { chosen = localStorage.getItem(KEY); } catch (err) {}
+    if (chosen) {
+      if (chosen !== current) location.replace(target);
+      return;
+    }
+    if (current !== "en") return;
+    try { if (sessionStorage.getItem(KEY + "-auto")) return; sessionStorage.setItem(KEY + "-auto", "1"); } catch (err) {}
+    var tz = "";
+    try { tz = Intl.DateTimeFormat().resolvedOptions().timeZone || ""; } catch (err) {}
+    var spanishZone = /^(America\/(Argentina\/.+|Asuncion|Bogota|Caracas|Costa_Rica|El_Salvador|Guatemala|Guayaquil|Havana|La_Paz|Lima|Managua|Mexico_City|Monterrey|Merida|Cancun|Chihuahua|Hermosillo|Mazatlan|Tijuana|Matamoros|Bahia_Banderas|Ojinaga|Ciudad_Juarez|Montevideo|Panama|Puerto_Rico|Santiago|Punta_Arenas|Santo_Domingo|Tegucigalpa)|Europe\/Madrid|Atlantic\/Canary|Africa\/Ceuta|Pacific\/(Easter|Galapagos))$/.test(tz);
+    var first = ((navigator.languages && navigator.languages[0]) || navigator.language || "").toLowerCase();
+    if (spanishZone || first.indexOf("es") === 0) location.replace(target);
+  })();
+</script>

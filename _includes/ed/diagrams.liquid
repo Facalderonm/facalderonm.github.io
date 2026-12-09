@@ -1,0 +1,20 @@
+{%- assign lang = page.lang | default: 'en' -%}
+{%- assign L = site.data.i18n[lang] -%}
+<div class="ed-diagrams" role="group" aria-label="{{ L.diagrams_label }}">
+  <figure>
+    <img src="{{ '/assets/img/diagrams/bialgebra.svg' | relative_url }}" alt="{{ L.diagram_bialgebra }}">
+    <figcaption>{{ L.diagram_bialgebra }}</figcaption>
+  </figure>
+  <figure>
+    <img src="{{ '/assets/img/diagrams/antipode.svg' | relative_url }}" alt="{{ L.diagram_antipode }}">
+    <figcaption>{{ L.diagram_antipode }}</figcaption>
+  </figure>
+  <figure>
+    <img src="{{ '/assets/img/diagrams/yang-baxter.svg' | relative_url }}" alt="{{ L.diagram_yang_baxter }}">
+    <figcaption>{{ L.diagram_yang_baxter }}</figcaption>
+  </figure>
+  <figure>
+    <img src="{{ '/assets/img/diagrams/partial-action.svg' | relative_url }}" alt="{{ L.diagram_partial }}">
+    <figcaption>{{ L.diagram_partial }}</figcaption>
+  </figure>
+</div>

@@ -1,0 +1,55 @@
+# Other works, newest first (content of the old site, 2026-12-08).
+- year: 2023
+  title: Beamer template for Universidad Nacional de Colombia
+  title_es: Plantilla de Beamer para la Universidad Nacional de Colombia
+  links:
+    - label: Template
+      url: https://es.overleaf.com/latex/templates/universidad-nacional-de-colombia-plantilla-de-beamer-espanol/vntkpcfwjkxb
+  remark: >-
+    A Beamer template for presentations in Spanish at the National University of Colombia.
+    Although not officially endorsed, it follows the university's visual identity guidelines.
+  remark_es: >-
+    Plantilla de Beamer para presentaciones en español en la Universidad Nacional de Colombia.
+    No es oficial, pero sigue la guía de identidad visual de la universidad.
+
+- year: 2021
+  title: Lecture notes on Hopf algebras (in Spanish)
+  title_es: Notas de clase sobre álgebras de Hopf
+  lectures:
+    - https://drive.google.com/file/d/1BnqbuDbi8znRjyd2pPWdllvIUmNRuBiu/view?usp=sharing
+    - https://drive.google.com/file/d/1Bf1Klu-NSlKN8ReqZqech234Uo9UPztv/view?usp=sharing
+    - https://drive.google.com/file/d/1BNNJXOnubBPgxsEUq3WLyEPzmcxLI2WF/view?usp=drive_link
+    - https://drive.google.com/file/d/1BeZHoteqdksJul33_CQWJc5GfHHf-vHg/view?usp=drive_link
+    - https://drive.google.com/file/d/1BaEKUL3xiBbzmt2nsgA1tZrP1RdEC7hb/view?usp=drive_link
+    - https://drive.google.com/file/d/1BVi9gCxcKKHiin2KKTypDT-Q1I_LRn_W/view?usp=drive_link
+    - https://drive.google.com/file/d/1BV7GYRdiMxzuQb7aeXA3mhuMf4hFUfSW/view?usp=drive_link
+    - ""
+    - https://drive.google.com/file/d/1B1Dud1bso0c-ktIUyOuk1xKpr8gR8Mqc/view?usp=drive_link
+    - https://drive.google.com/file/d/1BBiXMfk6rUWU_SH1lYXs7giGjXMjbkUi/view?usp=sharing
+    - https://drive.google.com/file/d/1B82zFjkqS8ooB8Icz7TPhLqo5Z0u2oDc/view?usp=drive_link
+    - https://drive.google.com/file/d/1B5dOSyHTdEHO-ELAsvTKtR8HvjqoSetC/view?usp=drive_link
+  remark: >-
+    These are informal notes from a 2021 course at Universidad Nacional de Colombia.
+    They may contain mistakes or typos.
+  remark_es: >-
+    Notas informales de un curso de 2021 en la Universidad Nacional de Colombia.
+    Pueden tener errores o erratas.
+
+- year: 2019
+  title: Una guía para escribir matemáticas
+  subtitle: Translation to Spanish of “A Guide to Writing Mathematics” by Dr. Kevin P. Lee
+  subtitle_es: Traducción al español de «A Guide to Writing Mathematics», del Dr. Kevin P. Lee
+  coauthors:
+    - name: Alexander Leguizamón
+      url: https://alexaleg.github.io/
+  links:
+    - label: Document (Spanish)
+      url: https://drive.google.com/file/d/1Fg3acKJ9pgjCRQ-lbmtKWtQQG56RjU_W/view?usp=sharing
+    - label: Original
+      url: https://web.cs.ucdavis.edu/~amenta/w10/writingman.pdf
+  remark: >-
+    This is not a literal translation. It was created for local educational use. The author's
+    name appears only to credit the original, not to imply collaboration or approval.
+  remark_es: >-
+    No es una traducción literal. Se hizo para uso educativo local. El nombre del autor aparece
+    solo para dar crédito al original, no para sugerir colaboración ni aprobación.

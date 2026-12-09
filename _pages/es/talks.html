@@ -1,0 +1,34 @@
+---
+layout: editorial
+title: Charlas
+permalink: /es/charlas/
+lang: es
+ref: talks
+nav: true
+nav_order: 2
+kicker: Charlas
+heading: Charlas y eventos
+ornament: trefoil.svg
+description: Charlas, minicursos y pósteres de Fabio Calderón, y los congresos y seminarios a los que ha asistido.
+lede: >-
+  Charlas, minicursos y pósteres desde 2016, cada uno en el idioma en que lo presenté, y después los congresos,
+  seminarios y talleres a los que he asistido.
+---
+<p class="ed-note">{{ site.data.i18n.es.broken_note }}</p>
+
+{% include ed/talk-photos.liquid %}
+
+<section class="ed-section" id="talks" style="margin-top: 3rem">
+  <h2 class="ed-section-title"><span class="ed-num">01</span>Charlas, minicursos y pósteres <span class="ed-item__kind">({{ site.data.talks | size }})</span></h2>
+  {% include ed/talks.liquid %}
+</section>
+
+<section class="ed-section" id="attended">
+  <h2 class="ed-section-title"><span class="ed-num">02</span>Congresos, seminarios y talleres a los que he asistido <span class="ed-item__kind">({{ site.data.attended | size }})</span></h2>
+  {% include ed/attended.liquid %}
+</section>
+
+<section class="ed-section" id="places">
+  <h2 class="ed-section-title"><span class="ed-num">03</span>Lugares a los que me han llevado las matemáticas…</h2>
+  {% include ed/places.liquid %}
+</section>
