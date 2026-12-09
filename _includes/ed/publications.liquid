@@ -7,10 +7,16 @@
     <div>
       <p class="ed-item__title">{{ p.title }}</p>
       <p class="ed-item__meta"><i>{{ p.venue }}</i>{% if p.coauthors %} · {{ L.joint_with }} {% for a in p.coauthors %}{% if a.url %}<a href="{{ a.url }}">{{ a.name }}</a>{% else %}{{ a.name }}{% endif %}{% unless forloop.last %}, {% endunless %}{% endfor %}{% endif %}</p>
+      {%- if p.abstract %}
+      <details class="ed-abstract">
+        <summary>{{ L.abstract }}</summary>
+        <p>{{ p.abstract }}</p>
+      </details>
+      {%- endif %}
     </div>
     <span class="ed-item__links">
-      {%- if p.url %}<a href="{{ p.url }}">{{ L.journal }} &raquo;</a>{% endif -%}
-      {%- if p.arxiv %}<a href="{{ p.arxiv }}">arXiv &raquo;</a>{% endif -%}
+      {%- if p.url %}<a href="{{ p.url }}">{{ L.journal }}</a>{% endif -%}
+      {%- if p.arxiv %}<a href="{{ p.arxiv }}">arXiv</a>{% endif -%}
     </span>
   </li>
   {%- endfor %}

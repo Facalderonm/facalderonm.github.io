@@ -796,3 +796,96 @@ footer.sticky-bottom a {
 .navbar.navbar-light .navbar-nav .nav-item.ed-lang .nav-link:hover {
   color: var(--ed-ink);
 }
+
+/* Material labels in brackets ----------------------------------------------------- */
+
+.ed-item__links a {
+  border-bottom: none;
+  color: var(--ed-accent);
+  text-decoration: none;
+}
+
+.ed-item__links a::before {
+  content: "[ ";
+  color: var(--ed-soft);
+}
+
+.ed-item__links a::after {
+  content: " ]";
+  color: var(--ed-soft);
+}
+
+.ed-item__links a:hover {
+  color: var(--ed-ink);
+}
+
+/* Abstracts ------------------------------------------------------------------------- */
+
+.ed-abstract {
+  margin: 0.4rem 0 0;
+}
+
+.ed-abstract summary {
+  cursor: pointer;
+  font-family: var(--ed-mono);
+  font-size: 0.75rem;
+  color: var(--ed-accent);
+  list-style: none;
+}
+
+.ed-abstract summary::-webkit-details-marker {
+  display: none;
+}
+
+.ed-abstract summary::before {
+  content: "+ ";
+}
+
+.ed-abstract[open] summary::before {
+  content: "– ";
+}
+
+.ed-abstract p {
+  font-size: 0.9375rem;
+  line-height: 1.6;
+  margin: 0.5rem 0 0.25rem;
+  max-width: 48rem;
+}
+
+/* Talk filter ----------------------------------------------------------------------- */
+
+.ed-filter {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem 0.75rem;
+  font-family: var(--ed-mono);
+  font-size: 0.75rem;
+  margin: 0 0 1rem;
+}
+
+.ed-filter__label {
+  color: var(--ed-soft);
+}
+
+.ed-filter button,
+.ed-filter select {
+  font-family: var(--ed-mono);
+  font-size: 0.75rem;
+  color: var(--ed-ink);
+  background: transparent;
+  border: 1px solid var(--ed-line);
+  padding: 0.25rem 0.6rem;
+  cursor: pointer;
+}
+
+.ed-filter button[aria-pressed="true"] {
+  color: var(--ed-paper);
+  background: var(--ed-ink);
+  border-color: var(--ed-ink);
+}
+
+.ed-filter__count {
+  color: var(--ed-soft);
+  margin-left: auto;
+}

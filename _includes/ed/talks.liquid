@@ -1,16 +1,16 @@
 {%- assign lang = page.lang | default: 'en' -%}
 {%- assign L = site.data.i18n[lang] -%}
 {%- assign total = site.data.talks | size -%}
-<ol class="ed-list">
+<ol class="ed-list" id="talk-list">
   {%- for t in site.data.talks %}
   {%- if lang == 'es' %}{% assign date = t.date_es | default: t.date %}{% assign country = L.countries[t.country] | default: t.country %}{% else %}{% assign date = t.date %}{% assign country = t.country %}{% endif %}
-  <li class="ed-item">
+  <li class="ed-item" data-year="{{ t.year }}" data-kind="{{ t.kind | default: 'Talk' }}">
     <span class="ed-item__when">[{{ t.year }}]<small>{{ L.number }} {{ total | minus: t.number | plus: 1 }}</small></span>
     <div>
       <p class="ed-item__title">{% if t.kind %}<span class="ed-item__kind">{{ L.kinds[t.kind] | default: t.kind }}:</span>{% endif %}{{ t.title }}</p>
       <p class="ed-item__meta">{{ L.at }} {% if t.event_url %}<a href="{{ t.event_url }}"><b>{{ t.event }}</b></a>{% else %}<b>{{ t.event }}</b>{% endif %}{% if t.institution and country %} ({{ t.institution }}, {{ country }}){% elsif t.institution %} ({{ t.institution }}){% elsif country %} ({{ country }}){% endif %} · {{ date }}</p>
     </div>
-    <span class="ed-item__links">{% if t.material_url %}<a href="{{ t.material_url }}">{{ L.material[t.material] | default: t.material }} &raquo;</a>{% endif %}</span>
+    <span class="ed-item__links">{% if t.material_url %}<a href="{{ t.material_url }}">{{ L.material[t.material] | default: t.material }}</a>{% endif %}</span>
   </li>
   {%- endfor %}
 </ol>

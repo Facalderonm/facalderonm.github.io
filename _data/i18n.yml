@@ -31,6 +31,12 @@ en:
   lectures: "Lectures:"
   preprint: Preprint
   sections: Sections
+  abstract: Abstract
+  collaborators: Collaborators
+  filter: "Show:"
+  filter_all: All
+  filter_talks: Talks
+  filter_year: "Year:"
   photos: Photos
   talk_photo_alt: Fabio Calderón giving a talk
   blackboard_alt: Blackboard with mathematical notes
@@ -91,6 +97,12 @@ es:
   lectures: "Clases:"
   preprint: Preprint
   sections: Secciones
+  abstract: Resumen
+  collaborators: Colaboradores
+  filter: "Mostrar:"
+  filter_all: Todo
+  filter_talks: Charlas
+  filter_year: "Año:"
   photos: Fotos
   talk_photo_alt: Fabio Calderón durante una charla
   blackboard_alt: Tablero con notas de matemáticas

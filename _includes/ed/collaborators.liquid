@@ -1,0 +1,15 @@
+{%- comment -%}
+  Coauthors of the papers in _data/publications.yml, each once, in order of appearance.
+{%- endcomment -%}
+{%- assign seen = "|" -%}
+<ul class="ed-links ed-collaborators">
+  {%- for p in site.data.publications -%}
+    {%- for a in p.coauthors -%}
+      {%- assign key = "|" | append: a.name | append: "|" -%}
+      {%- unless seen contains key -%}
+        {%- assign seen = seen | append: a.name | append: "|" %}
+  <li>{% if a.url %}<a href="{{ a.url }}">{{ a.name }}</a>{% else %}{{ a.name }}{% endif %}</li>
+      {%- endunless -%}
+    {%- endfor -%}
+  {%- endfor %}
+</ul>

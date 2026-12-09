@@ -1,0 +1,5 @@
+{% comment %}
+  Local override of the al_folio_core wrapper: MathJax loads only on pages with "math: true"
+  (the research pages, for the abstracts), not on every page.
+{% endcomment %}
+{% if page.math %}{% al_math_scripts %}{% endif %}

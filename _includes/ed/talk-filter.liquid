@@ -1,0 +1,46 @@
+{%- assign lang = page.lang | default: 'en' -%}
+{%- assign L = site.data.i18n[lang] -%}
+<div class="ed-filter" id="talk-filter" style="display: none">
+  <span class="ed-filter__label">{{ L.filter }}</span>
+  <button type="button" data-kind="all" aria-pressed="true">{{ L.filter_all }}</button>
+  <button type="button" data-kind="Talk" aria-pressed="false">{{ L.filter_talks }}</button>
+  <button type="button" data-kind="Minicourse" aria-pressed="false">{{ L.kinds.Minicourse }}</button>
+  <button type="button" data-kind="Poster" aria-pressed="false">{{ L.kinds.Poster }}</button>
+  <label class="ed-filter__label" for="talk-year">{{ L.filter_year }}</label>
+  <select id="talk-year"><option value="all">{{ L.filter_all }}</option></select>
+  <span class="ed-filter__count" aria-live="polite"></span>
+</div>
+<script>
+  /* Filter of the talk list by kind and year. Without JavaScript the full list stays visible. */
+  document.addEventListener("DOMContentLoaded", function () {
+    var box = document.getElementById("talk-filter");
+    var list = document.getElementById("talk-list");
+    if (!box || !list) return;
+    var items = Array.prototype.slice.call(list.querySelectorAll("li[data-year]"));
+    var select = box.querySelector("select");
+    var count = box.querySelector(".ed-filter__count");
+    var kind = "all";
+    var years = [];
+    items.forEach(function (li) { if (years.indexOf(li.dataset.year) < 0) years.push(li.dataset.year); });
+    years.forEach(function (y) { var o = document.createElement("option"); o.value = y; o.textContent = y; select.appendChild(o); });
+    function apply() {
+      var year = select.value, shown = 0;
+      items.forEach(function (li) {
+        var ok = (kind === "all" || li.dataset.kind === kind) && (year === "all" || li.dataset.year === year);
+        li.style.display = ok ? "" : "none";
+        if (ok) shown++;
+      });
+      count.textContent = shown + " / " + items.length;
+    }
+    box.querySelectorAll("button").forEach(function (b) {
+      b.addEventListener("click", function () {
+        kind = b.dataset.kind;
+        box.querySelectorAll("button").forEach(function (x) { x.setAttribute("aria-pressed", x === b ? "true" : "false"); });
+        apply();
+      });
+    });
+    select.addEventListener("change", apply);
+    box.style.display = "";
+    apply();
+  });
+</script>

@@ -1,11 +1,20 @@
 # Publications and preprints, newest first (content of the old site, 2026-12-08).
-# The 2026 preprints were checked on the arXiv API on 2026-12-08.
+# The 2026 preprints and the abstracts were checked on the arXiv API on 2026-12-08.
+# Abstracts are copied from arXiv; MathJax renders the $...$ formulas (pages with "math: true").
 - year: 2026
   title: Globalization of partial Hopf actions in braided monoidal categories
   venue: Preprint
   arxiv: https://arxiv.org/abs/2612.06807
   coauthors:
     - name: Héctor Pinedo
+  abstract: >-
+    We prove that, in a braided monoidal category that is abelian and left closed, every partial action of a
+    Hopf algebra $H$ on an algebra $A$ has a minimal enveloping action, which is unique up to a unique
+    isomorphism and terminal among all enveloping actions. This enveloping action lies inside the convolution
+    algebra $[H,A]$, and its construction is functorial. The braiding need not be symmetric, and most proofs use
+    string diagrams. Over vector spaces this result recovers the classical globalization theorem for partial
+    actions of Hopf algebras; graded, super and anyonic vector spaces give further examples, as do abelian
+    groups, whose tensor product is not exact.
 
 - year: 2026
   title: Quotients of graded quasi-Hopf algebras
@@ -14,11 +23,22 @@
   coauthors:
     - name: César Galindo
       url: https://academia.uniandes.edu.co/AcademyCv/cn.galindo1116
+  abstract: >-
+    We classify the quasi-Hopf ideals of quasi-Hopf algebras faithfully graded by arbitrary groups. Each ideal
+    determines a normal subgroup, recording which degrees are identified in the quotient, together with an
+    invariant ideal in the corresponding neutral component. We refine this description using an ideal of the
+    original neutral component and a retraction of a naturally associated intermediate quotient. We prove that
+    this intermediate quotient splits as the tensor product of its neutral component with the group algebra of
+    the normal subgroup. For fixed subgroup and neutral-component data, the possible ideals, whenever they
+    exist, form a torsor described by equivariant homomorphisms into central group-like elements. Our results
+    require neither finite dimensionality nor bijectivity of the antipode. We apply them to cocentral abelian
+    extensions with possibly infinite grading, finite-dimensional neutral component, and nontrivial reassociator.
 
 - year: 2024
   title: Symmetries of algebras captured by actions of weak Hopf algebras
   venue: Algebras and Representation Theory
   url: https://link.springer.com/article/10.1007/s10468-024-10295-5
+  arxiv: https://arxiv.org/abs/2209.11903
   coauthors:
     - name: Hongdi Huang
       url: https://math.rice.edu/~hh40/
@@ -26,6 +46,17 @@
       url: https://www.linkedin.com/in/elizabeth-wicks/
     - name: Robert Won
       url: https://math.columbian.gwu.edu/robert-won
+  abstract: >-
+    In this paper, we present a generalization of well-established results regarding symmetries of
+    $\Bbbk$-algebras, where $\Bbbk$ is a field. Traditionally, for a $\Bbbk$-algebra $A$, the group
+    $\Bbbk$-algebra automorphisms of $A$ captures the symmetries of $A$ via group actions. Similarly, the Lie
+    algebra of derivations of $A$ captures the symmetries of $A$ via Lie algebra actions. In this paper, given a
+    category $\mathcal{C}$ whose objects possess $\Bbbk$-linear monoidal categories of modules, we introduce an
+    object $\operatorname{Sym}_{\mathcal{C}}(A)$ that captures the symmetries of $A$ via actions of objects in
+    $\mathcal{C}$. Our study encompasses various categories whose objects include groupoids, Lie algebroids, and
+    more generally, cocommutative weak Hopf algebras. Notably, we demonstrate that for a positively graded
+    non-connected $\Bbbk$-algebra $A$, some of its symmetries are naturally captured within the weak Hopf
+    framework.
 
 - year: 2023
   title: Algebraic properties of face algebras
@@ -35,6 +66,15 @@
   coauthors:
     - name: Chelsea Walton
       url: https://math.rice.edu/~notlaw
+  abstract: >-
+    Prompted an inquiry of Manin on whether a coacting Hopf-type structure $H$ and an algebra $A$ that is
+    coacted upon share algebraic properties, we study the particular case of $A$ being a path algebra
+    $\Bbbk Q$ of a finite quiver $Q$ and $H$ being Hayashi's face algebra $\mathfrak{H}(Q)$ attached to $Q$.
+    This is motivated by the work of Huang, Wicks, Won, and the second author, where it was established that the
+    weak bialgebra coacting universally on $\Bbbk Q$ (either from the left, right, or both sides compatibly) is
+    $\mathfrak{H}(Q)$. For our study, we define the Kronecker square $\widehat{Q}$ of $Q$, and show that
+    $\mathfrak{H}(Q) \cong \Bbbk \widehat{Q}$ as unital algebras. Then we obtain ring-theoretic and homological
+    properties of $\mathfrak{H}(Q)$ in terms of graph-theoretic properties of $Q$ by way of $\widehat{Q}$.
 
 - year: 2022
   title: Some interactions between Hopf Galois extensions and noncommutative rings

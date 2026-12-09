@@ -19,7 +19,7 @@
       {%- endif %}
     </div>
     <span class="ed-item__links">
-      {%- for l in w.links %}<a href="{{ l.url }}">{{ L.labels[l.label] | default: l.label }} &raquo;</a>{% endfor -%}
+      {%- for l in w.links %}<a href="{{ l.url }}">{{ L.labels[l.label] | default: l.label }}</a>{% endfor -%}
     </span>
   </li>
   {%- endfor %}

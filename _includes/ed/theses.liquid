@@ -10,7 +10,7 @@
       <p class="ed-item__meta">{{ degree }}{% if honor %} · <b>{{ honor }}</b>{% endif %}{% for a in t.advisors %} · {{ L.labels[a.role] | default: a.role }}: {% if a.url %}<a href="{{ a.url }}">{{ a.name }}</a>{% else %}{{ a.name }}{% endif %}{% endfor %}</p>
     </div>
     <span class="ed-item__links">
-      {%- for l in t.links %}<a href="{{ l.url }}">{{ L.labels[l.label] | default: l.label }} &raquo;</a>{% endfor -%}
+      {%- for l in t.links %}<a href="{{ l.url }}">{{ L.labels[l.label] | default: l.label }}</a>{% endfor -%}
     </span>
   </li>
   {%- endfor %}

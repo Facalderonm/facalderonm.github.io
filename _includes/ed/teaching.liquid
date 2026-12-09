@@ -9,7 +9,7 @@
     <li class="ed-item">
       <span class="ed-item__when">[{{ course.term }}]</span>
       <p class="ed-item__title">{{ course.name }}</p>
-      <span class="ed-item__links">{% if course.syllabus %}<a href="{{ course.syllabus }}">{{ L.syllabus }} &raquo;</a>{% endif %}</span>
+      <span class="ed-item__links">{% if course.syllabus %}<a href="{{ course.syllabus }}">{{ L.syllabus }}</a>{% endif %}</span>
     </li>
     {%- endfor %}
   </ol>
