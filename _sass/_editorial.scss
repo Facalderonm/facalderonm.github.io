@@ -889,3 +889,23 @@ footer.sticky-bottom a {
   color: var(--ed-soft);
   margin-left: auto;
 }
+
+/* Research themes ------------------------------------------------------------------- */
+
+.ed-themes ul {
+  margin: 0 0 1rem;
+  padding-left: 1.1rem;
+  max-width: 46rem;
+}
+
+.ed-themes li {
+  margin: 0 0 0.5rem;
+}
+
+.ed-themes li::marker {
+  color: var(--ed-accent);
+}
+
+.ed-themes b {
+  font-weight: 500;
+}
