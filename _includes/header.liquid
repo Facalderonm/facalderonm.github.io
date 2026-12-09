@@ -62,7 +62,7 @@
   /* Language choice. An explicit choice (the ES/EN link) is kept in localStorage and wins.
      Without one, a first visit to an English page goes to the Spanish version when the
      visitor's time zone is in a Spanish-speaking country or the browser's first language is
-     Spanish. No data leaves the browser. */
+     Spanish. A link with ?lang=en or ?lang=es sets the choice. No data leaves the browser. */
   (function () {
     var KEY = "site-lang";
     var current = "{{ page_lang }}";
@@ -73,9 +73,15 @@
         try { localStorage.setItem(KEY, a.getAttribute("data-lang-switch")); } catch (err) {}
       }
     });
+    var forced = null;
+    try { forced = new URLSearchParams(location.search).get("lang"); } catch (err) {}
+    if (forced === "en" || forced === "es") {
+      try { localStorage.setItem(KEY, forced); } catch (err) {}
+    }
     if (!target) return;
     var chosen = null;
     try { chosen = localStorage.getItem(KEY); } catch (err) {}
+    if (!chosen && (forced === "en" || forced === "es")) chosen = forced;
     if (chosen) {
       if (chosen !== current) location.replace(target);
       return;
