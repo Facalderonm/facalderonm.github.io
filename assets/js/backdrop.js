@@ -1,6 +1,7 @@
-/* Background knots.
+/* Background drawings.
    Draws knots and links in the page margins, behind the content. They turn in space and
    drift more slowly than the page while the visitor scrolls. Nothing moves by itself.
+   A page with "ornament: strings" shows the string diagrams of strings.js instead.
    With "prefers-reduced-motion: reduce" the drawing stays still.
    The curves are the ones of herramientas/decoraciones.py, plus the figure-eight knot.
    The palette follows the light or dark mode of the page. */
@@ -69,10 +70,15 @@
   var first = 0;
   KNOTS.forEach(function (k, i) { if (k.name === canvas.getAttribute("data-first")) first = i; });
   var inner = !!canvas.getAttribute("data-first");
+  var scene = canvas.getAttribute("data-first") === "strings" ? window.StringScene : null;
+
+  function palette() {
+    var mode = document.documentElement.getAttribute("data-mode");
+    return (mode ? mode === "dark" : system.matches) ? DARK_COLORS : LIGHT_COLORS;
+  }
 
   function draw(shape, x, y, radius, tiltX, tiltY, spin, line) {
-    var mode = document.documentElement.getAttribute("data-mode");
-    var colors = (mode ? mode === "dark" : system.matches) ? DARK_COLORS : LIGHT_COLORS;
+    var colors = palette();
     var cx = cos(tiltX), sx = sin(tiltX), cy = cos(tiltY), sy = sin(tiltY), cz = cos(spin), sz = sin(spin);
     var strokes = [];
     shape.strands.forEach(function (pts, s) {
@@ -129,6 +135,10 @@
     ctx.clearRect(0, 0, width, height);
     /* Wide screens: inside the margin. Narrow screens: centered on the edge. */
     var wide = margin > 220;
+    if (scene) {
+      scene.render(ctx, { width: width, height: height, margin: margin, wide: wide }, scroll, palette());
+      return;
+    }
     var radius = wide ? Math.min(210, margin * 0.5) : Math.max(105, Math.min(170, width * 0.16));
     var inset = wide ? margin * 0.46 : 0;
     var line = wide ? 1.5 : 1.3;
