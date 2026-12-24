@@ -441,17 +441,21 @@ footer.sticky-bottom a {
   margin: 0 0 1.75rem;
 }
 
+/* The ornament and the photo share one grid cell, so the photo stays centered on
+   the ornament, and the ornament's full height counts in the layout. */
 .ed-hero__figure {
-  position: relative;
+  display: grid;
+  place-items: center;
   margin: 0;
-  padding: 2.5rem 0 0 2.5rem;
+}
+
+.ed-hero__ornament,
+.ed-hero__photo {
+  grid-area: 1 / 1;
 }
 
 .ed-hero__ornament {
-  position: absolute;
-  top: -0.5rem;
-  left: -2rem;
-  width: 112%;
+  width: 100%;
   max-width: none;
   height: auto;
   opacity: 0.9;
@@ -461,10 +465,9 @@ footer.sticky-bottom a {
 .ed-hero__photo {
   position: relative;
   display: block;
-  width: 100%;
+  width: 84%;
   max-width: 400px;
   height: auto;
-  margin-left: auto;
   border: 10px solid var(--ed-paper);
   box-shadow: 0 0 0 1px var(--ed-line);
 }
