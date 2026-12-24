@@ -88,6 +88,7 @@
   courses:
     - term: 2022-II
       name: Álgebra lineal
+      syllabus: /assets/pdf/courses/unal-2022-2-algebra-lineal.pdf
     - term: 2021-II
       name: "Tópicos avanzados de álgebra I: Álgebras de Hopf"
       syllabus: /assets/pdf/courses/unal-2021-2-topicos-algebra-hopf.pdf
@@ -96,11 +97,13 @@
       syllabus: /assets/pdf/courses/unal-2021-1-calculo-diferencial.pdf
     - term: 2020-II
       name: Cálculo diferencial
+      syllabus: /assets/pdf/courses/unal-2020-2-calculo-diferencial.pdf
     - term: 2020-I
       name: Cálculo integral
       syllabus: /assets/pdf/courses/unal-2020-1-calculo-integral.pdf
     - term: 2019-II
       name: Álgebra lineal
+      syllabus: /assets/pdf/courses/unal-2019-2-algebra-lineal.pdf
     - term: 2018-II
       name: Cálculo diferencial
       syllabus: /assets/pdf/courses/unal-2018-2-calculo-diferencial.pdf
