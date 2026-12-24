@@ -138,7 +138,7 @@
 - number: 16
   year: '2023'
   event: XII Simposio Nororiental de Matemática
-  event_url: https://matematicas.uis.edu.co/?q=node/734
+  event_url: https://web.archive.org/web/20231208220807/https://eventos.uis.edu.co/simposio-matematicas/
   institution: Universidad Industrial de Santander
   country: Colombia
   date: December 2023
@@ -173,7 +173,7 @@
 - number: 19
   year: '2023'
   event: XXIII Congreso Colombiano de Matemáticas
-  event_url: https://scm.org.co/eventos/ccm2023/
+  event_url: https://web.archive.org/web/20250108235249/https://scm.org.co/eventos/ccm2023/
   institution: Universidad Pedagógica y Tecnológica de Colombia
   country: Colombia
   date: June 2023
@@ -216,7 +216,7 @@
   talk: true
 - number: 24
   year: '2022'
-  event: ICMAM – Int. Conf. on Multidisciplinary Aspects in Mathematics
+  event: ICMAM – International Conference on Multidisciplinary Aspects in Mathematics
   event_url: https://web.archive.org/web/20230331092944/https://sites.google.com/view/matematicasunivalleicmam2022/home
   institution: Universidad del Valle
   country: Colombia
@@ -271,7 +271,7 @@
   date_es: primavera de 2022
 - number: 30
   year: '2022'
-  event: Coloquio de Matemáticas – Estudiantes
+  event: Coloquio de Matemáticas por Estudiantes
   institution: Universidad Nacional de Colombia
   country: Colombia
   virtual: true
@@ -401,7 +401,7 @@
   date_es: noviembre de 2020
 - number: 44
   year: '2020'
-  event: ICMAM – Multidisciplinary Aspects in Mathematics
+  event: ICMAM – International Conference on Multidisciplinary Aspects in Mathematics
   event_url: https://sites.google.com/view/math08conference
   institution: Universidad del Valle
   country: Colombia
@@ -482,7 +482,7 @@
 - number: 53
   year: '2019'
   event: XXII Congreso Colombiano de Matemáticas
-  event_url: https://scm.org.co/ccm2019/
+  event_url: https://web.archive.org/web/20240813142928/http://scm.org.co/ccm2019/
   institution: Universidad del Cauca
   country: Colombia
   date: June 2019
@@ -535,7 +535,7 @@
 - number: 60
   year: '2017'
   event: XXI Congreso Colombiano de Matemáticas
-  event_url: http://www.scm.org.co/eventos/ccm2017/
+  event_url: https://web.archive.org/web/20250804035151/http://www.scm.org.co/eventos/ccm2017/
   institution: Universidad Nacional de Colombia
   country: Colombia
   date: June 2017

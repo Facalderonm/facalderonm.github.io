@@ -311,6 +311,14 @@ footer.sticky-bottom a {
   margin: 0 0 1.25rem;
 }
 
+/* A touch target of 44 px for the menu button. */
+.navbar .navbar-toggler {
+  min-width: 44px;
+  min-height: 44px;
+  margin-top: -6px;
+  margin-bottom: -6px;
+}
+
 .ed-section-title .ed-num {
   font-size: 0.75rem;
   color: var(--ed-accent);
@@ -1033,6 +1041,24 @@ footer.sticky-bottom a {
 }
 
 @media (max-width: 640px) {
+  /* The title wraps like text, with the number in the margin and the years after the last word. */
+  .ed-section-title {
+    display: block;
+    padding-left: 1.75rem;
+    text-indent: -1.75rem;
+    line-height: 1.35;
+  }
+
+  .ed-section-title .ed-num {
+    display: inline-block;
+    width: 1.75rem;
+    text-indent: 0;
+  }
+
+  .ed-section-title .ed-item__kind {
+    white-space: nowrap;
+  }
+
   .ed-hero__name {
     font-size: 2.125rem;
   }

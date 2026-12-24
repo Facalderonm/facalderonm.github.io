@@ -236,7 +236,7 @@
   year: '2023'
   title: On the study of quantum groupoids and their actions
   event: XXIII Congreso Colombiano de Matemáticas
-  event_url: https://scm.org.co/eventos/ccm2023/
+  event_url: https://web.archive.org/web/20250108235249/https://scm.org.co/eventos/ccm2023/
   institution: Universidad Pedagógica y Tecnológica de Colombia
   country: Colombia
   date: 5 - 9 Jun, 2023
@@ -310,6 +310,7 @@
   date_es: 25 - 30 sep 2022
   material: Talk + Slides
   material_url: http://www.birs.ca/events/2022/5-day-workshops/22w5084/videos/watch/202209280915-Calderon.html
+  slides_url: /assets/pdf/talks/2022-birs.pdf
   virtual: true
 - number: 29
   year: '2022'
@@ -322,11 +323,12 @@
   date_es: 19 - 23 sep 2022
   material: Talk + Slides
   material_url: https://www.youtube.com/watch?v=kNEzYVppdD0
+  slides_url: /assets/pdf/talks/2022-categories-and-companions.pdf
   virtual: true
 - number: 30
   year: '2022'
   title: An invitation to the fantastic world of groupoids
-  event: SAC2
+  event: SAC²
   event_url: https://sites.google.com/view/unal-sac2
   institution: Universidad Nacional de Colombia
   country: Colombia
@@ -349,7 +351,7 @@
 - number: 32
   year: '2022'
   title: Una invitación a los grupos cuánticos
-  event: Coloquio de Estudiantes
+  event: Coloquio de Matemáticas por Estudiantes
   institution: Universidad Nacional de Colombia
   country: Colombia
   date: Apr, 2022
@@ -384,7 +386,7 @@
 - number: 35
   year: '2021'
   title: On the study of quantum symmetries for non-connected graded algebras
-  event: SAC2
+  event: SAC²
   event_url: https://sites.google.com/view/unal-sac2
   institution: Universidad Nacional de Colombia
   country: Colombia
@@ -444,7 +446,7 @@
 - number: 40
   year: '2021'
   title: Algebraic properties of face algebras
-  event: SAC2
+  event: SAC²
   event_url: https://sites.google.com/view/unal-sac2
   institution: Universidad Nacional de Colombia
   country: Colombia
@@ -468,7 +470,7 @@
 - number: 42
   year: '2020'
   title: 'Hopf algebras and where to find them: Part II'
-  event: SAC2
+  event: SAC²
   event_url: https://sites.google.com/view/unal-sac2
   institution: Universidad Nacional de Colombia
   country: Colombia
@@ -480,7 +482,7 @@
 - number: 43
   year: '2020'
   title: 'Hopf algebras and where to find them: Part I'
-  event: SAC2
+  event: SAC²
   event_url: https://sites.google.com/view/unal-sac2
   institution: Universidad Nacional de Colombia
   country: Colombia
@@ -504,7 +506,7 @@
 - number: 45
   year: '2019'
   title: 'The Geometry of Hopf-Galois extensions and principal fibre bundles: Part II'
-  event: SAC2
+  event: SAC²
   event_url: https://sites.google.com/view/unal-sac2
   institution: Universidad Nacional de Colombia
   country: Colombia
@@ -515,7 +517,7 @@
 - number: 46
   year: '2019'
   title: 'The Geometry of Hopf-Galois extensions and principal fibre bundles: Part I'
-  event: SAC2
+  event: SAC²
   event_url: https://sites.google.com/view/unal-sac2
   institution: Universidad Nacional de Colombia
   country: Colombia
@@ -585,7 +587,7 @@
   year: '2019'
   title: Some interactions between Hopf-Galois theory and noncommutative rings
   event: XXII Congreso Colombiano de Matemáticas
-  event_url: https://scm.org.co/ccm2019/
+  event_url: https://web.archive.org/web/20240813142928/http://scm.org.co/ccm2019/
   institution: Universidad del Cauca
   country: Colombia
   date: 10 - 14 Jun, 2019
@@ -595,7 +597,7 @@
 - number: 53
   year: '2019'
   title: Some interactions between Hopf-Galois theory and noncommutative rings
-  event: SAC2
+  event: SAC²
   event_url: https://sites.google.com/view/unal-sac2
   institution: Universidad Nacional de Colombia
   country: Colombia
@@ -606,7 +608,7 @@
 - number: 54
   year: '2018'
   title: On Hopf-Galois extensions
-  event: SAC2
+  event: SAC²
   event_url: https://sites.google.com/view/unal-sac2
   institution: Universidad Nacional de Colombia
   country: Colombia
@@ -618,7 +620,7 @@
   year: '2017'
   title: Panov's theorem on iterated Hopf-Ore extensions
   event: XXI Congreso Colombiano de Matemáticas
-  event_url: http://www.scm.org.co/eventos/ccm2017/
+  event_url: https://web.archive.org/web/20250804035151/http://www.scm.org.co/eventos/ccm2017/
   institution: Universidad Nacional de Colombia
   country: Colombia
   date: 5 - 9 Jun, 2017
@@ -640,7 +642,7 @@
 - number: 57
   year: '2016'
   title: 'Noncommutative extensions of Hopf algebras: Part II'
-  event: SAC2
+  event: SAC²
   event_url: https://sites.google.com/view/unal-sac2
   institution: Universidad Nacional de Colombia
   country: Colombia
@@ -651,7 +653,7 @@
 - number: 58
   year: '2016'
   title: 'Noncommutative extensions of Hopf algebras: Part I'
-  event: SAC2
+  event: SAC²
   event_url: https://sites.google.com/view/unal-sac2
   institution: Universidad Nacional de Colombia
   country: Colombia

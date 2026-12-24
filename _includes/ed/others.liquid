@@ -11,7 +11,7 @@
       <p class="ed-item__meta">
         {%- if subtitle %}{{ subtitle }}{% endif -%}
         {%- if w.coauthors %}{% if subtitle %} · {% endif %}{{ L.joint_with }} {% for a in w.coauthors %}<a href="{{ a.url }}">{{ a.name }}</a>{% unless forloop.last %}, {% endunless %}{% endfor %}{% endif -%}
-        {%- if w.lectures %}{{ L.lectures }} {% for l in w.lectures %}{% if l != "" %}<a href="{{ l }}">{{ forloop.index }}</a>{% else %}{{ forloop.index }}{% endif %}{% unless forloop.last %} · {% endunless %}{% endfor %}{% endif -%}
+        {%- if w.lectures %}{{ L.lectures }} {% for l in w.lectures %}{% if l != "" %}{% unless forloop.first %} · {% endunless %}<a href="{{ l }}">{{ forloop.index }}</a>{% endif %}{% endfor %}{% endif -%}
       </p>
       {%- endif %}
       {%- if remark %}

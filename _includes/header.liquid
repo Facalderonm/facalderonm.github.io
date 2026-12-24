@@ -104,7 +104,9 @@
   /* Language choice. An explicit choice (the ES/EN link) is kept in localStorage and wins.
      Without one, a first visit to an English page goes to the Spanish version when the
      visitor's time zone is in a Spanish-speaking country or the browser's first language is
-     Spanish. A link with ?lang=en or ?lang=es sets the choice. No data leaves the browser. */
+     Spanish. A link with ?lang=en or ?lang=es sets the choice. The Back and Forward buttons
+     never change the language. If the browser blocks its storage, the choice travels in ?lang
+     and there is no automatic change. No data leaves the browser. */
   (function () {
     var KEY = "site-lang";
     var current = "{{ page_lang }}";
@@ -112,15 +114,18 @@
     document.addEventListener("click", function (e) {
       var a = e.target && e.target.closest ? e.target.closest("[data-lang-switch]") : null;
       if (a) {
-        try { localStorage.setItem(KEY, a.getAttribute("data-lang-switch")); } catch (err) {}
+        var to = a.getAttribute("data-lang-switch");
+        try { localStorage.setItem(KEY, to); } catch (err) { a.href = a.href.split("?")[0] + "?lang=" + to; }
       }
     });
     var forced = null;
     try { forced = new URLSearchParams(location.search).get("lang"); } catch (err) {}
     if (forced === "en" || forced === "es") {
-      try { localStorage.setItem(KEY, forced); } catch (err) {}
+      try { localStorage.setItem(KEY, forced); } catch (err) { target = target && target + "?lang=" + forced; }
     }
     if (!target) return;
+    var nav = window.performance && performance.getEntriesByType ? performance.getEntriesByType("navigation")[0] : null;
+    if (nav && nav.type === "back_forward") return;
     var chosen = null;
     try { chosen = localStorage.getItem(KEY); } catch (err) {}
     if (!chosen && (forced === "en" || forced === "es")) chosen = forced;
@@ -129,10 +134,10 @@
       return;
     }
     if (current !== "en") return;
-    try { if (sessionStorage.getItem(KEY + "-auto")) return; sessionStorage.setItem(KEY + "-auto", "1"); } catch (err) {}
+    try { if (sessionStorage.getItem(KEY + "-auto")) return; sessionStorage.setItem(KEY + "-auto", "1"); } catch (err) { return; }
     var tz = "";
     try { tz = Intl.DateTimeFormat().resolvedOptions().timeZone || ""; } catch (err) {}
-    var spanishZone = /^(America\/(Argentina\/.+|Asuncion|Bogota|Caracas|Costa_Rica|El_Salvador|Guatemala|Guayaquil|Havana|La_Paz|Lima|Managua|Mexico_City|Monterrey|Merida|Cancun|Chihuahua|Hermosillo|Mazatlan|Tijuana|Matamoros|Bahia_Banderas|Ojinaga|Ciudad_Juarez|Montevideo|Panama|Puerto_Rico|Santiago|Punta_Arenas|Santo_Domingo|Tegucigalpa)|Europe\/Madrid|Atlantic\/Canary|Africa\/Ceuta|Pacific\/(Easter|Galapagos))$/.test(tz);
+    var spanishZone = /^(America\/(Argentina\/.+|Buenos_Aires|Catamarca|Cordoba|Jujuy|Mendoza|Rosario|Asuncion|Bogota|Caracas|Costa_Rica|El_Salvador|Guatemala|Guayaquil|Havana|La_Paz|Lima|Managua|Mexico_City|Monterrey|Merida|Cancun|Chihuahua|Hermosillo|Mazatlan|Tijuana|Matamoros|Bahia_Banderas|Ojinaga|Ciudad_Juarez|Montevideo|Panama|Puerto_Rico|Santiago|Punta_Arenas|Santo_Domingo|Tegucigalpa)|Europe\/Madrid|Atlantic\/Canary|Africa\/(Ceuta|Malabo)|Pacific\/(Easter|Galapagos))$/.test(tz);
     var first = ((navigator.languages && navigator.languages[0]) || navigator.language || "").toLowerCase();
     if (spanishZone || first.indexOf("es") === 0) location.replace(target);
   })();
