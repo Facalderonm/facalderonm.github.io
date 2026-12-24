@@ -7,6 +7,8 @@
   arxiv: https://arxiv.org/abs/2612.06807
   coauthors:
     - name: Héctor Pinedo
+      url: https://profesores.uis.edu.co/en/school-mathematics/hector-edonis-pinedo-tapia-en/index.html
+      url_es: https://profesores.uis.edu.co/escuela-matematicas/hector-edonis-pinedo-tapia-es/index.html
   abstract: >-
     We prove that, in a braided monoidal category that is abelian and left closed, every partial action of a
     Hopf algebra $H$ on an algebra $A$ has a minimal enveloping action, which is unique up to a unique

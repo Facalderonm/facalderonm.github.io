@@ -6,7 +6,7 @@
     <span class="ed-item__when">[{{ p.year }}]</span>
     <div>
       <p class="ed-item__title">{{ p.title }}</p>
-      <p class="ed-item__meta"><i>{{ p.venue }}</i>{% if p.coauthors %} · {{ L.joint_with }} {% for a in p.coauthors %}{% if a.url %}<a href="{{ a.url }}">{{ a.name }}</a>{% else %}{{ a.name }}{% endif %}{% unless forloop.last %}, {% endunless %}{% endfor %}{% endif %}</p>
+      <p class="ed-item__meta"><i>{{ p.venue }}</i>{% if p.coauthors %} · {{ L.joint_with }} {% for a in p.coauthors %}{% if a.url %}<a href="{% if lang == 'es' and a.url_es %}{{ a.url_es }}{% else %}{{ a.url }}{% endif %}">{{ a.name }}</a>{% else %}{{ a.name }}{% endif %}{% unless forloop.last %}, {% endunless %}{% endfor %}{% endif %}</p>
       {%- if p.abstract %}
       <details class="ed-abstract">
         <summary>{{ L.abstract }}</summary>

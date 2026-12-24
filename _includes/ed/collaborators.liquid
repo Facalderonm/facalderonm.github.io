@@ -1,6 +1,7 @@
 {%- comment -%}
   Coauthors of the papers in _data/publications.yml, each once, in order of appearance.
 {%- endcomment -%}
+{%- assign lang = page.lang | default: 'en' -%}
 {%- assign seen = "|" -%}
 <ul class="ed-links ed-collaborators">
   {%- for p in site.data.publications -%}
@@ -8,7 +9,7 @@
       {%- assign key = "|" | append: a.name | append: "|" -%}
       {%- unless seen contains key -%}
         {%- assign seen = seen | append: a.name | append: "|" %}
-  <li>{% if a.url %}<a href="{{ a.url }}">{{ a.name }}</a>{% else %}{{ a.name }}{% endif %}</li>
+  <li>{% if a.url %}<a href="{% if lang == 'es' and a.url_es %}{{ a.url_es }}{% else %}{{ a.url }}{% endif %}">{{ a.name }}</a>{% else %}{{ a.name }}{% endif %}</li>
       {%- endunless -%}
     {%- endfor -%}
   {%- endfor %}
