@@ -7,7 +7,7 @@
     <span class="ed-item__when">[{{ e.year }}]</span>
     <div>
       <p class="ed-item__title">{% if e.event_url %}<a href="{{ e.event_url }}">{{ e.event }}</a>{% else %}{{ e.event }}{% endif %}</p>
-      <p class="ed-item__meta">{% if e.institution %}{{ e.institution }}, {% endif %}{% if country %}{{ country }} · {% endif %}{{ date }}{% if e.virtual %} · {{ L.virtual }}{% endif %}</p>
+      <p class="ed-item__meta">{% if e.institution %}{{ e.institution }}, {% endif %}{% if country %}{{ country }} · {% endif %}{{ date }} · {% if e.virtual %}{{ L.virtual }}{% else %}{{ L.in_person }}{% endif %}</p>
     </div>
     <span class="ed-item__links">{% if e.talk %}<span class="ed-item__kind">{{ L.speaker }}</span>{% endif %}</span>
   </li>

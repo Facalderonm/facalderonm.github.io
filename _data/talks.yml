@@ -22,6 +22,7 @@
   date_es: 21 sep 2026
   material: Slides
   material_url: /assets/pdf/talks/2026-nuestro-encuentro-entre-cuerdas.pdf
+  virtual: true
 - number: 3
   year: '2026'
   title: 'Entre cuerdas: El cálculo gráfico de las categorías'
@@ -32,6 +33,7 @@
   date_es: 11 ago 2026
   material: Slides
   material_url: /assets/pdf/talks/2026-seminario-algebra-entre-cuerdas.pdf
+  virtual: true
 - number: 4
   year: '2026'
   title: 'Heinz Hopf: un puente entre el álgebra y la topología'
@@ -209,7 +211,7 @@
 - number: 20
   year: '2023'
   title: Simetrías cuánticas capturadas por grupoides y sus álgebras
-  event: I Encuentro Nacional en Anillos de Grupos y Tópicos Relacionados (Virtual)
+  event: I Encuentro Nacional en Anillos de Grupos y Tópicos Relacionados
   event_url: https://sites.google.com/view/1encuentrogr/inicio?authuser=0
   institution: Universidad Industrial de Santander
   country: Colombia
@@ -217,6 +219,7 @@
   date_es: 7 - 8 sep 2023
   material: Slides
   material_url: /assets/pdf/talks/2023-encuentro-anillos-de-grupo.pdf
+  virtual: true
 - number: 21
   year: '2023'
   title: On the study of Hopf-like structures and their actions
@@ -298,7 +301,7 @@
 - number: 28
   year: '2022'
   title: Cocommutative Hopf-like actions on algebras
-  event: Noncommutative Geometry and Noncommutative Invariant Theory (Virtual)
+  event: Noncommutative Geometry and Noncommutative Invariant Theory
   event_url: http://www.birs.ca/events/2022/5-day-workshops/22w5084
   institution: Banff International Research Station
   country: Canada
@@ -306,10 +309,11 @@
   date_es: 25 - 30 sep 2022
   material: Talk + Slides
   material_url: http://www.birs.ca/events/2022/5-day-workshops/22w5084/videos/watch/202209280915-Calderon.html
+  virtual: true
 - number: 29
   year: '2022'
   title: Representations of (weak) Hopf algebras from a categorical point of view
-  event: Categories and Companions Symposium 2022 (Virtual)
+  event: Categories and Companions Symposium 2022
   event_url: https://categories-and-companions.github.io/
   institution: MATRIX
   country: Australia
@@ -317,6 +321,7 @@
   date_es: 19 - 23 sep 2022
   material: Talk + Slides
   material_url: https://www.youtube.com/watch?v=kNEzYVppdD0
+  virtual: true
 - number: 30
   year: '2022'
   title: An invitation to the fantastic world of groupoids
@@ -331,7 +336,7 @@
 - number: 31
   year: '2022'
   title: On the study of weak Hopf algebras and their (co)actions
-  event: Hopf Algebras, Monoidal Categories and Related Topics (Virtual)
+  event: Hopf Algebras, Monoidal Categories and Related Topics
   event_url: https://hopfconferencebuch.wixsite.com/website
   institution: Institute of Mathematics of the Romanian Academy
   country: Romania
@@ -339,20 +344,22 @@
   date_es: 27 - 29 jul 2022
   material: Slides
   material_url: /assets/pdf/talks/2022-hopf-algebras-monoidal-categories.pdf
+  virtual: true
 - number: 32
   year: '2022'
   title: Una invitación a los grupos cuánticos
-  event: Coloquio de Estudiantes (Virtual)
+  event: Coloquio de Estudiantes
   institution: Universidad Nacional de Colombia
   country: Colombia
   date: Apr, 2022
   date_es: abr 2022
   material: Slides
   material_url: /assets/pdf/talks/2022-coloquio-estudiantes.pdf
+  virtual: true
 - number: 33
   year: '2022'
   title: On the study of algebraic properties of universal quantum semigroupoids
-  event: JMM 2022 – Special Session on Hopf Algebras (Virtual)
+  event: JMM 2022 – Special Session on Hopf Algebras
   event_url: https://www.jointmathematicsmeetings.org/meetings/national/jmm2022/2268_program_ss55.html#title
   institution: American Mathematical Society
   country: USA
@@ -360,10 +367,11 @@
   date_es: 6 - 9 abr 2022
   material: Slides
   material_url: /assets/pdf/talks/2022-jmm.pdf
+  virtual: true
 - number: 34
   year: '2022'
   title: Una invitación a los grupos cuánticos
-  event: CONVImaTE 2022 (Virtual)
+  event: CONVImaTE 2022
   event_url: https://sites.google.com/view/convimate
   institution: Universidad del Valle
   country: Colombia
@@ -371,10 +379,11 @@
   date_es: 24 - 28 ene 2022
   material: Slides
   material_url: /assets/pdf/talks/2022-convimate.pdf
+  virtual: true
 - number: 35
   year: '2021'
   title: On the study of quantum symmetries for non-connected graded algebras
-  event: SAC2 (Virtual)
+  event: SAC2
   event_url: https://sites.google.com/view/unal-sac2
   institution: Universidad Nacional de Colombia
   country: Colombia
@@ -382,10 +391,11 @@
   date_es: 11 oct 2021
   material: Slides
   material_url: /assets/pdf/talks/2021-sac2-quantum-symmetries.pdf
+  virtual: true
 - number: 36
   year: '2021'
   title: Algebraic properties of universal quantum semigroupoids
-  event: Mathematical Congress of the Americas 2021 (Virtual)
+  event: Mathematical Congress of the Americas 2021
   event_url: https://web.archive.org/web/20210921075340/https://mca2021.dm.uba.ar/en/
   institution: Universidad de Buenos Aires
   country: Argentina
@@ -393,10 +403,11 @@
   date_es: 12 - 23 jul 2021
   material: Talk
   material_url: https://www.youtube.com/watch?v=7wAVftoddCY
+  virtual: true
 - number: 37
   year: '2021'
   title: Some algebraic properties of universal quantum semigroupoids
-  event: Quantum Symmetries Student Seminar (Virtual)
+  event: Quantum Symmetries Student Seminar
   event_url: https://u.osu.edu/quantumsymmetriesstudentseminar/activities-for-spring-2021/
   institution: Ohio State University
   country: USA
@@ -404,10 +415,11 @@
   date_es: 23 abr 2021
   material: Slides
   material_url: /assets/pdf/talks/2021-qsss-face-algebras.pdf
+  virtual: true
 - number: 38
   year: '2021'
   title: Algebraic properties of face algebras
-  event: AMS Central Sectional Meeting - 2021 SCSM (Virtual)
+  event: AMS Central Sectional Meeting - 2021 SCSM
   event_url: http://www.ams.org/meetings/sectional/2286_program_saturday.html#2286:SS5A
   institution: University of Cincinnati
   country: USA
@@ -415,10 +427,11 @@
   date_es: 17 - 18 abr 2021
   material: Slides
   material_url: /assets/pdf/talks/2021-ams-face-algebras.pdf
+  virtual: true
 - number: 39
   year: '2021'
   title: Algebraic properties of face algebras
-  event: AMS Eastern Sectional Meeting - 2021 SECM (Virtual)
+  event: AMS Eastern Sectional Meeting - 2021 SECM
   event_url: http://www.ams.org/meetings/sectional/2284_program.html
   institution: Brown University
   country: USA
@@ -426,10 +439,11 @@
   date_es: 20 - 21 mar 2021
   material: Slides
   material_url: /assets/pdf/talks/2021-ams-face-algebras.pdf
+  virtual: true
 - number: 40
   year: '2021'
   title: Algebraic properties of face algebras
-  event: SAC2 (Virtual)
+  event: SAC2
   event_url: https://sites.google.com/view/unal-sac2
   institution: Universidad Nacional de Colombia
   country: Colombia
@@ -437,10 +451,11 @@
   date_es: 8 mar 2021
   material: Slides
   material_url: /assets/pdf/talks/2021-ams-face-algebras.pdf
+  virtual: true
 - number: 41
   year: '2020'
   title: Algebraic properties of face algebras
-  event: Seattle Noncommutative Algebra Day (Virtual)
+  event: Seattle Noncommutative Algebra Day
   event_url: https://sites.math.washington.edu/~zhang/SeattleAlgebraDay2020Dec/index.html
   institution: University of Washington
   country: USA
@@ -448,10 +463,11 @@
   date_es: 19 dic 2020
   material: Slides
   material_url: /assets/pdf/talks/2021-ams-face-algebras.pdf
+  virtual: true
 - number: 42
   year: '2020'
   title: 'Hopf algebras and where to find them: Part II'
-  event: SAC2 (Virtual)
+  event: SAC2
   event_url: https://sites.google.com/view/unal-sac2
   institution: Universidad Nacional de Colombia
   country: Colombia
@@ -459,10 +475,11 @@
   date_es: nov 2020
   material: Slides
   material_url: /assets/pdf/talks/2020-sac2-hopf-algebras-part-2.pdf
+  virtual: true
 - number: 43
   year: '2020'
   title: 'Hopf algebras and where to find them: Part I'
-  event: SAC2 (Virtual)
+  event: SAC2
   event_url: https://sites.google.com/view/unal-sac2
   institution: Universidad Nacional de Colombia
   country: Colombia
@@ -470,10 +487,11 @@
   date_es: sep 2020
   material: Slides
   material_url: /assets/pdf/talks/2020-sac2-hopf-algebras-part-1.pdf
+  virtual: true
 - number: 44
   year: '2020'
   title: Some interactions between Hopf-Galois theory and noncommutative rings
-  event: Encuentro Virtual de Álgebra Homológica 2020 (Virtual)
+  event: Encuentro Virtual de Álgebra Homológica 2020
   event_url: https://sites.google.com/view/evah2020/inicio
   institution: Universidad Nacional de Mar del Plata
   country: Argentina
@@ -481,6 +499,7 @@
   date_es: 19 - 21 ago 2020
   material: Talk
   material_url: https://www.youtube.com/watch?v=DyeetchuMPM
+  virtual: true
 - number: 45
   year: '2019'
   title: 'The Geometry of Hopf-Galois extensions and principal fibre bundles: Part II'

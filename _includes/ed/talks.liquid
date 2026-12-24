@@ -8,7 +8,7 @@
     <span class="ed-item__when">[{{ t.year }}]<small>{{ L.number }} {{ total | minus: t.number | plus: 1 }}</small></span>
     <div>
       <p class="ed-item__title">{% if t.kind %}<span class="ed-item__kind">{{ L.kinds[t.kind] | default: t.kind }}:</span>{% endif %}{{ t.title }}</p>
-      <p class="ed-item__meta">{{ L.at }} {% if t.event_url %}<a href="{{ t.event_url }}"><b>{{ t.event }}</b></a>{% else %}<b>{{ t.event }}</b>{% endif %}{% if t.institution and country %} ({{ t.institution }}, {{ country }}){% elsif t.institution %} ({{ t.institution }}){% elsif country %} ({{ country }}){% endif %} · {{ date }}</p>
+      <p class="ed-item__meta">{{ L.at }} {% if t.event_url %}<a href="{{ t.event_url }}"><b>{{ t.event }}</b></a>{% else %}<b>{{ t.event }}</b>{% endif %}{% if t.institution and country %} ({{ t.institution }}, {{ country }}){% elsif t.institution %} ({{ t.institution }}){% elsif country %} ({{ country }}){% endif %} · {{ date }} · {% if t.virtual %}{{ L.virtual }}{% else %}{{ L.in_person }}{% endif %}</p>
     </div>
     <span class="ed-item__links">{% if t.material_url %}<a href="{{ t.material_url }}">{{ L.material[t.material] | default: t.material }}</a>{% endif %}</span>
   </li>

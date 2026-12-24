@@ -20,6 +20,7 @@ en:
   with_word: With
   and_word: and
   virtual: Virtual
+  in_person: In person
   speaker: Speaker
   number: "No."
   journal: Journal
@@ -90,6 +91,7 @@ es:
   with_word: Con
   and_word: "y"
   virtual: Virtual
+  in_person: Presencial
   speaker: Ponente
   number: "N.º"
   journal: Revista
