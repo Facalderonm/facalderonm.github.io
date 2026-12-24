@@ -38,38 +38,38 @@
   courses:
     - term: 2024-II
       name: Cálculo diferencial
-      syllabus: https://drive.google.com/file/d/1a__ee4fqL0vTdiS7MP2etRduzUwtF8oc/view?usp=sharing
+      syllabus: /assets/pdf/courses/uniandes-2024-2-calculo-diferencial.pdf
     - term: 2024-I
       name: Cálculo diferencial
-      syllabus: https://drive.google.com/file/d/1Ao53-plEnTX7V3Ib5X0nuDXJGlMFQPBx/view?usp=sharing
+      syllabus: /assets/pdf/courses/uniandes-2024-1-calculo-diferencial.pdf
     - term: 2024-I
       name: Álgebra abstracta I
       syllabus: https://drive.google.com/file/d/19gwZ_2vuo0b8k5V5JitK2vdcCkUsY_kI/view?usp=sharing
     - term: 2023-II
       name: Cálculo diferencial
-      syllabus: https://drive.google.com/file/d/14DKz4Z25CI2slOX90CvD8Mye029FNmvS/view?usp=sharing
+      syllabus: /assets/pdf/courses/uniandes-2023-2-calculo-diferencial.pdf
 
 - institution: Universidad ECCI
   period: "2023"
   courses:
     - term: 2023-I
       name: Álgebra lineal
-      syllabus: https://drive.google.com/file/d/1aMuhAtr1qtOFmi_glWwDDeNtpvBX_3k_/view?usp=sharing
+      syllabus: /assets/pdf/courses/ecci-2023-1-algebra-lineal.pdf
     - term: 2023-I
       name: Cálculo integral
-      syllabus: https://drive.google.com/file/d/1Rp-i78A9MwGN_oR22K9Of5i0hyhL3Nxk/view?usp=sharing
+      syllabus: /assets/pdf/courses/ecci-2023-1-calculo-integral.pdf
     - term: 2023-I
       name: Ecuaciones diferenciales
-      syllabus: https://drive.google.com/file/d/1_sQ3ejLvFVLb_T2Z5RE0HP-ncbunfyIs/view?usp=sharing
+      syllabus: /assets/pdf/courses/ecci-2023-1-ecuaciones-diferenciales.pdf
     - term: 2023-I
       name: Estadística
-      syllabus: https://drive.google.com/file/d/1RzkQO6HI-1xeMAC6aaEJQ37k6WzJP_SN/view?usp=sharing
+      syllabus: /assets/pdf/courses/ecci-2023-1-estadistica.pdf
     - term: 2023-I
       name: Métodos numéricos
-      syllabus: https://drive.google.com/file/d/1_SDAlHhpqlWoe729DHiyu8xrdlCi-OKx/view?usp=sharing
+      syllabus: /assets/pdf/courses/ecci-2023-1-metodos-numericos.pdf
     - term: 2023-I
       name: Matemáticas especiales I
-      syllabus: https://drive.google.com/file/d/1SRCfSmtAmbbPyaficJuAC_SozMNN-Qv1/view?usp=sharing
+      syllabus: /assets/pdf/courses/ecci-2023-1-matematicas-especiales.pdf
   photos:
     - ecci-1.jpg
     - ecci-2.jpg

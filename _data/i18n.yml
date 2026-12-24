@@ -8,7 +8,6 @@ en:
   contact: Contact
   profiles: Profiles
   news: News
-  all_news: All news
   email: EMAIL
   phone: PHONE
   office: OFFICE
@@ -72,7 +71,6 @@ es:
   contact: Contacto
   profiles: Perfiles
   news: Noticias
-  all_news: Todas las noticias
   email: CORREO
   phone: TELÉFONO
   office: OFICINA

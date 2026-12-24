@@ -9,6 +9,8 @@
   country: Colombia
   date: 5 - 9 Oct, 2026
   date_es: 5 - 9 oct 2026
+  material: Slides
+  material_url: /assets/pdf/talks/2026-altencoa11.pdf
 - number: 2
   year: '2026'
   title: 'Entre cuerdas: El cálculo gráfico de las categorías'
@@ -17,6 +19,8 @@
   country: Colombia
   date: 21 Sep, 2026
   date_es: 21 sep 2026
+  material: Slides
+  material_url: /assets/pdf/talks/2026-nuestro-encuentro-entre-cuerdas.pdf
 - number: 3
   year: '2026'
   title: 'Entre cuerdas: El cálculo gráfico de las categorías'
@@ -25,6 +29,8 @@
   country: Colombia
   date: 11 Aug, 2026
   date_es: 11 ago 2026
+  material: Slides
+  material_url: /assets/pdf/talks/2026-seminario-algebra-entre-cuerdas.pdf
 - number: 4
   year: '2026'
   title: 'Heinz Hopf: un puente entre el álgebra y la topología'
@@ -35,7 +41,7 @@
   date: 25 May, 2026
   date_es: 25 may 2026
   material: Slides
-  material_url: https://drive.google.com/file/d/1CSrGU8UZj0kyCHdj5BxNecg0nwyVEnuS/view?usp=sharing
+  material_url: /assets/pdf/talks/2026-seminario-topologia-heinz-hopf.pdf
 - number: 5
   year: '2025'
   title: 'Acciones parciales y simetrías cuánticas: de grupos a categorías monoidales'
@@ -46,7 +52,7 @@
   date: 1 - 5 Dec, 2025
   date_es: 1 - 5 dic 2025
   material: Abstract
-  material_url: https://drive.google.com/file/d/16FHG5mC3obextqgNPrwV82PYFSo8SdjF/view?usp=sharing
+  material_url: /assets/pdf/talks/2025-xiii-simposio-nororiental-abstract.pdf
 - number: 6
   year: '2025'
   title: Simetrías cuánticas
@@ -57,7 +63,7 @@
   date: 27 - 28 Nov, 2025
   date_es: 27 - 28 nov 2025
   material: Slides
-  material_url: https://drive.google.com/file/d/1CC_4npz_vPzM-EZgYWZ45oAvOX1d6xOp/view?usp=sharing
+  material_url: /assets/pdf/talks/2025-ii-encuentro-matematicas-computacion.pdf
 - number: 7
   year: '2025'
   title: 'Hopf: De la topología al álgebra, y del álgebra a la topología'
@@ -68,7 +74,7 @@
   date: 9 - 11 Oct, 2025
   date_es: 9 - 11 oct 2025
   material: Slides
-  material_url: https://drive.google.com/file/d/1ReDnsxynNMPHi0LTai6NzYbp7JA46S15/view?usp=sharing
+  material_url: /assets/pdf/talks/2025-vii-simposio-topologia.pdf
 - number: 8
   year: '2025'
   title: 'Entre cuerdas: El cálculo gráfico de las categorías'
@@ -79,7 +85,7 @@
   date: 30 Sep, 2025
   date_es: 30 sep 2025
   material: Slides
-  material_url: https://drive.google.com/file/d/1h2ai2spW24rIY62_tVSspe5nxP5PH72y/view?usp=sharing
+  material_url: /assets/pdf/talks/2025-2-seminario-alcom-entre-cuerdas.pdf
 - number: 9
   year: '2025'
   title: Classification of graded Hopf algebra quotients
@@ -90,7 +96,7 @@
   date: 2 - 6 Jun, 2025
   date_es: 2 - 6 jun 2025
   material: Slides
-  material_url: https://drive.google.com/file/d/1ETETkM2WZMErU9FjO0tC0BMnuEa1hYKl/view?usp=sharing
+  material_url: /assets/pdf/talks/2025-xxiv-ccm.pdf
 - number: 10
   year: '2025'
   title: Simetrías cuánticas
@@ -101,7 +107,7 @@
   date: 11 Feb, 2025
   date_es: 11 feb 2025
   material: Slides
-  material_url: https://drive.google.com/file/d/11cLfDg6SF4imG2vPsPI_DhT8mjTrJaEP/view?usp=sharing
+  material_url: /assets/pdf/talks/2025-1-seminario-alcom-simetrias-cuanticas.pdf
 - number: 11
   year: '2024'
   title: Integrals and differentials on Hopf algebras
@@ -111,7 +117,7 @@
   date: 22 Nov, 2024
   date_es: 22 nov 2024
   material: Slides
-  material_url: https://drive.google.com/file/d/1N26XZeEBt1wPC7pU2BOAPTOnsnhtzRFg/view?usp=sharing
+  material_url: /assets/pdf/talks/2024-seminario-geometria-integrals-differentials.pdf
 - number: 12
   year: '2024'
   title: Galois theory for noncommutative algebras
@@ -121,7 +127,7 @@
   date: 27 Sep, 2024
   date_es: 27 sep 2024
   material: Slides
-  material_url: https://drive.google.com/file/d/1WJlLwGBaR5zXH7pJKMqT6l8GipQP3kMH/view?usp=sharing
+  material_url: /assets/pdf/talks/2024-seminario-geometria-galois-theory.pdf
 - number: 13
   year: '2024'
   title: Álgebras de Hopf y categorías monoidales
@@ -132,7 +138,7 @@
   date: 26 Sep, 2024
   date_es: 26 sep 2024
   material: Slides
-  material_url: https://drive.google.com/file/d/1xTerPMPGYml5LwZOswUQUy3Jv0i7iZmm/view?usp=sharing
+  material_url: /assets/pdf/talks/2024-coloquio-uniandes.pdf
 - number: 14
   year: '2024'
   title: Classification of graded Hopf algebra quotients
@@ -143,7 +149,7 @@
   date: 21 - 24 Aug, 2024
   date_es: 21 - 24 ago 2024
   material: Slides
-  material_url: https://drive.google.com/file/d/1xm_NOizir0m5CG-iWUgbA2I5yLGjH6uK/view?usp=sharing
+  material_url: /assets/pdf/talks/2024-quantum-24.pdf
 - number: 15
   year: '2024'
   title: Classification of graded Hopf algebra quotients
@@ -154,7 +160,7 @@
   date: 22 - 26 Jul, 2024
   date_es: 22 - 26 jul 2024
   material: Slides
-  material_url: https://drive.google.com/file/d/1WCsP0yGp9V6B67pOPnRvM1dVhti3HtK5/view?usp=sharing
+  material_url: /assets/pdf/talks/2024-cla.pdf
 - number: 16
   year: '2024'
   title: Grupos cuánticos y sus acciones
@@ -165,7 +171,7 @@
   date: 2 - 5 Jul, 2024
   date_es: 2 - 5 jul 2024
   material: Slides
-  material_url: https://drive.google.com/file/d/1xjeVAE1ykEuNBAZEYm43gKytJ59SQ8_q/view?usp=sharing
+  material_url: /assets/pdf/talks/2024-v-encuentro-caribe.pdf
 - number: 17
   year: '2023'
   kind: Minicourse
@@ -177,7 +183,7 @@
   date: 4 - 7 Dec, 2023
   date_es: 4 - 7 dic 2023
   material: Notes
-  material_url: https://drive.google.com/file/d/11YYNV2Yl92aWJdkp2-EcDJAgRKEea9yI/view?usp=sharing
+  material_url: /assets/pdf/talks/2023-xii-simposio-nororiental-notes.pdf
 - number: 18
   year: '2023'
   title: Galois theory for noncommutative algebras
@@ -188,7 +194,7 @@
   date: 28 Sep, 2023
   date_es: 28 sep 2023
   material: Slides
-  material_url: https://drive.google.com/file/d/18ohF9UDSbWZPCQ_Gnnxsq8sRIFF1qQr6/view?usp=sharing
+  material_url: /assets/pdf/talks/2023-seminario-algebra-galois-theory.pdf
 - number: 19
   year: '2023'
   title: 'Más allá de los grupos: simetrías cuánticas, álgebras de Hopf y grupoides'
@@ -198,7 +204,7 @@
   date: Sep, 2023
   date_es: sep 2023
   material: Slides
-  material_url: https://drive.google.com/file/d/14QfURJDm81PYWzKdr0AfsXIeMxM77SnE/view?usp=sharing
+  material_url: /assets/pdf/talks/2023-jovenes-investigadores.pdf
 - number: 20
   year: '2023'
   title: Simetrías cuánticas capturadas por grupoides y sus álgebras
@@ -209,7 +215,7 @@
   date: 7 - 8 Sep, 2023
   date_es: 7 - 8 sep 2023
   material: Slides
-  material_url: https://drive.google.com/file/d/14TaoJDyXmpsUpyM-47o8qiqTpi7gJw7r/view?usp=sharing
+  material_url: /assets/pdf/talks/2023-encuentro-anillos-de-grupo.pdf
 - number: 21
   year: '2023'
   title: On the study of Hopf-like structures and their actions
@@ -220,7 +226,7 @@
   date: 4 - 6 Sep, 2023
   date_es: 4 - 6 sep 2023
   material: Slides
-  material_url: https://drive.google.com/file/d/132UZj67MSlgmMXjgIY8Gt_7iLjIm77bQ/view?usp=sharing
+  material_url: /assets/pdf/talks/2023-hopf-days-brussels.pdf
 - number: 22
   year: '2023'
   title: On the study of quantum groupoids and their actions
@@ -231,7 +237,7 @@
   date: 5 - 9 Jun, 2023
   date_es: 5 - 9 jun 2023
   material: Slides
-  material_url: https://drive.google.com/file/d/1qN_7e3Y2-JEyrwWJR1dWIqtM5BagAnje/view?usp=sharing
+  material_url: /assets/pdf/talks/2023-xxiii-ccm.pdf
 - number: 23
   year: '2022'
   title: 'Hopf-like actions on algebras: an invitation to quantum groups'
@@ -242,7 +248,7 @@
   date: Nov, 2022
   date_es: nov 2022
   material: Slides
-  material_url: https://drive.google.com/file/d/1x7jY3JCxMSUfG5q6D_HjaZwHv_mu_Byr/view?usp=sharing
+  material_url: /assets/pdf/talks/2022-chile-hopf-like-actions.pdf
 - number: 24
   year: '2022'
   kind: Poster
@@ -254,7 +260,7 @@
   date: 2 - 4 Nov, 2022
   date_es: 2 - 4 nov 2022
   material: Poster
-  material_url: https://drive.google.com/file/d/1EVTvkV8HVrqeSnx4kyjnfn5YGbYAob9W/view?usp=sharing
+  material_url: /assets/pdf/talks/2022-enemat-poster.pdf
 - number: 25
   year: '2022'
   title: 'Hopf-like actions on algebras: an invitation to quantum groups'
@@ -265,7 +271,7 @@
   date: 28 Oct, 2022
   date_es: 28 oct 2022
   material: Slides
-  material_url: https://drive.google.com/file/d/1x8RIhC294sYPR-Y-8UXROPJeqnNofOwT/view?usp=sharing
+  material_url: /assets/pdf/talks/2022-chile-seminario-estudiantes.pdf
 - number: 26
   year: '2022'
   title: 'Hopf-like actions on algebras: an invitation to quantum groups'
@@ -276,18 +282,18 @@
   date: 27 Oct, 2022
   date_es: 27 oct 2022
   material: Slides
-  material_url: https://drive.google.com/file/d/1x7jY3JCxMSUfG5q6D_HjaZwHv_mu_Byr/view?usp=sharing
+  material_url: /assets/pdf/talks/2022-chile-hopf-like-actions.pdf
 - number: 27
   year: '2022'
   title: Hopf-like actions on algebras
   event: MiniSimposio Álgebra y Teoría de Categorías
-  event_url: https://drive.google.com/file/d/1wzwUOdnNjEa5LZerNjqB3UMsbzEVkIP_/view?usp=sharing
+  event_url: /assets/pdf/talks/2022-minisimposio-javeriana-program.pdf
   institution: Pontificia Universidad Javeriana
   country: Colombia
   date: 24 - 25 Oct, 2022
   date_es: 24 - 25 oct 2022
   material: Slides
-  material_url: https://drive.google.com/file/d/1OcxrKu3YXp8I0ekZCmSUIQ6xHcWS_18E/view?usp=sharing
+  material_url: /assets/pdf/talks/2022-minisimposio-javeriana.pdf
 - number: 28
   year: '2022'
   title: Cocommutative Hopf-like actions on algebras
@@ -320,7 +326,7 @@
   date: 29 Aug, 2022
   date_es: 29 ago 2022
   material: Notes
-  material_url: https://drive.google.com/file/d/1wPc3uLX3PcaTOJSD6p6R-uhQPbyNuH9U/view?usp=sharing
+  material_url: /assets/pdf/talks/2022-sac2-groupoids-notes.pdf
 - number: 31
   year: '2022'
   title: On the study of weak Hopf algebras and their (co)actions
@@ -331,7 +337,7 @@
   date: 27 - 29 Jul, 2022
   date_es: 27 - 29 jul 2022
   material: Slides
-  material_url: https://drive.google.com/file/d/10NiT1pyMdwD1kJYbU3hcbNIr1b8fFeXd/view?usp=sharing
+  material_url: /assets/pdf/talks/2022-hopf-algebras-monoidal-categories.pdf
 - number: 32
   year: '2022'
   title: Una invitación a los grupos cuánticos
@@ -341,7 +347,7 @@
   date: Apr, 2022
   date_es: abr 2022
   material: Slides
-  material_url: https://drive.google.com/file/d/1vXjzWd6SBsFFsqZDb9gkySHDgHJlio9e/view?usp=sharing
+  material_url: /assets/pdf/talks/2022-coloquio-estudiantes.pdf
 - number: 33
   year: '2022'
   title: On the study of algebraic properties of universal quantum semigroupoids
@@ -352,7 +358,7 @@
   date: 6 - 9 Apr, 2022
   date_es: 6 - 9 abr 2022
   material: Slides
-  material_url: https://drive.google.com/file/d/1vjSlCJa6Voi3KTsTwpPZa5FAXFiNIRKY/view?usp=sharing
+  material_url: /assets/pdf/talks/2022-jmm.pdf
 - number: 34
   year: '2022'
   title: Una invitación a los grupos cuánticos
@@ -363,7 +369,7 @@
   date: 24 - 28 Jan, 2022
   date_es: 24 - 28 ene 2022
   material: Slides
-  material_url: https://drive.google.com/file/d/19hjei_TMSy0sZcfrxrp4nVzW-tgxWVdN/view?usp=sharing
+  material_url: /assets/pdf/talks/2022-convimate.pdf
 - number: 35
   year: '2021'
   title: On the study of quantum symmetries for non-connected graded algebras
@@ -374,7 +380,7 @@
   date: 11 Oct, 2021
   date_es: 11 oct 2021
   material: Slides
-  material_url: https://drive.google.com/file/d/19xjiwqRnE8zp6rpqRSvFvNqsmjnAZ7-Y/view?usp=sharing
+  material_url: /assets/pdf/talks/2021-sac2-quantum-symmetries.pdf
 - number: 36
   year: '2021'
   title: Algebraic properties of universal quantum semigroupoids
@@ -396,7 +402,7 @@
   date: 23 Apr, 2021
   date_es: 23 abr 2021
   material: Slides
-  material_url: https://drive.google.com/file/d/1abjz6KE0Ejg-Ss0fOFPWUJ48F4SiI_qb/view?usp=sharing
+  material_url: /assets/pdf/talks/2021-qsss-face-algebras.pdf
 - number: 38
   year: '2021'
   title: Algebraic properties of face algebras
@@ -407,7 +413,7 @@
   date: 17 - 18 Apr, 2021
   date_es: 17 - 18 abr 2021
   material: Slides
-  material_url: https://drive.google.com/file/d/1akmpKjtxZpDfO0gfcSy8QAY4uJqV6_1B/view?usp=sharing
+  material_url: /assets/pdf/talks/2021-ams-face-algebras.pdf
 - number: 39
   year: '2021'
   title: Algebraic properties of face algebras
@@ -418,7 +424,7 @@
   date: 20 - 21 Mar, 2021
   date_es: 20 - 21 mar 2021
   material: Slides
-  material_url: https://drive.google.com/file/d/1akmpKjtxZpDfO0gfcSy8QAY4uJqV6_1B/view?usp=sharing
+  material_url: /assets/pdf/talks/2021-ams-face-algebras.pdf
 - number: 40
   year: '2021'
   title: Algebraic properties of face algebras
@@ -429,7 +435,7 @@
   date: 8 Mar, 2021
   date_es: 8 mar 2021
   material: Slides
-  material_url: https://drive.google.com/file/d/1akmpKjtxZpDfO0gfcSy8QAY4uJqV6_1B/view?usp=sharing
+  material_url: /assets/pdf/talks/2021-ams-face-algebras.pdf
 - number: 41
   year: '2020'
   title: Algebraic properties of face algebras
@@ -440,7 +446,7 @@
   date: 19 Dec, 2020
   date_es: 19 dic 2020
   material: Slides
-  material_url: https://drive.google.com/file/d/1akmpKjtxZpDfO0gfcSy8QAY4uJqV6_1B/view?usp=sharing
+  material_url: /assets/pdf/talks/2021-ams-face-algebras.pdf
 - number: 42
   year: '2020'
   title: 'Hopf algebras and where to find them: Part II'
@@ -451,7 +457,7 @@
   date: Nov, 2020
   date_es: nov 2020
   material: Slides
-  material_url: https://drive.google.com/file/d/1Erces2InAtkLAZior4DPjsiUc8G0Jz66/view?usp=sharing
+  material_url: /assets/pdf/talks/2020-sac2-hopf-algebras-part-2.pdf
 - number: 43
   year: '2020'
   title: 'Hopf algebras and where to find them: Part I'
@@ -462,7 +468,7 @@
   date: Sep, 2020
   date_es: sep 2020
   material: Slides
-  material_url: https://drive.google.com/file/d/1F68mGITmsIg4_AcdER7wtfhYctnSxCKy/view?usp=drive_link
+  material_url: /assets/pdf/talks/2020-sac2-hopf-algebras-part-1.pdf
 - number: 44
   year: '2020'
   title: Some interactions between Hopf-Galois theory and noncommutative rings
@@ -484,7 +490,7 @@
   date: 18 Nov, 2019
   date_es: 18 nov 2019
   material: Slides
-  material_url: https://drive.google.com/file/d/1Nvul7rWDN_OvX_KBMmg46sLb18rklzvV/view?usp=sharing
+  material_url: /assets/pdf/talks/2019-sac2-geometry-hopf-galois-part-2.pdf
 - number: 46
   year: '2019'
   title: 'The Geometry of Hopf-Galois extensions and principal fibre bundles: Part I'
@@ -495,7 +501,7 @@
   date: 7 Oct, 2019
   date_es: 7 oct 2019
   material: Slides
-  material_url: https://drive.google.com/file/d/1NtgUTfvdv16ZvBUL_NzILhv_8xQ1pRRT/view?usp=sharing
+  material_url: /assets/pdf/talks/2019-sac2-geometry-hopf-galois-part-1.pdf
 - number: 47
   year: '2019'
   title: Some interactions between Hopf-Galois theory and noncommutative rings
@@ -506,7 +512,7 @@
   date: 12 Sep, 2019
   date_es: 12 sep 2019
   material: Slides
-  material_url: https://drive.google.com/file/d/1oimniv-jhBz4-JAR6BZDaFRnlKQ_FdPu/view?usp=sharing
+  material_url: /assets/pdf/talks/2019-seminario-sabanero.pdf
 - number: 48
   year: '2019'
   kind: Poster
@@ -518,7 +524,7 @@
   date: 12 - 13 Sep, 2019
   date_es: 12 - 13 sep 2019
   material: Poster
-  material_url: https://drive.google.com/file/d/1j7SIiQb2p0c0VLFG_j1mfk3xUeu-SFdg/view?usp=sharing
+  material_url: /assets/pdf/talks/2019-cimpa-bogota-poster.pdf
 - number: 49
   year: '2019'
   kind: Poster
@@ -529,7 +535,7 @@
   date: 29 Jul - 2 Aug, 2019
   date_es: 29 jul - 2 ago 2019
   material: Poster
-  material_url: https://drive.google.com/file/d/1lS51Q-TpVe9k9tdh4V7zNn0W2NJJGHse/view?usp=sharing
+  material_url: /assets/pdf/talks/2019-cimpa-cordoba-poster.pdf
 - number: 50
   year: '2019'
   kind: Poster
@@ -541,7 +547,7 @@
   date: 29 Jul - 5 Aug, 2019
   date_es: 29 jul - 5 ago 2019
   material: Poster
-  material_url: https://drive.google.com/file/d/1lS51Q-TpVe9k9tdh4V7zNn0W2NJJGHse/view?usp=sharing
+  material_url: /assets/pdf/talks/2019-cimpa-cordoba-poster.pdf
 - number: 51
   year: '2019'
   kind: Poster
@@ -553,7 +559,7 @@
   date: 24 Jun - 5 Jul, 2019
   date_es: 24 jun - 5 jul 2019
   material: Poster
-  material_url: https://drive.google.com/file/d/1j7SIiQb2p0c0VLFG_j1mfk3xUeu-SFdg/view?usp=sharing
+  material_url: /assets/pdf/talks/2019-cimpa-bogota-poster.pdf
 - number: 52
   year: '2019'
   title: Some interactions between Hopf-Galois theory and noncommutative rings
@@ -564,7 +570,7 @@
   date: 10 - 14 Jun, 2019
   date_es: 10 - 14 jun 2019
   material: Slides
-  material_url: https://drive.google.com/file/d/1_BnmT2hTQPN4w8FsuNjQ_zJOu8I-6sbd/view?usp=sharing
+  material_url: /assets/pdf/talks/2019-xxii-ccm.pdf
 - number: 53
   year: '2019'
   title: Some interactions between Hopf-Galois theory and noncommutative rings
@@ -575,7 +581,7 @@
   date: 27 May, 2019
   date_es: 27 may 2019
   material: Slides
-  material_url: https://drive.google.com/file/d/1NNaqhdpIsu2ZEE2BYlz0RZluyfLBgtEn/view?usp=sharing
+  material_url: /assets/pdf/talks/2019-sac2-hopf-galois.pdf
 - number: 54
   year: '2018'
   title: On Hopf-Galois extensions
@@ -586,7 +592,7 @@
   date: 29 Oct, 2018
   date_es: 29 oct 2018
   material: Slides
-  material_url: https://drive.google.com/file/d/1Oz1nUGL1EYZFR0YgDQSFl_RZ0CGmDGsE/view?usp=sharing
+  material_url: /assets/pdf/talks/2018-sac2-hopf-galois.pdf
 - number: 55
   year: '2017'
   title: Panov's theorem on iterated Hopf-Ore extensions
@@ -597,7 +603,7 @@
   date: 5 - 9 Jun, 2017
   date_es: 5 - 9 jun 2017
   material: Slides
-  material_url: https://drive.google.com/file/d/1f8_Eo99IcA3YeWFArilEeg4x9r38EZPa/view?usp=sharing
+  material_url: /assets/pdf/talks/2017-xxi-ccm.pdf
 - number: 56
   year: '2016'
   kind: Poster
@@ -609,7 +615,7 @@
   date: 28 Nov, 2016
   date_es: 28 nov 2016
   material: Poster
-  material_url: https://drive.google.com/file/d/1E-cUCphp9oRqyf8T6J_shALfc5qkNrIf/view?usp=sharing
+  material_url: /assets/pdf/talks/2016-matematicas-por-estudiantes-poster.pdf
 - number: 57
   year: '2016'
   title: 'Noncommutative extensions of Hopf algebras: Part II'
@@ -620,7 +626,7 @@
   date: 3 Oct, 2016
   date_es: 3 oct 2016
   material: Slides
-  material_url: https://drive.google.com/file/d/13JtQ_iC2wGxuBT3tOQn7hiwfkbh0kh2T/view?usp=sharing
+  material_url: /assets/pdf/talks/2016-sac2-part-2.pdf
 - number: 58
   year: '2016'
   title: 'Noncommutative extensions of Hopf algebras: Part I'
@@ -631,4 +637,4 @@
   date: 19 Sep, 2016
   date_es: 19 sep 2016
   material: Slides
-  material_url: https://drive.google.com/file/d/13UhxwsRfwimvqXr7ntKgXIEPTilwpLI5/view?usp=sharing
+  material_url: /assets/pdf/talks/2016-sac2-part-1.pdf

@@ -196,7 +196,7 @@ collections:
   news:
     defaults:
       layout: post
-    output: true
+    output: false # shown only in the home page list
   projects:
     output: true
   teachings:

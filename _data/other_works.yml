@@ -16,18 +16,18 @@
   title: Lecture notes on Hopf algebras (in Spanish)
   title_es: Notas de clase sobre álgebras de Hopf
   lectures:
-    - https://drive.google.com/file/d/1BnqbuDbi8znRjyd2pPWdllvIUmNRuBiu/view?usp=sharing
-    - https://drive.google.com/file/d/1Bf1Klu-NSlKN8ReqZqech234Uo9UPztv/view?usp=sharing
-    - https://drive.google.com/file/d/1BNNJXOnubBPgxsEUq3WLyEPzmcxLI2WF/view?usp=drive_link
-    - https://drive.google.com/file/d/1BeZHoteqdksJul33_CQWJc5GfHHf-vHg/view?usp=drive_link
-    - https://drive.google.com/file/d/1BaEKUL3xiBbzmt2nsgA1tZrP1RdEC7hb/view?usp=drive_link
-    - https://drive.google.com/file/d/1BVi9gCxcKKHiin2KKTypDT-Q1I_LRn_W/view?usp=drive_link
-    - https://drive.google.com/file/d/1BV7GYRdiMxzuQb7aeXA3mhuMf4hFUfSW/view?usp=drive_link
+    - /assets/pdf/notes/2021-hopf-algebras-01.pdf
+    - /assets/pdf/notes/2021-hopf-algebras-02.pdf
+    - /assets/pdf/notes/2021-hopf-algebras-03.pdf
+    - /assets/pdf/notes/2021-hopf-algebras-04.pdf
+    - /assets/pdf/notes/2021-hopf-algebras-05.pdf
+    - /assets/pdf/notes/2021-hopf-algebras-06.pdf
+    - /assets/pdf/notes/2021-hopf-algebras-07.pdf
     - ""
-    - https://drive.google.com/file/d/1B1Dud1bso0c-ktIUyOuk1xKpr8gR8Mqc/view?usp=drive_link
-    - https://drive.google.com/file/d/1BBiXMfk6rUWU_SH1lYXs7giGjXMjbkUi/view?usp=sharing
-    - https://drive.google.com/file/d/1B82zFjkqS8ooB8Icz7TPhLqo5Z0u2oDc/view?usp=drive_link
-    - https://drive.google.com/file/d/1B5dOSyHTdEHO-ELAsvTKtR8HvjqoSetC/view?usp=drive_link
+    - /assets/pdf/notes/2021-hopf-algebras-09.pdf
+    - /assets/pdf/notes/2021-hopf-algebras-10.pdf
+    - /assets/pdf/notes/2021-hopf-algebras-11.pdf
+    - /assets/pdf/notes/2021-hopf-algebras-12.pdf
   remark: >-
     These are informal notes from a 2021 course at Universidad Nacional de Colombia.
     They may contain mistakes or typos.
@@ -44,7 +44,7 @@
       url: https://alexaleg.github.io/
   links:
     - label: Document (Spanish)
-      url: https://drive.google.com/file/d/1Fg3acKJ9pgjCRQ-lbmtKWtQQG56RjU_W/view?usp=sharing
+      url: /assets/pdf/notes/2019-guia-escribir-matematicas.pdf
     - label: Original
       url: https://web.cs.ucdavis.edu/~amenta/w10/writingman.pdf
   remark: >-
