@@ -19,7 +19,41 @@
   :root {
     --max-content-width: 1100px;
   }
-</style> <link rel="stylesheet" href="/assets/css/tailwind.css?v=50c64c15cbb9fd1ce6056fdb8bcb4b62"> <link defer rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@7.2.0/css/all.min.css" integrity="sha256-MVopmdyC2tYTiJ8wlktf0uh0v4NgT+vNdyVFepi7Q0c=" crossorigin="anonymous"> <link defer rel="stylesheet" href="https://cdn.jsdelivr.net/npm/academicons@1.9.5/css/academicons.min.css" integrity="sha256-SzrCOBJbGVFMahewkgjwnApaV2+av1DwMAA+/QGLyZw=" crossorigin="anonymous"> <link defer rel="stylesheet" href="https://cdn.jsdelivr.net/npm/scholar-icons@1.0.3/css/scholar-icons.css" integrity="sha256-VY3hHVj/hNX3fYG6wtbA6TcKJQl7+FthzGSyIB64klY=" crossorigin="anonymous"> <link defer rel="stylesheet" type="text/css" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@300;400;500&amp;family=IBM+Plex+Serif:ital,wght@0,400;0,500;1,400&amp;display=swap"> <link defer rel="stylesheet" href="/assets/css/jekyll-pygments-themes-github.css?v=591dab5a4e56573bf4ef7fd332894c99" media="" id="highlight_theme_light"> <link rel="shortcut icon" href="/assets/img/favicon.svg?v=3da86b1e46fbf5769e0a959b0d86a935"> <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png?v=54ad0f6eecbbab13b61b9ee133b374d3"> <link rel="stylesheet" href="/assets/css/main.css?v=3116ba77db9ee1581d05bb3e86fbf7f1"> <link rel="canonical" href="https://facalderonm.github.io/404.html"> </head> <body class="fixed-top-nav sticky-bottom-footer"> <header> <nav id="navbar" class="navbar navbar-light navbar-expand-sm fixed-top" role="navigation"> <div class="container"> <a class="navbar-brand title font-weight-lighter" href="/">Fabio Calderón</a> <button class="navbar-toggler collapsed navbar-toggler-main" type="button" data-nav-toggle="navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation"> <span class="sr-only">Toggle navigation</span> <span class="icon-bar top-bar"></span> <span class="icon-bar middle-bar"></span> <span class="icon-bar bottom-bar"></span> </button> <div class="collapse navbar-collapse navbar-collapse-main" id="navbarNav"> <ul class="navbar-nav navbar-menu-list flex-nowrap"> <li class="nav-item"> <a class="nav-link" href="/">About</a> </li> <li class="nav-item"> <a class="nav-link" href="/research/">Research</a> </li> <li class="nav-item"> <a class="nav-link" href="/talks/">Talks</a> </li> <li class="nav-item"> <a class="nav-link" href="/teaching/">Teaching</a> </li> <li class="nav-item"> <a class="nav-link" href="/events/">Events</a> </li> <li class="nav-item"> <a class="nav-link" href="/cv/">CV</a> </li> <li class="nav-item ed-lang"> <a class="nav-link" href="/es/" hreflang="es" lang="es" title="Ver esta página en español" data-lang-switch="es">ES</a> </li> </ul> </div> </div> </nav> </header> <script>
+</style> <link rel="stylesheet" href="/assets/css/tailwind.css?v=50c64c15cbb9fd1ce6056fdb8bcb4b62"> <link defer rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@7.2.0/css/all.min.css" integrity="sha256-MVopmdyC2tYTiJ8wlktf0uh0v4NgT+vNdyVFepi7Q0c=" crossorigin="anonymous"> <link defer rel="stylesheet" href="https://cdn.jsdelivr.net/npm/academicons@1.9.5/css/academicons.min.css" integrity="sha256-SzrCOBJbGVFMahewkgjwnApaV2+av1DwMAA+/QGLyZw=" crossorigin="anonymous"> <link defer rel="stylesheet" href="https://cdn.jsdelivr.net/npm/scholar-icons@1.0.3/css/scholar-icons.css" integrity="sha256-VY3hHVj/hNX3fYG6wtbA6TcKJQl7+FthzGSyIB64klY=" crossorigin="anonymous"> <link defer rel="stylesheet" type="text/css" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@300;400;500&amp;family=IBM+Plex+Serif:ital,wght@0,400;0,500;1,400&amp;display=swap"> <link defer rel="stylesheet" href="/assets/css/jekyll-pygments-themes-github.css?v=591dab5a4e56573bf4ef7fd332894c99" media="" id="highlight_theme_light"> <link rel="shortcut icon" href="/assets/img/favicon.svg?v=3da86b1e46fbf5769e0a959b0d86a935"> <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png?v=54ad0f6eecbbab13b61b9ee133b374d3"> <link rel="stylesheet" href="/assets/css/main.css?v=3116ba77db9ee1581d05bb3e86fbf7f1"> <link rel="canonical" href="https://facalderonm.github.io/404.html"> </head> <body class="fixed-top-nav sticky-bottom-footer"> <script>
+  /* Light and dark mode. Without a choice, the site follows the system. The switch of the menu
+     sets the other mode and keeps it in localStorage. A click that goes back to the mode of the
+     system deletes the choice. This script runs before the page is painted. */
+  (function () {
+    var KEY = "site-mode", root = document.documentElement;
+    var system = window.matchMedia("(prefers-color-scheme: dark)");
+    var chosen = null;
+    try { chosen = localStorage.getItem(KEY); } catch (err) {}
+    if (chosen !== "dark" && chosen !== "light") chosen = null;
+    function isDark() { return chosen ? chosen === "dark" : system.matches; }
+    function apply() {
+      if (chosen) root.setAttribute("data-mode", chosen); else root.removeAttribute("data-mode");
+      var b = document.querySelector("[data-mode-switch]");
+      if (b) {
+        var label = b.getAttribute(isDark() ? "data-to-light" : "data-to-dark");
+        b.setAttribute("aria-label", label);
+        b.setAttribute("title", label);
+      }
+      document.dispatchEvent(new Event("site-mode"));
+    }
+    apply();
+    document.addEventListener("DOMContentLoaded", apply);
+    if (system.addEventListener) system.addEventListener("change", apply);
+    document.addEventListener("click", function (e) {
+      if (!(e.target && e.target.closest && e.target.closest("[data-mode-switch]"))) return;
+      var dark = !isDark();
+      chosen = dark === system.matches ? null : dark ? "dark" : "light";
+      try {
+        if (chosen) localStorage.setItem(KEY, chosen); else localStorage.removeItem(KEY);
+      } catch (err) {}
+      apply();
+    });
+  })();
+</script> <header> <nav id="navbar" class="navbar navbar-light navbar-expand-sm fixed-top" role="navigation"> <div class="container"> <a class="navbar-brand title font-weight-lighter" href="/">Fabio Calderón</a> <button class="navbar-toggler collapsed navbar-toggler-main" type="button" data-nav-toggle="navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation"> <span class="sr-only">Toggle navigation</span> <span class="icon-bar top-bar"></span> <span class="icon-bar middle-bar"></span> <span class="icon-bar bottom-bar"></span> </button> <div class="collapse navbar-collapse navbar-collapse-main" id="navbarNav"> <ul class="navbar-nav navbar-menu-list flex-nowrap"> <li class="nav-item"> <a class="nav-link" href="/">About</a> </li> <li class="nav-item"> <a class="nav-link" href="/research/">Research</a> </li> <li class="nav-item"> <a class="nav-link" href="/talks/">Talks</a> </li> <li class="nav-item"> <a class="nav-link" href="/teaching/">Teaching</a> </li> <li class="nav-item"> <a class="nav-link" href="/events/">Events</a> </li> <li class="nav-item"> <a class="nav-link" href="/cv/">CV</a> </li> <li class="nav-item ed-lang"> <a class="nav-link" href="/es/" hreflang="es" lang="es" title="Ver esta página en español" data-lang-switch="es">ES</a> </li> <li class="nav-item ed-mode"> <button class="nav-link" type="button" data-mode-switch data-to-dark="Switch to dark mode" data-to-light="Switch to light mode" aria-label="Switch to dark mode"> <svg class="ed-mode__moon" viewbox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"></path></svg> <svg class="ed-mode__sun" viewbox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"></circle><path d="M12 2.5v2.5M12 19v2.5M2.5 12h2.5M19 12h2.5M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8"></path></svg> </button> </li> </ul> </div> </div> </nav> </header> <script>
   /* Language choice. An explicit choice (the ES/EN link) is kept in localStorage and wins.
      Without one, a first visit to an English page goes to the Spanish version when the
      visitor's time zone is in a Spanish-speaking country or the browser's first language is
