@@ -103,6 +103,15 @@ jobs:
         run: |
           npm install -g purgecss
           purgecss -c purgecss.config.js
+      - name: Version the stylesheet URLs
+        # The theme gives main.css the same "?v=" in every build, so browsers kept the old
+        # styles for ten minutes after a deploy. Use the hash of each final file instead.
+        run: |
+          for f in main tailwind; do
+            v=$(md5sum "_site/assets/css/$f.css" | cut -d ' ' -f 1)
+            grep -rlZ "assets/css/$f\.css?v=" _site --include='*.html' \
+              | xargs -0 sed -i -E "s#(assets/css/$f\.css\?v=)[0-9a-f]+#\1$v#g"
+          done
       - name: Deploy 🚀
         if: github.event_name != 'pull_request'
         uses: JamesIves/github-pages-deploy-action@v4
