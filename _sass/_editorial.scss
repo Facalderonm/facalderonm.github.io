@@ -723,8 +723,6 @@ footer.sticky-bottom a {
 
 .ed-campus__photo {
   grid-area: photo;
-  position: sticky;
-  top: 5.5rem;
   align-self: start;
   margin: 0;
   overflow: hidden;
@@ -759,7 +757,6 @@ footer.sticky-bottom a {
   }
 
   .ed-campus__photo {
-    position: static;
     margin-bottom: 1rem;
   }
 
