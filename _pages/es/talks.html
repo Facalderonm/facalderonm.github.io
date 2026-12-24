@@ -6,21 +6,19 @@ lang: es
 ref: talks
 nav: true
 nav_order: 2
-heading: Charlas y congresos
+heading: Charlas y conferencias
 scene: globe
-description: Charlas, minicursos y pósteres de Fabio Calderón, y los congresos y seminarios a los que ha asistido.
+description: Charlas, minicursos y pósteres de Fabio Calderón, y las conferencias y los seminarios a los que ha asistido.
 lede: Presentaciones y eventos asistidos.
 ---
-{% include ed/talk-photos.liquid %}
-
-<section class="ed-section" id="talks" style="margin-top: 3rem">
+<section class="ed-section" id="talks">
   <h2 class="ed-section-title"><span class="ed-num">01</span>Charlas, minicursos y pósteres <span class="ed-item__kind">({{ site.data.talks | size }})</span></h2>
   {% include ed/talk-filter.liquid %}
   {% include ed/talks.liquid %}
 </section>
 
 <section class="ed-section" id="attended">
-  <h2 class="ed-section-title"><span class="ed-num">02</span>Congresos, seminarios y talleres a los que he asistido <span class="ed-item__kind">({{ site.data.attended | size }})</span></h2>
+  <h2 class="ed-section-title"><span class="ed-num">02</span>Conferencias, seminarios y talleres a los que he asistido <span class="ed-item__kind">({{ site.data.attended | size }})</span></h2>
   {% include ed/attended.liquid %}
 </section>
 
