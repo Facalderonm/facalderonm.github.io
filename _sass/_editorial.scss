@@ -723,6 +723,111 @@ footer.sticky-bottom a {
   aspect-ratio: 1.3333;
 }
 
+/* Photo mosaic (miscellany page): a few large photos among the others. The caption is a
+   small label that appears on hover or focus. Touch screens show it always. */
+
+.ed-mosaic {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  grid-auto-flow: dense;
+  gap: 6px;
+  margin: 1.5rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.ed-mosaic__large,
+.ed-mosaic__wide {
+  grid-column: span 2;
+  grid-row: span 2;
+}
+
+.ed-mosaic figure {
+  position: relative;
+  height: 100%;
+  margin: 0;
+  overflow: hidden;
+  background: var(--ed-line);
+}
+
+.ed-mosaic img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  aspect-ratio: 1;
+  object-fit: cover;
+  transition: transform 0.6s ease;
+}
+
+.ed-mosaic figure:hover img {
+  transform: scale(1.03);
+}
+
+.ed-mosaic img:focus-visible {
+  outline: 2px solid var(--ed-accent);
+  outline-offset: -2px;
+}
+
+.ed-mosaic figcaption {
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  max-width: calc(100% - 1rem);
+  padding: 0.4rem 0.65rem 0.3rem 0.5rem;
+  background: var(--ed-paper);
+  color: var(--ed-ink);
+  font-family: var(--ed-mono);
+  font-size: 0.6875rem;
+  line-height: 1.45;
+  pointer-events: none;
+  transform: translateY(101%);
+  transition: transform 0.25s ease;
+}
+
+.ed-mosaic figcaption span {
+  color: var(--ed-accent);
+}
+
+.ed-mosaic figure:hover figcaption,
+.ed-mosaic figure:focus-within figcaption {
+  transform: none;
+}
+
+@media (hover: none) {
+  .ed-mosaic figcaption {
+    transform: none;
+  }
+}
+
+@media (max-width: 900px) {
+  .ed-mosaic {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+
+  .ed-mosaic__wide {
+    grid-column: auto;
+    grid-row: auto;
+  }
+}
+
+@media (max-width: 640px) {
+  .ed-mosaic {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 4px;
+  }
+
+  .ed-mosaic figcaption {
+    font-size: 0.625rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ed-mosaic img,
+  .ed-mosaic figcaption {
+    transition: none;
+  }
+}
+
 /* Diagrams strip (research page) ------------------------------------------------- */
 
 .ed-diagrams {

@@ -1,6 +1,6 @@
 {%- comment -%}
   Background drawing (assets/js/backdrop.js). In the front matter, "scene" chooses the drawing of
-  assets/js/scene-NAME.js: strings, globe, blackboard or graphs. Without it, the page shows the knots.
+  assets/js/scene-NAME.js: strings, globe, blackboard, graphs or cycloids. Without it, the page shows the knots.
 {%- endcomment -%}
 <canvas class="ed-backdrop"{% if page.scene %} data-scene="{{ page.scene }}"{% endif %} aria-hidden="true"></canvas>
 {%- if page.scene %}

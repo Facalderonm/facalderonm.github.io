@@ -1,5 +1,7 @@
 # "Places where math has taken me": photo gallery of the old site (2026-12-08), in its order.
 # Institution names follow the style rules of Profesional/Eventos/AGENTS.md.
+# size: large tiles of the mosaic; "wide" is large only on wide screens. This choice leaves no gaps with
+# 20 photos in 5, 4 or 2 columns. If you add or move a photo, check the mosaic again at the three widths.
 - years: "2019"
   name: Córdoba
   image: 01-cordoba.jpg
@@ -12,6 +14,7 @@
 - years: "2021–2022"
   name: Rice University
   image: 04-rice-university.jpg
+  size: large
 - years: "2022"
   name: St. Louis University
   image: 05-st-louis-university.jpg
@@ -24,12 +27,14 @@
 - years: "2022"
   name: Universidad Técnica Federico Santa María
   image: 08-universidad-tecnica-federico-santa-maria.jpg
+  size: large
 - years: "2022"
   name: Universidad de Santiago de Chile
   image: 09-universidad-de-santiago-de-chile.jpg
 - years: "2022"
   name: Villa de Leyva
   image: 10-villa-de-leyva.jpg
+  size: large
 - years: "2023"
   name: Universidad Pedagógica y Tecnológica de Colombia
   image: 11-universidad-pedagogica-y-tecnologica-de-colombia.jpg
@@ -39,6 +44,7 @@
 - years: "2023"
   name: Université libre de Bruxelles
   image: 13-universite-libre-de-bruxelles.jpg
+  size: wide
 - years: "2012–2023"
   name: Universidad Nacional de Colombia (Bogotá)
   image: 14-universidad-nacional-de-colombia.jpg
@@ -51,6 +57,7 @@
 - years: "2024"
   name: Universidad Nacional de La Plata
   image: 17-universidad-nacional-de-la-plata.jpg
+  size: large
 - years: "2025"
   name: Universidad Tecnológica de Pereira
   image: 18-universidad-tecnologica-de-pereira.jpg
