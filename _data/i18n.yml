@@ -71,6 +71,13 @@ es:
   toggle_nav: Abrir o cerrar el menú
   mode_to_dark: Cambiar a modo oscuro
   mode_to_light: Cambiar a modo claro
+  copyright: "&copy;"
+  footer_text: >-
+    Hecho con <a href="https://jekyllrb.com/" target="_blank">Jekyll</a> y el tema
+    <a href="https://github.com/alshedivat/al-folio" target="_blank">al-folio</a> (licencia MIT).
+    Alojado en <a href="https://pages.github.com/" target="_blank">GitHub Pages</a>.
+  last_updated: "Última actualización:"
+  months: [enero, febrero, marzo, abril, mayo, junio, julio, agosto, septiembre, octubre, noviembre, diciembre]
   about: Perfil
   contact: Contacto
   profiles: Perfiles

@@ -24,6 +24,7 @@ apple_touch_icon: apple-touch-icon.png # image name in /assets/img/ (or a rooted
 url: https://facalderonm.github.io # the base hostname & protocol for your site
 baseurl: # the subpath of your site, e.g. /blog/. Leave blank for root
 last_updated: true # set to true if you want to display last updated in the footer
+timezone: America/Bogota # the build server uses UTC: without this, the footer date is one day ahead in the evening
 impressum_path: # set to path to include impressum link in the footer, use the same path as permalink in a page, helps to conform with EU GDPR
 back_to_top: true # set to false to disable the back to top button
 

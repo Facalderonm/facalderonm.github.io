@@ -1,0 +1,22 @@
+{%- comment -%}
+  Local override of the al_folio_core footer (1.0.15), without its fixed and newsletter variants.
+  Pages in Spanish take their texts and month names from _data/i18n.yml. Pages in English
+  keep the text of _config.yml.
+{%- endcomment -%}
+{%- assign footer_lang = page.lang | default: site.lang -%}
+{%- assign L = site.data.i18n[footer_lang] -%}
+<footer class="sticky-bottom mt-5" role="contentinfo">
+  <div class="container">
+    {{ L.copyright | default: '&copy; Copyright' }} {{ site.time | date: '%Y' }} {{ site.first_name }} {{ site.last_name }}.
+    {{ L.footer_text | default: site.footer_text }}
+    {%- if site.last_updated %}
+    {{ L.last_updated | default: 'Last updated:' }}
+    {% if L.months -%}
+      {%- assign month = site.time | date: '%-m' | minus: 1 -%}
+      {{ site.time | date: '%-d' }} de {{ L.months[month] }} de {{ site.time | date: '%Y' }}.
+    {%- else -%}
+      {{ site.time | date: '%B %-d, %Y' }}.
+    {%- endif %}
+    {%- endif %}
+  </div>
+</footer>
