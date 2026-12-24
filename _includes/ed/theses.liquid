@@ -7,7 +7,7 @@
     <span class="ed-item__when">[{{ t.year }}]</span>
     <div>
       <p class="ed-item__title">{{ t.title }}{% if t.translation and lang != 'es' %} <span class="ed-item__kind">({{ t.translation }})</span>{% endif %}</p>
-      <p class="ed-item__meta">{{ degree }}{% if honor %} · <b>{{ honor }}</b>{% endif %}{% for a in t.advisors %} · {{ L.labels[a.role] | default: a.role }}: {% if a.url %}<a href="{{ a.url }}">{{ a.name }}</a>{% else %}{{ a.name }}{% endif %}{% endfor %}</p>
+      <p class="ed-item__meta">{{ degree }}{% if honor %} · <b>{{ honor }}</b>{% endif %}{% for a in t.advisors %}{% if lang == 'es' %}{% assign role = a.role_es | default: L.labels[a.role] %}{% assign name = a.name_es | default: a.name %}{% else %}{% assign role = L.labels[a.role] | default: a.role %}{% assign name = a.name %}{% endif %} · {{ role }}: {% if a.url %}<a href="{{ a.url }}">{{ name }}</a>{% else %}{{ name }}{% endif %}{% endfor %}</p>
     </div>
     <span class="ed-item__links">
       {%- for l in t.links %}<a href="{{ l.url }}">{{ L.labels[l.label] | default: l.label }}</a>{% endfor -%}

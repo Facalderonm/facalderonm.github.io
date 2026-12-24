@@ -7,7 +7,9 @@
   honor_es: Mención Meritoria
   advisors:
     - role: Advisor
+      role_es: Directora
       name: Dr. Chelsea Walton
+      name_es: Dra. Chelsea Walton
       url: https://math.rice.edu/~notlaw
     - role: Co-Advisor
       name: Dr. Armando Reyes
@@ -27,6 +29,7 @@
   advisors:
     - role: Advisor
       name: Dr. Armando Reyes
+      url: http://www.hermes.unal.edu.co/pages/Docentes/Docente.jsf?u=mareyesv
   links:
     - label: Document
       url: https://repositorio.unal.edu.co/bitstream/handle/unal/77051/00Tesis.pdf?sequence=1&isAllowed=y

@@ -33,23 +33,28 @@ lede: >-
   {% include ed/publications.liquid %}
 </section>
 
-<section class="ed-section" id="project">
-  <h2 class="ed-section-title"><span class="ed-num">02</span>Proyectos y grupos de investigación</h2>
+<section class="ed-section" id="projects">
+  <h2 class="ed-section-title"><span class="ed-num">02</span>Proyectos de investigación</h2>
   {% include ed/project.liquid %}
 </section>
 
+<section class="ed-section" id="groups">
+  <h2 class="ed-section-title"><span class="ed-num">03</span>Grupos de investigación</h2>
+  {% include ed/groups.liquid %}
+</section>
+
 <section class="ed-section" id="theses">
-  <h2 class="ed-section-title"><span class="ed-num">03</span>Tesis y trabajos de grado</h2>
+  <h2 class="ed-section-title"><span class="ed-num">04</span>Tesis y trabajos de grado</h2>
   {% include ed/theses.liquid %}
 </section>
 
 <section class="ed-section" id="others">
-  <h2 class="ed-section-title"><span class="ed-num">04</span>Otros trabajos</h2>
+  <h2 class="ed-section-title"><span class="ed-num">05</span>Otros trabajos</h2>
   <p class="ed-note">{{ site.data.i18n.es.broken_note }}</p>
   {% include ed/others.liquid %}
 </section>
 
 <section class="ed-section" id="collaborators">
-  <h2 class="ed-section-title"><span class="ed-num">05</span>Colaboradores</h2>
+  <h2 class="ed-section-title"><span class="ed-num">06</span>Colaboradores</h2>
   {% include ed/collaborators.liquid %}
 </section>
