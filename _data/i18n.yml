@@ -15,8 +15,6 @@ en:
   office: OFFICE
   cv_button: Curriculum vitae
   open_pdf: Open the PDF
-  broken_note: >-
-    If any of the links listed here is broken, please <a href="/#contact">contact me</a> and I will send you the file.
   at: At
   joint_with: Joint with
   with_word: With
@@ -87,8 +85,6 @@ es:
   office: OFICINA
   cv_button: Hoja de vida
   open_pdf: Abrir el PDF
-  broken_note: >-
-    Si algún enlace de esta página no funciona, <a href="/es/#contact">escríbame</a> y le envío el archivo.
   at: En
   joint_with: Con
   with_word: Con
