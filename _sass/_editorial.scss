@@ -1,8 +1,9 @@
 /*******************************************************************************
  * Site style "editorial" (style B).
  * IBM Plex Mono for headings, navigation and labels; IBM Plex Serif for text.
- * Paper background, ink text, one red accent. The browser or the system chooses the
- * light or the dark palette (prefers-color-scheme); the site has no switch.
+ * Paper background, ink text, one red accent. The light or dark palette follows the
+ * system (prefers-color-scheme) until the visitor uses the switch of the menu, which
+ * sets data-mode on <html> (_includes/header.liquid).
  * Plain CSS syntax on purpose, so the file also works outside Sass.
  ******************************************************************************/
 
@@ -15,6 +16,11 @@
   --ed-accent: #b8342a; /* 5.4:1 on paper (WCAG AA) */
   --ed-accent-faint: rgba(184, 52, 42, 0.35);
   --ed-selection: rgba(184, 52, 42, 0.18);
+  --ed-overlay: rgba(246, 244, 239, 0.93);
+  --ed-in-light: block; /* display of the elements that only one mode shows */
+  --ed-in-dark: none;
+  --ed-diagram-filter: none;
+  --ed-diagram-blend: multiply; /* the white gaps of a diagram take the paper color */
   --ed-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
   --ed-serif: "IBM Plex Serif", Georgia, "Times New Roman", serif;
   --max-content-width: 1100px;
@@ -36,8 +42,10 @@
   --global-back-to-top-text-color: var(--ed-ink);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
+/* Dark palette, on screens only: paper copies stay light. The two blocks have the same
+   values: the first one follows the system, the second one is the visitor's choice. */
+@media screen and (prefers-color-scheme: dark) {
+  :root:not([data-mode="light"]) {
     --ed-paper: #1b1a17;
     --ed-ink: #e9e5da;
     --ed-soft: #a8a296; /* secondary text: 6.9:1 on paper (WCAG AA) */
@@ -45,6 +53,33 @@
     --ed-accent: #ec7a69; /* 6.3:1 on paper (WCAG AA) */
     --ed-accent-faint: rgba(236, 122, 105, 0.45);
     --ed-selection: rgba(236, 122, 105, 0.3);
+    --ed-overlay: rgba(27, 26, 23, 0.93);
+    --ed-in-light: none;
+    --ed-in-dark: block;
+    --ed-diagram-filter: invert(1);
+    --ed-diagram-blend: screen;
+  }
+}
+
+@media screen {
+  :root[data-mode="dark"] {
+    color-scheme: dark;
+    --ed-paper: #1b1a17;
+    --ed-ink: #e9e5da;
+    --ed-soft: #a8a296; /* secondary text: 6.9:1 on paper (WCAG AA) */
+    --ed-line: #3a372f;
+    --ed-accent: #ec7a69; /* 6.3:1 on paper (WCAG AA) */
+    --ed-accent-faint: rgba(236, 122, 105, 0.45);
+    --ed-selection: rgba(236, 122, 105, 0.3);
+    --ed-overlay: rgba(27, 26, 23, 0.93);
+    --ed-in-light: none;
+    --ed-in-dark: block;
+    --ed-diagram-filter: invert(1);
+    --ed-diagram-blend: screen;
+  }
+
+  :root[data-mode="light"] {
+    color-scheme: light;
   }
 }
 
@@ -490,10 +525,6 @@ footer.sticky-bottom a {
   overflow: hidden; /* the ornament turns: its square box must not widen the page */
 }
 
-.ed-hero__figure picture {
-  display: contents;
-}
-
 .ed-hero__ornament,
 .ed-hero__photo {
   grid-area: 1 / 1;
@@ -505,6 +536,11 @@ footer.sticky-bottom a {
   height: auto;
   opacity: 0.9;
   pointer-events: none;
+  display: var(--ed-in-light);
+}
+
+.ed-hero__ornament--dark {
+  display: var(--ed-in-dark);
 }
 
 .ed-hero__photo {
@@ -727,15 +763,8 @@ footer.sticky-bottom a {
   height: 92px;
   width: auto;
   max-width: 100%;
-  mix-blend-mode: multiply; /* the white gaps of the drawing take the paper color */
-}
-
-@media (prefers-color-scheme: dark) {
-  .ed-diagrams img {
-    filter: invert(1);
-    mix-blend-mode: screen;
-    opacity: 0.9;
-  }
+  filter: var(--ed-diagram-filter);
+  mix-blend-mode: var(--ed-diagram-blend);
 }
 
 .ed-diagrams figcaption {
@@ -849,6 +878,42 @@ footer.sticky-bottom a {
   }
 }
 
+/* Tablets: folded menu, as on phones, instead of a bar in two rows. The layer is needed
+   because tailwind.css sets the display of the menu with !important inside a layer. */
+
+@layer base {
+  @media (min-width: 576px) and (max-width: 991.98px) {
+    .navbar-expand-sm .navbar-collapse:not(.show) {
+      display: none !important;
+    }
+
+    .navbar-expand-sm .navbar-collapse.show {
+      display: block !important;
+    }
+  }
+}
+
+@media (min-width: 576px) and (max-width: 991.98px) {
+  .navbar.navbar-expand-sm .navbar-collapse {
+    flex-basis: 100%;
+    width: 100%;
+    text-align: left;
+  }
+
+  .navbar.navbar-expand-sm .navbar-nav {
+    flex-direction: column;
+  }
+
+  .navbar.navbar-expand-sm .navbar-toggler {
+    display: block;
+    margin-left: auto;
+  }
+
+  .navbar.navbar-light .navbar-nav .nav-item .nav-link {
+    padding: 0.35rem 0;
+  }
+}
+
 /* Language switch (ES / EN) ----------------------------------------------------- */
 
 .navbar.navbar-light .navbar-nav .nav-item.ed-lang .nav-link {
@@ -856,8 +921,57 @@ footer.sticky-bottom a {
   margin-left: 0.4rem;
 }
 
+@media (max-width: 991.98px) {
+  .navbar.navbar-light .navbar-nav .nav-item.ed-lang .nav-link {
+    margin-left: 0;
+  }
+}
+
 .navbar.navbar-light .navbar-nav .nav-item.ed-lang .nav-link:hover {
   color: var(--ed-ink);
+}
+
+/* Light and dark switch: shows the icon of the mode that a click sets ------------- */
+
+.navbar.navbar-light .navbar-nav .nav-item.ed-mode .nav-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  background: none;
+  border: 0;
+  cursor: pointer;
+}
+
+.navbar.navbar-light .navbar-nav .nav-item.ed-mode .nav-link::before {
+  content: "[";
+}
+
+.navbar.navbar-light .navbar-nav .nav-item.ed-mode .nav-link::after {
+  content: "]";
+}
+
+.ed-mode svg {
+  width: 14px;
+  height: 14px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.6;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.ed-mode__moon {
+  display: var(--ed-in-light);
+}
+
+.ed-mode__sun {
+  display: var(--ed-in-dark);
+}
+
+/* Enlarged photos: the overlay follows the current mode */
+
+.medium-zoom-overlay {
+  background: var(--ed-overlay) !important;
 }
 
 /* Material labels in brackets ----------------------------------------------------- */

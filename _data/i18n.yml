@@ -4,6 +4,8 @@ en:
   switch_label: ES
   switch_title: Ver esta página en español
   toggle_nav: Toggle navigation
+  mode_to_dark: Switch to dark mode
+  mode_to_light: Switch to light mode
   about: About
   contact: Contact
   profiles: Profiles
@@ -67,6 +69,8 @@ es:
   switch_label: EN
   switch_title: View this page in English
   toggle_nav: Abrir o cerrar el menú
+  mode_to_dark: Cambiar a modo oscuro
+  mode_to_light: Cambiar a modo claro
   about: Perfil
   contact: Contacto
   profiles: Perfiles

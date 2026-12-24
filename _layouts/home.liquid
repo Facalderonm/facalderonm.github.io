@@ -21,10 +21,8 @@ layout: default
     </p>
   </div>
   <figure class="ed-hero__figure">
-    <picture>
-      <source srcset="{{ '/assets/img/decor/hopf-fibration-dark.svg' | relative_url }}" media="(prefers-color-scheme: dark)">
-      <img class="ed-hero__ornament" src="{{ '/assets/img/decor/hopf-fibration.svg' | relative_url }}" alt="" aria-hidden="true">
-    </picture>
+    <img class="ed-hero__ornament" src="{{ '/assets/img/decor/hopf-fibration.svg' | relative_url }}" alt="" aria-hidden="true" loading="lazy">
+    <img class="ed-hero__ornament ed-hero__ornament--dark" src="{{ '/assets/img/decor/hopf-fibration-dark.svg' | relative_url }}" alt="" aria-hidden="true" loading="lazy">
     <img class="ed-hero__photo" src="{{ '/assets/img/photos/profile.jpg' | relative_url }}" alt="{{ site.first_name }} {{ site.last_name }}" width="1000" height="750">
   </figure>
 </section>

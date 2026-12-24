@@ -3,16 +3,16 @@
    drift more slowly than the page while the visitor scrolls. Nothing moves by itself.
    With "prefers-reduced-motion: reduce" the drawing stays still.
    The curves are the ones of herramientas/decoraciones.py, plus the figure-eight knot.
-   The palette follows the light or dark mode of the browser. */
+   The palette follows the light or dark mode of the page. */
 (function () {
   "use strict";
   var canvas = document.querySelector(".ed-backdrop");
   if (!canvas || !canvas.getContext) return;
   var ctx = canvas.getContext("2d");
-  var ornament = document.querySelector(".ed-hero__ornament");
+  var ornaments = document.querySelectorAll(".ed-hero__ornament");
   var still = window.matchMedia("(prefers-reduced-motion: reduce)");
   var TAU = 2 * Math.PI, sin = Math.sin, cos = Math.cos;
-  var dark = window.matchMedia("(prefers-color-scheme: dark)");
+  var system = window.matchMedia("(prefers-color-scheme: dark)");
   var RED = 0, BLUE = 1, GREEN = 2, OCHRE = 3, PLUM = 4;
   var LIGHT_COLORS = ["#b8342a", "#2e4a7d", "#1f7a72", "#c4861f", "#7b3f6e"];
   var DARK_COLORS = ["#ec7a69", "#8fabe0", "#5fbcb0", "#dfae55", "#c48ab7"];
@@ -71,7 +71,8 @@
   var inner = !!canvas.getAttribute("data-first");
 
   function draw(shape, x, y, radius, tiltX, tiltY, spin, line) {
-    var colors = dark.matches ? DARK_COLORS : LIGHT_COLORS;
+    var mode = document.documentElement.getAttribute("data-mode");
+    var colors = (mode ? mode === "dark" : system.matches) ? DARK_COLORS : LIGHT_COLORS;
     var cx = cos(tiltX), sx = sin(tiltX), cy = cos(tiltY), sy = sin(tiltY), cz = cos(spin), sz = sin(spin);
     var strokes = [];
     shape.strands.forEach(function (pts, s) {
@@ -147,7 +148,7 @@
           0.6 * sin(turn * 1.7 + phase), 0.7 * sin(turn * 1.3 + 0.6 * phase), turn + phase, line);
       }
     });
-    if (ornament) ornament.style.transform = "rotate(" + (scroll * 0.045).toFixed(2) + "deg)";
+    ornaments.forEach(function (o) { o.style.transform = "rotate(" + (scroll * 0.045).toFixed(2) + "deg)"; });
   }
 
   var shown = 0, frame = 0, last = 0;
@@ -179,8 +180,7 @@
   window.addEventListener("scroll", wake, { passive: true });
   window.addEventListener("resize", reset);
   window.addEventListener("load", reset);
-  [still, dark].forEach(function (query) {
-    if (query.addEventListener) query.addEventListener("change", reset);
-  });
+  if (still.addEventListener) still.addEventListener("change", reset);
+  document.addEventListener("site-mode", reset); /* sent by the script of the header */
   reset();
 })();

@@ -2,6 +2,7 @@
   Local override of the al_folio_core header.
   Adds the English/Spanish switch: each page declares "lang" (en or es) and "ref"
   (the same key in both languages). The menu shows only the pages of the current language.
+  Adds also the light/dark switch.
 {%- endcomment -%}
 {%- assign page_lang = page.lang | default: site.lang -%}
 {%- assign L = site.data.i18n[page_lang] -%}
@@ -17,6 +18,41 @@
   {%- assign alt_home = site.pages | where: 'ref', 'about' | where: 'lang', alt_lang | first -%}
   {%- assign alt_url = alt_home.url | relative_url -%}
 {%- endif -%}
+<script>
+  /* Light and dark mode. Without a choice, the site follows the system. The switch of the menu
+     sets the other mode and keeps it in localStorage. A click that goes back to the mode of the
+     system deletes the choice. This script runs before the page is painted. */
+  (function () {
+    var KEY = "site-mode", root = document.documentElement;
+    var system = window.matchMedia("(prefers-color-scheme: dark)");
+    var chosen = null;
+    try { chosen = localStorage.getItem(KEY); } catch (err) {}
+    if (chosen !== "dark" && chosen !== "light") chosen = null;
+    function isDark() { return chosen ? chosen === "dark" : system.matches; }
+    function apply() {
+      if (chosen) root.setAttribute("data-mode", chosen); else root.removeAttribute("data-mode");
+      var b = document.querySelector("[data-mode-switch]");
+      if (b) {
+        var label = b.getAttribute(isDark() ? "data-to-light" : "data-to-dark");
+        b.setAttribute("aria-label", label);
+        b.setAttribute("title", label);
+      }
+      document.dispatchEvent(new Event("site-mode"));
+    }
+    apply();
+    document.addEventListener("DOMContentLoaded", apply);
+    if (system.addEventListener) system.addEventListener("change", apply);
+    document.addEventListener("click", function (e) {
+      if (!(e.target && e.target.closest && e.target.closest("[data-mode-switch]"))) return;
+      var dark = !isDark();
+      chosen = dark === system.matches ? null : dark ? "dark" : "light";
+      try {
+        if (chosen) localStorage.setItem(KEY, chosen); else localStorage.removeItem(KEY);
+      } catch (err) {}
+      apply();
+    });
+  })();
+</script>
 <header>
   <nav id="navbar" class="navbar navbar-light navbar-expand-sm {% if site.navbar_fixed %}fixed-top{% else %}sticky-top{% endif %}" role="navigation">
     <div class="container">
@@ -52,6 +88,12 @@
           {%- endfor %}
           <li class="nav-item ed-lang">
             <a class="nav-link" href="{{ alt_url }}" hreflang="{{ alt_lang }}" lang="{{ alt_lang }}" title="{{ L.switch_title }}" data-lang-switch="{{ alt_lang }}">{{ L.switch_label }}</a>
+          </li>
+          <li class="nav-item ed-mode">
+            <button class="nav-link" type="button" data-mode-switch data-to-dark="{{ L.mode_to_dark }}" data-to-light="{{ L.mode_to_light }}" aria-label="{{ L.mode_to_dark }}">
+              <svg class="ed-mode__moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"/></svg>
+              <svg class="ed-mode__sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.5M12 19v2.5M2.5 12h2.5M19 12h2.5M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8"/></svg>
+            </button>
           </li>
         </ul>
       </div>
