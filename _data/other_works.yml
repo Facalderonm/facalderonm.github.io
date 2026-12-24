@@ -1,16 +1,12 @@
 # Other works, newest first (content of the old site, 2026-12-08).
 - year: 2023
-  title: Beamer template for Universidad Nacional de Colombia
-  title_es: Plantilla de Beamer para la Universidad Nacional de Colombia
+  title: Unofficial Beamer template for Universidad Nacional de Colombia
+  title_es: Plantilla no oficial de Beamer para la Universidad Nacional de Colombia
   links:
     - label: Template
       url: https://es.overleaf.com/latex/templates/universidad-nacional-de-colombia-plantilla-de-beamer-espanol/vntkpcfwjkxb
-  remark: >-
-    A Beamer template for presentations in Spanish at the National University of Colombia.
-    Although not officially endorsed, it follows the university's visual identity guidelines.
-  remark_es: >-
-    Plantilla de Beamer para presentaciones en español en la Universidad Nacional de Colombia.
-    No es oficial, pero sigue la guía de identidad visual de la universidad.
+  remark: For presentations in Spanish.
+  remark_es: Para presentaciones en español.
 
 - year: 2021
   title: Lecture notes on Hopf algebras (in Spanish)
@@ -30,10 +26,10 @@
     - /assets/pdf/notes/2021-hopf-algebras-12.pdf
   remark: >-
     These are informal notes from a 2021 course at Universidad Nacional de Colombia.
-    They may contain mistakes or typos.
+    They may contain mistakes.
   remark_es: >-
     Notas informales de un curso de 2021 en la Universidad Nacional de Colombia.
-    Pueden tener errores o erratas.
+    Pueden contener errores.
 
 - year: 2019
   title: Una guía para escribir matemáticas
@@ -48,8 +44,6 @@
     - label: Original
       url: https://web.cs.ucdavis.edu/~amenta/w10/writingman.pdf
   remark: >-
-    This is not a literal translation. It was created for local educational use. The author's
-    name appears only to credit the original, not to imply collaboration or approval.
+    The author's name appears only to credit the original, not to imply collaboration or approval.
   remark_es: >-
-    No es una traducción literal. Se hizo para uso educativo local. El nombre del autor aparece
-    solo para dar crédito al original, no para sugerir colaboración ni aprobación.
+    El nombre del autor aparece solo para dar crédito al original, no para sugerir colaboración ni aprobación.
