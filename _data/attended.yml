@@ -12,6 +12,7 @@
 - number: 2
   year: '2026'
   event: Nuestro Encuentro
+  event_url: https://matematicas.netlify.app/talk/
   institution: Universidad Pedagógica y Tecnológica de Colombia
   country: Colombia
   virtual: true
