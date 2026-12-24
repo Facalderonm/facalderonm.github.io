@@ -6,7 +6,7 @@
   <li class="ed-item">
     <span class="ed-item__when">[{{ w.year }}]</span>
     <div>
-      <p class="ed-item__title">{{ title }}</p>
+      <p class="ed-item__title">{{ title }}{% if w.title_note and lang != 'es' %} <span class="ed-item__kind">({{ w.title_note }})</span>{% endif %}</p>
       {%- if subtitle or w.coauthors or w.lectures %}
       <p class="ed-item__meta">
         {%- if subtitle %}{{ subtitle }}{% endif -%}

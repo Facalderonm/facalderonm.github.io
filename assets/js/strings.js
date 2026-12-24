@@ -172,8 +172,8 @@
   }
 
   // Colors: 0 red, 1 blue, 2 green, 3 ochre, 4 plum.
-  var LEFT = [[bialgebra, [0]], [partial, [2, 1]], [yangBaxter, [4, 0, 2]], [antipode, [3]], [frobenius, [1, 2, 4, 3, 0]]];
-  var RIGHT = [[antipode, [1]], [frobenius, [4, 2, 0, 3, 1]], [bialgebra, [2]], [partial, [4, 3]], [yangBaxter, [1, 3, 0]]];
+  var LEFT = [[yangBaxter, [4, 0, 2]], [partial, [2, 1]], [bialgebra, [0]], [antipode, [3]], [frobenius, [1, 2, 4, 3, 0]]];
+  var RIGHT = [[antipode, [1]], [frobenius, [4, 2, 0, 3, 1]], [yangBaxter, [1, 3, 0]], [partial, [4, 3]], [bialgebra, [2]]];
 
   function column(view, scroll, list, side, speed, start, free) {
     var H = view.wide ? view.height : 800; // phones change the height while they scroll

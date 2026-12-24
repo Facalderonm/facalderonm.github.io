@@ -4,7 +4,6 @@ layout: default
 {%- include ed/backdrop.liquid %}
 <header class="ed-page-head">
   <div>
-    <p class="ed-kicker">[ {{ page.kicker | default: page.title }} ]</p>
     <h1 class="ed-page-title">{{ page.heading | default: page.title }}</h1>
     {%- if page.lede %}
     <p class="ed-lede">{{ page.lede }}</p>

@@ -9,7 +9,8 @@
   remark_es: Para presentaciones en español.
 
 - year: 2021
-  title: Lecture notes on Hopf algebras (in Spanish)
+  title: Lecture notes on Hopf algebras
+  title_note: in Spanish
   title_es: Notas de clase sobre álgebras de Hopf
   lectures:
     - /assets/pdf/notes/2021-hopf-algebras-01.pdf
