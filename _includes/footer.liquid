@@ -5,7 +5,7 @@
 {%- endcomment -%}
 {%- assign footer_lang = page.lang | default: site.lang -%}
 {%- assign L = site.data.i18n[footer_lang] -%}
-<footer class="sticky-bottom mt-5" role="contentinfo">
+<footer class="sticky-bottom" role="contentinfo">
   <div class="container">
     {{ L.copyright | default: '&copy; Copyright' }} {{ site.time | date: '%Y' }} {{ site.first_name }} {{ site.last_name }}.
     {{ L.footer_text | default: site.footer_text }}
@@ -20,3 +20,14 @@
     {%- endif %}
   </div>
 </footer>
+<script>
+  /* The back-to-top button rises with the footer, so it never covers its text. */
+  (function () {
+    var footer = document.querySelector("footer.sticky-bottom"), last = 0;
+    function lift() {
+      var y = Math.max(0, Math.round(window.innerHeight - footer.getBoundingClientRect().top));
+      if (y !== last) document.documentElement.style.setProperty("--ed-lift", (last = y) + "px");
+    }
+    ["scroll", "resize", "load"].forEach(function (e) { window.addEventListener(e, lift, { passive: true }); });
+  })();
+</script>

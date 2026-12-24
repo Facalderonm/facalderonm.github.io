@@ -1,6 +1,6 @@
 {%- assign lang = page.lang | default: 'en' -%}
 {%- assign L = site.data.i18n[lang] -%}
-<div class="ed-filter" id="talk-filter" style="display: none">
+<div class="ed-filter" data-list="talk-list" style="display: none">
   <span class="ed-filter__label">{{ L.filter }}</span>
   <button type="button" data-kind="all" aria-pressed="true">{{ L.filter_all }}</button>
   <button type="button" data-kind="Talk" aria-pressed="false">{{ L.filter_talks }}</button>
@@ -11,36 +11,38 @@
   <span class="ed-filter__count" aria-live="polite"></span>
 </div>
 <script>
-  /* Filter of the talk list by kind and year. Without JavaScript the full list stays visible. */
+  /* Filter by kind and year. It serves every .ed-filter box of the page; data-list names the list.
+     Without JavaScript the full list stays visible. */
   document.addEventListener("DOMContentLoaded", function () {
-    var box = document.getElementById("talk-filter");
-    var list = document.getElementById("talk-list");
-    if (!box || !list) return;
-    var items = Array.prototype.slice.call(list.querySelectorAll("li[data-year]"));
-    var select = box.querySelector("select");
-    var count = box.querySelector(".ed-filter__count");
-    var kind = "all";
-    var years = [];
-    items.forEach(function (li) { if (years.indexOf(li.dataset.year) < 0) years.push(li.dataset.year); });
-    years.forEach(function (y) { var o = document.createElement("option"); o.value = y; o.textContent = y; select.appendChild(o); });
-    function apply() {
-      var year = select.value, shown = 0;
-      items.forEach(function (li) {
-        var ok = (kind === "all" || li.dataset.kind === kind) && (year === "all" || li.dataset.year === year);
-        li.style.display = ok ? "" : "none";
-        if (ok) shown++;
+    document.querySelectorAll(".ed-filter[data-list]").forEach(function (box) {
+      var list = document.getElementById(box.dataset.list);
+      if (!list) return;
+      var items = Array.prototype.slice.call(list.querySelectorAll("li[data-year]"));
+      var select = box.querySelector("select");
+      var count = box.querySelector(".ed-filter__count");
+      var kind = "all";
+      var years = [];
+      items.forEach(function (li) { if (years.indexOf(li.dataset.year) < 0) years.push(li.dataset.year); });
+      years.forEach(function (y) { var o = document.createElement("option"); o.value = y; o.textContent = y; select.appendChild(o); });
+      function apply() {
+        var year = select.value, shown = 0;
+        items.forEach(function (li) {
+          var ok = (kind === "all" || li.dataset.kind === kind) && (year === "all" || li.dataset.year === year);
+          li.style.display = ok ? "" : "none";
+          if (ok) shown++;
+        });
+        count.textContent = shown + " / " + items.length;
+      }
+      box.querySelectorAll("button").forEach(function (b) {
+        b.addEventListener("click", function () {
+          kind = b.dataset.kind;
+          box.querySelectorAll("button").forEach(function (x) { x.setAttribute("aria-pressed", x === b ? "true" : "false"); });
+          apply();
+        });
       });
-      count.textContent = shown + " / " + items.length;
-    }
-    box.querySelectorAll("button").forEach(function (b) {
-      b.addEventListener("click", function () {
-        kind = b.dataset.kind;
-        box.querySelectorAll("button").forEach(function (x) { x.setAttribute("aria-pressed", x === b ? "true" : "false"); });
-        apply();
-      });
+      select.addEventListener("change", apply);
+      box.style.display = "";
+      apply();
     });
-    select.addEventListener("change", apply);
-    box.style.display = "";
-    apply();
   });
 </script>

@@ -196,7 +196,7 @@ button:focus-visible {
 
 footer.sticky-bottom {
   border-top: 1px solid var(--ed-line);
-  margin-top: 4rem;
+  margin-top: 5.5rem; /* the back-to-top button rests in this space */
   padding-top: 1.5rem;
   padding-bottom: 2rem;
   font-family: var(--ed-mono);
@@ -1041,7 +1041,7 @@ footer.sticky-bottom a {
 #back-to-top {
   left: 50%;
   right: auto;
-  bottom: 24px;
+  bottom: calc(24px + var(--ed-lift, 0px)); /* --ed-lift: visible part of the footer (footer.liquid) */
   margin-left: -20px;
   background: var(--ed-glass);
   -webkit-backdrop-filter: blur(6px);
