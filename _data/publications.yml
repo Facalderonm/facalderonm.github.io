@@ -82,6 +82,18 @@
   title: Some interactions between Hopf Galois extensions and noncommutative rings
   venue: Universitas Scientiarum
   url: https://revistas.javeriana.edu.co/index.php/scientarium/article/view/33551
+  arxiv: https://arxiv.org/abs/2103.12860
   coauthors:
     - name: Armando Reyes
       url: https://www.linkedin.com/in/armando-reyes-9922b15a/
+  abstract: >-
+    In this paper, our objects of interest are Hopf Galois extensions (e.g., Hopf algebras, Galois field
+    extensions, strongly graded algebras, crossed products, principal bundles, etc.) and families of
+    noncommutative rings (e.g., skew polynomial rings, PBW extensions and skew PBW extensions, etc.). We collect
+    and systematize questions, problems, properties and recent advances in both theories by explicitly
+    developing examples and doing calculations that are usually omitted in the literature. In particular, for
+    Hopf Galois extensions we consider approaches from the point of view of quantum torsors (also known as
+    quantum heaps) and Hopf Galois systems, while for some families of noncommutative rings we present advances
+    in the characterization of ring-theoretic and homological properties. Every developed topic is exemplified
+    with abundant references to classic and current works, so this paper serves as a survey for those interested
+    in either of the two theories. Throughout, interactions between both are presented.
