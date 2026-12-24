@@ -1,7 +1,14 @@
 {%- assign lang = page.lang | default: 'en' -%}
-{%- assign L = site.data.i18n[lang] -%}
-<ul class="ed-photos ed-photos--wide" aria-label="{{ L.photos }}">
-  <li><figure><img src="{{ '/assets/img/photos/thumbs/talk-1.jpg' | relative_url }}" data-zoom-src="{{ '/assets/img/photos/talk-1.jpg' | relative_url }}" data-zoomable alt="{{ L.talk_photo_alt }}" loading="lazy"></figure></li>
-  <li><figure><img src="{{ '/assets/img/photos/thumbs/talk-2.jpg' | relative_url }}" data-zoom-src="{{ '/assets/img/photos/talk-2.jpg' | relative_url }}" data-zoomable alt="{{ L.talk_photo_alt }}" loading="lazy"></figure></li>
-  <li><figure><img src="{{ '/assets/img/photos/thumbs/blackboard.jpg' | relative_url }}" data-zoom-src="{{ '/assets/img/photos/blackboard.jpg' | relative_url }}" data-zoomable alt="{{ L.blackboard_alt }}" loading="lazy"></figure></li>
+<ul class="ed-mosaic ed-mosaic--captioned ed-mosaic--strip">
+  {%- for p in site.data.talk_photos %}
+  {%- assign thumb = '/assets/img/talks/thumbs/' | append: p.image | relative_url %}
+  {%- assign full = '/assets/img/talks/' | append: p.image | relative_url %}
+  <li>
+    <figure>
+      <div class="ed-mosaic__frame"><img src="{{ thumb }}" srcset="{{ thumb }} 760w, {{ full }} 1600w" sizes="(max-width: 640px) 100vw, 360px" width="760" height="570" data-zoom-src="{{ full }}" data-zoomable tabindex="0" role="button" alt="{% if lang == 'es' %}{{ p.alt_es }}{% else %}{{ p.alt }}{% endif %}" loading="lazy"></div>
+      {% include ed/photo-caption.liquid p=p lang=lang %}
+    </figure>
+  </li>
+  {%- endfor %}
 </ul>
+{% include ed/zoom-keys.liquid %}

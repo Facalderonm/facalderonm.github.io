@@ -1,7 +1,10 @@
 # Courses taught, by institution, newest first.
 # 2025 and earlier: content of the old site (2026-12-08).
+# Photos: one campus photo for each institution, as on the old site.
 # 2026: course folders of Profesional/UIS/UIS 2026-1 and UIS 2026-2 in the author's Drive (2026-12-08).
 - institution: Universidad Industrial de Santander
+  photo: uis.jpg
+  photo_size: [680, 538]
   period: 2025–present
   period_es: 2025–presente
   courses:
@@ -35,11 +38,10 @@
     - term: 2025-I
       name: Teoría de conjuntos
       syllabus: /assets/pdf/courses/uis-2025-1-teoria-de-conjuntos.pdf
-  photos:
-    - uis-1.jpg
-    - uis-2.jpg
 
 - institution: Universidad de los Andes
+  photo: uniandes.jpg
+  photo_size: [680, 538]
   period: 2023–2025
   courses:
     - term: 2024-II
@@ -56,6 +58,8 @@
       syllabus: /assets/pdf/courses/uniandes-2023-2-calculo-diferencial.pdf
 
 - institution: Universidad ECCI
+  photo: ecci.jpg
+  photo_size: [600, 467]
   period: "2023"
   courses:
     - term: 2023-I
@@ -76,11 +80,10 @@
     - term: 2023-I
       name: Matemáticas especiales I
       syllabus: /assets/pdf/courses/ecci-2023-1-matematicas-especiales.pdf
-  photos:
-    - ecci-1.jpg
-    - ecci-2.jpg
 
 - institution: Universidad Nacional de Colombia
+  photo: unal.jpg
+  photo_size: [680, 799]
   period: 2017–2023
   courses:
     - term: 2022-II

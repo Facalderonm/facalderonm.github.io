@@ -2,8 +2,11 @@
 {%- assign L = site.data.i18n[lang] -%}
 {%- for inst in site.data.teaching %}
 {%- if lang == 'es' %}{% assign period = inst.period_es | default: inst.period %}{% else %}{% assign period = inst.period %}{% endif %}
-<section class="ed-section">
+<section class="ed-section ed-campus">
   <h2 class="ed-section-title"><span class="ed-num">0{{ forloop.index }}</span>{{ inst.institution }} <span class="ed-item__kind">({{ period }})</span></h2>
+  <figure class="ed-campus__photo">
+    <img src="{{ '/assets/img/teaching/thumbs/' | append: inst.photo | relative_url }}" width="{{ inst.photo_size[0] }}" height="{{ inst.photo_size[1] }}" data-zoom-src="{{ '/assets/img/teaching/' | append: inst.photo | relative_url }}" data-zoomable tabindex="0" role="button" alt="{{ inst.institution }}" loading="lazy">
+  </figure>
   <ol class="ed-list ed-list--compact">
     {%- for course in inst.courses %}
     <li class="ed-item">
@@ -13,12 +16,6 @@
     </li>
     {%- endfor %}
   </ol>
-  {%- if inst.photos %}
-  <ul class="ed-photos ed-photos--wide" aria-label="{{ L.photos }}: {{ inst.institution }}">
-    {%- for ph in inst.photos %}
-    <li><figure><img src="{{ '/assets/img/teaching/thumbs/' | append: ph | relative_url }}" data-zoom-src="{{ '/assets/img/teaching/' | append: ph | relative_url }}" data-zoomable alt="{{ inst.institution }}" loading="lazy"></figure></li>
-    {%- endfor %}
-  </ul>
-  {%- endif %}
 </section>
 {%- endfor %}
+{% include ed/zoom-keys.liquid %}

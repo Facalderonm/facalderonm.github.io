@@ -1,0 +1,6 @@
+<script>
+  /* The photos also open with the keyboard. */
+  document.querySelector(".ed-article").addEventListener("keydown", function (e) {
+    if ((e.key === "Enter" || e.key === " ") && e.target.matches("[data-zoomable]")) { e.preventDefault(); e.target.click(); }
+  });
+</script>

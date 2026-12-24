@@ -1,0 +1,14 @@
+{%- assign lang = page.lang | default: 'en' -%}
+<ul class="ed-mosaic ed-mosaic--captioned ed-mosaic--duo">
+  {%- for p in site.data.event_photos %}
+  {%- assign thumb = '/assets/img/events/thumbs/' | append: p.image | relative_url %}
+  {%- assign full = '/assets/img/events/' | append: p.image | relative_url %}
+  <li>
+    <figure>
+      <div class="ed-mosaic__frame"><img src="{{ thumb }}" width="{{ p.size[0] }}" height="{{ p.size[1] }}" data-zoom-src="{{ full }}" data-zoomable tabindex="0" role="button" alt="{% if lang == 'es' %}{{ p.alt_es }}{% else %}{{ p.alt }}{% endif %}" loading="lazy"></div>
+      {% include ed/photo-caption.liquid p=p lang=lang %}
+    </figure>
+  </li>
+  {%- endfor %}
+</ul>
+{% include ed/zoom-keys.liquid %}

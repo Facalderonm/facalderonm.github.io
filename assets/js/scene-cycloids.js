@@ -82,15 +82,15 @@
   // Colors: 0 red, 1 blue, 2 green, 3 ochre, 4 plum. Each entry: mechanism, colors, pen range.
   var UP = -Math.PI / 2;
   var LEFT = [
-    [rail(1, 1.5), 0, 1, 1, 1],              // cycloid on the two sides of a segment
+    [wheel(6, 1, -1, 2.6, UP), 4, 2, 1, 2.6],   // hypotrochoid, six petals that open
     [wheel(5, 2, 1, 1, UP), 2, 4, 1, 1],        // epicycloid with five cusps in two turns
     [wheel(4, 1, -1, 1, UP), 3, 1, 1, 1],       // astroid
-    [wheel(7, 2, -1, 2.1, UP), 4, 2, 0.9, 2.1]  // hypotrochoid, seven petals in two turns
+    [rail(1.7, 1.5), 2, 3, 1, 1.7]              // trochoid on the two sides of a segment
   ];
   var RIGHT = [
     [wheel(3, 1, -1, 1, UP), 1, 3, 1, 1],       // deltoid
-    [wheel(6, 1, -1, 2.6, UP), 4, 2, 1, 2.6],   // hypotrochoid, six petals that open
-    [rail(1.7, 1.5), 2, 3, 1, 1.7],             // trochoid on the two sides of a segment
+    [rail(1, 1.5), 0, 1, 1, 1],                 // cycloid on the two sides of a segment
+    [wheel(7, 2, -1, 2.1, UP), 4, 2, 0.9, 2.1], // hypotrochoid, seven petals in two turns
     [wheel(5, 1, 1, 1, UP), 0, 1, 1, 1]         // epicycloid with five cusps
   ];
 

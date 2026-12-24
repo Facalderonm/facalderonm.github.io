@@ -17,6 +17,7 @@
   --ed-accent-faint: rgba(184, 52, 42, 0.35);
   --ed-selection: rgba(184, 52, 42, 0.18);
   --ed-overlay: rgba(246, 244, 239, 0.93);
+  --ed-glass: rgba(246, 244, 239, 0.6);
   --ed-in-light: block; /* display of the elements that only one mode shows */
   --ed-in-dark: none;
   --ed-diagram-filter: none;
@@ -54,6 +55,7 @@
     --ed-accent-faint: rgba(236, 122, 105, 0.45);
     --ed-selection: rgba(236, 122, 105, 0.3);
     --ed-overlay: rgba(27, 26, 23, 0.93);
+    --ed-glass: rgba(27, 26, 23, 0.6);
     --ed-in-light: none;
     --ed-in-dark: block;
     --ed-diagram-filter: invert(1);
@@ -72,6 +74,7 @@
     --ed-accent-faint: rgba(236, 122, 105, 0.45);
     --ed-selection: rgba(236, 122, 105, 0.3);
     --ed-overlay: rgba(27, 26, 23, 0.93);
+    --ed-glass: rgba(27, 26, 23, 0.6);
     --ed-in-light: none;
     --ed-in-dark: block;
     --ed-diagram-filter: invert(1);
@@ -688,47 +691,88 @@ footer.sticky-bottom a {
   margin: 0;
 }
 
-/* Photos ------------------------------------------------------------------------- */
+/* Teaching page: the photo of each campus stands beside its list of courses, on alternate
+   sides, and stays in view while a long list scrolls. */
 
-.ed-photos {
+.ed-campus {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(190px, 1fr));
-  gap: 1.5rem 1.25rem;
-  margin: 1.5rem 0 0;
-  padding: 0;
-  list-style: none;
+  grid-template-columns: minmax(0, 1fr) 21rem;
+  grid-template-rows: auto 1fr;
+  grid-template-areas:
+    "title photo"
+    "list photo";
+  column-gap: 2.75rem;
+  margin-bottom: 4.5rem;
 }
 
-.ed-photos figure {
+.ed-campus:nth-of-type(even) {
+  grid-template-columns: 21rem minmax(0, 1fr);
+  grid-template-areas:
+    "photo title"
+    "photo list";
+}
+
+.ed-campus .ed-section-title {
+  grid-area: title;
+}
+
+.ed-campus .ed-list {
+  grid-area: list;
+  align-self: start;
+}
+
+.ed-campus__photo {
+  grid-area: photo;
+  position: sticky;
+  top: 5.5rem;
+  align-self: start;
   margin: 0;
+  overflow: hidden;
 }
 
-.ed-photos img {
+.ed-campus__photo img {
   display: block;
   width: 100%;
-  aspect-ratio: 1;
-  object-fit: cover;
-  background: var(--ed-line);
+  height: auto;
+  transition: transform 0.6s ease;
 }
 
-.ed-photos figcaption {
-  font-family: var(--ed-mono);
-  font-size: 0.6875rem;
-  line-height: 1.5;
-  color: var(--ed-soft);
-  margin-top: 0.45rem;
+.ed-campus__photo:hover img {
+  transform: scale(1.03);
 }
 
-.ed-photos figcaption span {
-  color: var(--ed-accent);
+.ed-campus__photo img:focus-visible {
+  outline: 2px solid var(--ed-accent);
+  outline-offset: -2px;
 }
 
-.ed-photos--wide {
-  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+@media (max-width: 900px) {
+  .ed-campus,
+  .ed-campus:nth-of-type(even) {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: none;
+    grid-template-areas:
+      "title"
+      "photo"
+      "list";
+    margin-bottom: 3.5rem;
+  }
+
+  .ed-campus__photo {
+    position: static;
+    margin-bottom: 1rem;
+  }
+
+  .ed-campus__photo img {
+    aspect-ratio: 21 / 9;
+    object-fit: cover;
+  }
 }
 
-.ed-photos--wide img {
-  aspect-ratio: 1.3333;
+@media (prefers-reduced-motion: reduce) {
+  .ed-campus__photo img {
+    transition: none;
+  }
 }
 
 /* Photo mosaic (miscellany page): a few large photos among the others. The caption is a
@@ -748,6 +792,29 @@ footer.sticky-bottom a {
 .ed-mosaic__wide {
   grid-column: span 2;
   grid-row: span 2;
+}
+
+.ed-mosaic--strip {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  margin: 0 0 3.5rem;
+}
+
+.ed-mosaic.ed-mosaic--strip img {
+  aspect-ratio: 4 / 3;
+}
+
+/* Two photos of the same height: 16:9 and 3:4 (events page). */
+.ed-mosaic--duo {
+  grid-template-columns: 1.7778fr 0.75fr;
+  margin: 0;
+}
+
+.ed-mosaic.ed-mosaic--duo img {
+  aspect-ratio: 16 / 9;
+}
+
+.ed-mosaic.ed-mosaic--duo li + li img {
+  aspect-ratio: 3 / 4;
 }
 
 .ed-mosaic figure {
@@ -807,9 +874,55 @@ footer.sticky-bottom a {
   }
 }
 
+/* Photos with the event, the place and the date under them (talks and events pages). */
+.ed-mosaic--captioned {
+  gap: 1.5rem 6px;
+}
+
+.ed-mosaic--captioned figure {
+  height: auto;
+  overflow: visible;
+  background: none;
+}
+
+.ed-mosaic__frame {
+  overflow: hidden;
+  background: var(--ed-line);
+}
+
+.ed-mosaic.ed-mosaic--captioned figcaption {
+  position: static;
+  max-width: none;
+  padding: 0.7rem 0.75rem 0 0;
+  background: none;
+  color: var(--ed-soft);
+  font-size: 0.6875rem;
+  line-height: 1.55;
+  transform: none;
+}
+
+.ed-mosaic.ed-mosaic--captioned figcaption span {
+  color: inherit;
+  white-space: nowrap;
+}
+
+.ed-mosaic--captioned figcaption strong {
+  display: block;
+  color: var(--ed-ink);
+  font-weight: 400;
+}
+
 @media (max-width: 900px) {
   .ed-mosaic {
     grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+
+  .ed-mosaic--strip {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .ed-mosaic--duo {
+    grid-template-columns: 1.7778fr 0.75fr;
   }
 
   .ed-mosaic__wide {
@@ -822,6 +935,23 @@ footer.sticky-bottom a {
   .ed-mosaic {
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 4px;
+  }
+
+  .ed-mosaic--captioned {
+    gap: 1.25rem 6px;
+  }
+
+  .ed-mosaic--strip li:first-child {
+    grid-column: span 2;
+  }
+
+  .ed-mosaic--duo {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .ed-mosaic.ed-mosaic--duo li + li img {
+    aspect-ratio: 4 / 3;
+    object-position: 50% 35%;
   }
 
   .ed-mosaic figcaption {
@@ -889,8 +1019,15 @@ footer.sticky-bottom a {
 
 /* Back-to-top button (its script adds the element; see the safelist in purgecss.config.js) */
 
+/* Centered at the bottom, like frosted glass over the content. */
 #back-to-top {
-  background: var(--ed-paper);
+  left: 50%;
+  right: auto;
+  bottom: 24px;
+  margin-left: -20px;
+  background: var(--ed-glass);
+  -webkit-backdrop-filter: blur(6px);
+  backdrop-filter: blur(6px);
   color: var(--ed-soft);
   border: 1px solid var(--ed-line);
   box-shadow: none;

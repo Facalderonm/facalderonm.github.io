@@ -1,0 +1,23 @@
+# Photo strip of the Talks page, between the talks and the conferences attended, newest first.
+# Photos chosen by the author on 2026-12-23. The files have no location data.
+- image: 2026-altencoa11-talk.jpg
+  event: ALTENCOA11
+  place: Universidad de Nariño
+  date: October 2026
+  date_es: octubre de 2026
+  alt: Fabio Calderón giving a talk on partial Hopf actions
+  alt_es: Fabio Calderón durante una charla sobre acciones parciales de Hopf
+- image: 2026-altencoa11-group.jpg
+  event: ALTENCOA11
+  place: Universidad de Nariño
+  date: October 2026
+  date_es: octubre de 2026
+  alt: Participants of ALTENCOA11 at the entrance of Universidad de Nariño
+  alt_es: Participantes de ALTENCOA11 en la entrada de la Universidad de Nariño
+- image: 2025-xiii-simposio-minicourse.jpg
+  event: XIII Simposio Nororiental de Matemáticas
+  place: Universidad Industrial de Santander
+  date: December 2025
+  date_es: diciembre de 2025
+  alt: Fabio Calderón writing on the board during a minicourse
+  alt_es: Fabio Calderón escribe en el tablero durante un cursillo
