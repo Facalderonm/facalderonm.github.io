@@ -20,8 +20,6 @@
   --ed-glass: rgba(246, 244, 239, 0.6);
   --ed-in-light: block; /* display of the elements that only one mode shows */
   --ed-in-dark: none;
-  --ed-diagram-filter: none;
-  --ed-diagram-blend: multiply; /* the white gaps of a diagram take the paper color */
   --ed-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
   --ed-serif: "IBM Plex Serif", Georgia, "Times New Roman", serif;
   --max-content-width: 1100px;
@@ -58,8 +56,6 @@
     --ed-glass: rgba(27, 26, 23, 0.6);
     --ed-in-light: none;
     --ed-in-dark: block;
-    --ed-diagram-filter: invert(1);
-    --ed-diagram-blend: screen;
   }
 }
 
@@ -77,8 +73,6 @@
     --ed-glass: rgba(27, 26, 23, 0.6);
     --ed-in-light: none;
     --ed-in-dark: block;
-    --ed-diagram-filter: invert(1);
-    --ed-diagram-blend: screen;
   }
 
   :root[data-mode="light"] {
@@ -984,57 +978,6 @@ footer.sticky-bottom a {
   }
 }
 
-/* Diagrams strip (research page) ------------------------------------------------- */
-
-.ed-diagrams {
-  display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: 0;
-  border-top: 1px solid var(--ed-line);
-  border-bottom: 1px solid var(--ed-line);
-  margin: 2rem 0 3rem;
-}
-
-.ed-diagrams figure {
-  margin: 0;
-  padding: 1.25rem 1rem 1rem;
-  border-left: 1px solid var(--ed-line);
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: space-between;
-}
-
-.ed-diagrams figure:first-child {
-  border-left: none;
-}
-
-.ed-diagrams img {
-  height: 92px;
-  width: auto;
-  max-width: 100%;
-  filter: var(--ed-diagram-filter);
-  mix-blend-mode: var(--ed-diagram-blend);
-}
-
-.ed-diagrams figcaption {
-  font-family: var(--ed-mono);
-  font-size: 0.6875rem;
-  color: var(--ed-soft);
-  margin-top: 0.75rem;
-  text-align: center;
-}
-
-/* CV page ------------------------------------------------------------------------ */
-
-.ed-embed {
-  width: 100%;
-  height: 80vh;
-  min-height: 560px;
-  border: 1px solid var(--ed-line);
-  background: var(--ed-line);
-}
-
 /* Back-to-top button (its script adds the element; see the safelist in purgecss.config.js) */
 
 /* Centered at the bottom, like frosted glass over the content. The theme styles
@@ -1087,22 +1030,9 @@ footer.sticky-bottom a {
   .ed-cards {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
-
-  .ed-diagrams {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-
-  .ed-diagrams figure:nth-child(3) {
-    border-left: none;
-  }
 }
 
 @media (max-width: 640px) {
-  /* Phone browsers do not show a PDF inside a page: the button opens it. */
-  .ed-embed {
-    display: none;
-  }
-
   .ed-hero__name {
     font-size: 2.125rem;
   }

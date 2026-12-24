@@ -38,11 +38,6 @@ en:
   photos: Photos
   talk_photo_alt: Fabio Calderón giving a talk
   blackboard_alt: Blackboard with mathematical notes
-  diagrams_label: String diagrams from my talks
-  diagram_bialgebra: Bialgebra axiom
-  diagram_antipode: Antipode axiom
-  diagram_yang_baxter: Yang–Baxter equation
-  diagram_partial: Partial action
   labels:
     Document: Document
     "Slides (defense)": "Slides (defense)"
@@ -109,11 +104,6 @@ es:
   photos: Fotos
   talk_photo_alt: Fabio Calderón durante una charla
   blackboard_alt: Tablero con notas de matemáticas
-  diagrams_label: Diagramas de cuerdas de mis charlas
-  diagram_bialgebra: Axioma de biálgebra
-  diagram_antipode: Axioma de la antípoda
-  diagram_yang_baxter: Ecuación de Yang–Baxter
-  diagram_partial: Acción parcial
   labels:
     Document: Documento
     "Slides (defense)": "Diapositivas (sustentación)"
