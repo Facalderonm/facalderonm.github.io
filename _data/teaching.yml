@@ -19,16 +19,16 @@
       name: Álgebra moderna I
     - term: 2025-II
       name: Cálculo I
-      syllabus: https://drive.google.com/file/d/1TcImA6U7wfhVgfYfXuiInhzEO-p8ODai/view?usp=sharing
+      syllabus: /assets/pdf/courses/uis-2025-2-calculo-1.pdf
     - term: 2025-II
       name: Teoría de conjuntos
-      syllabus: https://drive.google.com/file/d/1Sl2dEG2OZkJf6E4z72F1MFqxQ0YZGFCc/view?usp=sharing
+      syllabus: /assets/pdf/courses/uis-2025-2-teoria-de-conjuntos.pdf
     - term: 2025-I
       name: Álgebra lineal I
-      syllabus: https://drive.google.com/file/d/15CPO0ytpBUT976OJMY8bufQI00vNvpOQ/view?usp=sharing
+      syllabus: /assets/pdf/courses/uis-2025-1-algebra-lineal-1.pdf
     - term: 2025-I
       name: Teoría de conjuntos
-      syllabus: https://drive.google.com/file/d/1sCKZKvk6szP6eWz6CGUJxLxyixavwjXy/view?usp=sharing
+      syllabus: /assets/pdf/courses/uis-2025-1-teoria-de-conjuntos.pdf
   photos:
     - uis-1.jpg
     - uis-2.jpg
@@ -44,7 +44,7 @@
       syllabus: /assets/pdf/courses/uniandes-2024-1-calculo-diferencial.pdf
     - term: 2024-I
       name: Álgebra abstracta I
-      syllabus: https://drive.google.com/file/d/19gwZ_2vuo0b8k5V5JitK2vdcCkUsY_kI/view?usp=sharing
+      syllabus: /assets/pdf/courses/uniandes-2024-1-algebra-abstracta-1.pdf
     - term: 2023-II
       name: Cálculo diferencial
       syllabus: /assets/pdf/courses/uniandes-2023-2-calculo-diferencial.pdf

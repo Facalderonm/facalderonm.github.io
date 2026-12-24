@@ -755,6 +755,11 @@ footer.sticky-bottom a {
 }
 
 @media (max-width: 640px) {
+  /* Phone browsers do not show a PDF inside a page: the button opens it. */
+  .ed-embed {
+    display: none;
+  }
+
   .ed-hero__name {
     font-size: 2.125rem;
   }

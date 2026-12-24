@@ -8,9 +8,8 @@ office_es: "Oficina 325, edificio de Laboratorios Livianos"
 institution: "Universidad Industrial de Santander, Bucaramanga, Colombia"
 uis_profile: https://profesores.uis.edu.co/en/school-mathematics/fabio-alejandro-calderon-mateus-en/index.html
 
-# Curriculum vitae (PDF on Google Drive, the same file the old site linked).
-cv_url: https://drive.google.com/file/d/12FW36TPo6vIztJVl8d2PDPNsMotq_O8_/view?usp=sharing
-cv_preview_url: https://drive.google.com/file/d/12FW36TPo6vIztJVl8d2PDPNsMotq_O8_/preview
+# Curriculum vitae (PDF on this site; its original is listed in herramientas/materiales.yml).
+cv_url: /assets/pdf/cv/fabio-calderon-cv.pdf
 
 profiles:
   - label: Institutional website
