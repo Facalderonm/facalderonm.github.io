@@ -186,7 +186,7 @@
     }
   }
 
-  window.StringScene = {
+  window.BackdropScene = {
     render: function (ctx, view, scroll, colors) {
       var m = view.margin, reach, free = 0;
       g = ctx; C = colors;

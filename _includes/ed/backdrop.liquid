@@ -1,9 +1,10 @@
 {%- comment -%}
-  Background drawing (assets/js/backdrop.js). "ornament" in the front matter sets the first knot,
-  or "strings" for the string diagrams of assets/js/strings.js.
+  Background drawing (assets/js/backdrop.js). In the front matter, "scene" chooses the drawing of
+  assets/js/scene-NAME.js: strings, globe, blackboard or graphs. Without it, the page shows the knots.
 {%- endcomment -%}
-<canvas class="ed-backdrop"{% if page.ornament %} data-first="{{ page.ornament }}"{% endif %} aria-hidden="true"></canvas>
-{%- if page.ornament == 'strings' %}
-<script defer src="{{ '/assets/js/strings.js' | relative_url | bust_file_cache }}"></script>
+<canvas class="ed-backdrop"{% if page.scene %} data-scene="{{ page.scene }}"{% endif %} aria-hidden="true"></canvas>
+{%- if page.scene %}
+{%- assign scene_file = page.scene | prepend: '/assets/js/scene-' | append: '.js' %}
+<script defer src="{{ scene_file | relative_url | bust_file_cache }}"></script>
 {%- endif %}
 <script defer src="{{ '/assets/js/backdrop.js' | relative_url | bust_file_cache }}"></script>

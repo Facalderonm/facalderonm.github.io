@@ -1,7 +1,7 @@
 /* Background drawings.
    Draws knots and links in the page margins, behind the content. They turn in space and
    drift more slowly than the page while the visitor scrolls. Nothing moves by itself.
-   A page with "ornament: strings" shows the string diagrams of strings.js instead.
+   A page with "scene: NAME" in its front matter shows the drawing of scene-NAME.js instead.
    With "prefers-reduced-motion: reduce" the drawing stays still.
    The curves are the ones of herramientas/decoraciones.py, plus the figure-eight knot.
    The palette follows the light or dark mode of the page. */
@@ -67,10 +67,7 @@
     ])
   ];
 
-  var first = 0;
-  KNOTS.forEach(function (k, i) { if (k.name === canvas.getAttribute("data-first")) first = i; });
-  var inner = !!canvas.getAttribute("data-first");
-  var scene = canvas.getAttribute("data-first") === "strings" ? window.StringScene : null;
+  var scene = canvas.hasAttribute("data-scene") ? window.BackdropScene : null;
 
   function palette() {
     var mode = document.documentElement.getAttribute("data-mode");
@@ -144,17 +141,17 @@
     var line = wide ? 1.5 : 1.3;
     [0, 1].forEach(function (side) {
       var x = side ? width - inset : inset;
-      var start = side ? height * (inner ? 0.42 : 1.02) : height * (inner ? 0.98 : 0.56);
+      var start = side ? height * 1.02 : height * 0.56;
       var speed = side ? 0.72 : 0.58;
       var gap = Math.max(height * 0.95, radius * 3);
       for (var k = 0; ; k++) {
         var y = start + k * gap - scroll * speed;
         if (y - radius > height) break;
         if (y + radius < 0) continue;
-        var order = 2 * k + (inner ? 1 - side : side);
+        var order = 2 * k + side;
         var phase = order * 1.9;
         var turn = scroll * 0.0011 * (side ? -1 : 1);
-        draw(KNOTS[(first + order) % KNOTS.length], x, y, radius,
+        draw(KNOTS[order % KNOTS.length], x, y, radius,
           0.6 * sin(turn * 1.7 + phase), 0.7 * sin(turn * 1.3 + 0.6 * phase), turn + phase, line);
       }
     });
