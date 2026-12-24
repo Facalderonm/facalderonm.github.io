@@ -764,6 +764,15 @@ footer.sticky-bottom a {
   border: 1px solid var(--ed-line);
   box-shadow: none;
   box-sizing: border-box;
+  display: grid;
+  place-items: center;
+}
+
+/* Its script sets a margin for a larger button, which moves the arrow down. */
+#back-to-top svg {
+  width: 20px;
+  height: 20px;
+  margin: 0;
 }
 
 #back-to-top:hover {
