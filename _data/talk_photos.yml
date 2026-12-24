@@ -1,13 +1,13 @@
-# Photo strip of the Talks page, between the talks and the conferences attended, newest first.
+# Photo strip of the Talks page, between the talks and the conferences attended. The first one is the wide one on phones.
 # Photos chosen by the author on 2026-12-23. The files have no location data.
-- image: 2026-altencoa11-talk.jpg
-  event: ALTENCOA11
-  url: https://www.udenar.edu.co/altencoa-11-2026/
-  place: Universidad de Nariño
-  date: October 2026
-  date_es: octubre de 2026
-  alt: Fabio Calderón giving a talk on partial Hopf actions
-  alt_es: Fabio Calderón durante una charla sobre acciones parciales de Hopf
+- image: 2025-xxiv-ccm-talk.jpg
+  event: XXIV Congreso Colombiano de Matemáticas
+  url: https://scm.org.co/web/congresos/congreso-colombiano-de-matematicas/
+  place: Universidad Tecnológica de Pereira
+  date: June 2025
+  date_es: junio de 2025
+  alt: Fabio Calderón giving a talk on graded Hopf algebra quotients
+  alt_es: Fabio Calderón durante una charla sobre cocientes graduados de álgebras de Hopf
 - image: 2026-altencoa11-group.jpg
   event: ALTENCOA11
   url: https://www.udenar.edu.co/altencoa-11-2026/

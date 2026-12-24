@@ -1037,8 +1037,9 @@ footer.sticky-bottom a {
 
 /* Back-to-top button (its script adds the element; see the safelist in purgecss.config.js) */
 
-/* Centered at the bottom, like frosted glass over the content. */
-#back-to-top {
+/* Centered at the bottom, like frosted glass over the content. The theme styles
+   ":root #back-to-top", so these rules need the same selector to win. */
+:root #back-to-top {
   left: 50%;
   right: auto;
   bottom: calc(24px + var(--ed-lift, 0px)); /* --ed-lift: visible part of the footer (footer.liquid) */
@@ -1055,13 +1056,17 @@ footer.sticky-bottom a {
 }
 
 /* Its script sets a margin for a larger button, which moves the arrow down. */
-#back-to-top svg {
+:root #back-to-top svg {
   width: 20px;
   height: 20px;
   margin: 0;
 }
 
-#back-to-top:hover {
+:root #back-to-top.hidden {
+  pointer-events: none;
+}
+
+:root #back-to-top:hover {
   color: var(--ed-accent);
   border-color: var(--ed-accent);
 }
