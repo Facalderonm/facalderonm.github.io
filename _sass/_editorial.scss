@@ -1,17 +1,20 @@
 /*******************************************************************************
  * Site style "editorial" (style B).
  * IBM Plex Mono for headings, navigation and labels; IBM Plex Serif for text.
- * Paper background, ink text, one red accent. Light mode only.
+ * Paper background, ink text, one red accent. The browser or the system chooses the
+ * light or the dark palette (prefers-color-scheme); the site has no switch.
  * Plain CSS syntax on purpose, so the file also works outside Sass.
  ******************************************************************************/
 
 :root {
+  color-scheme: light dark;
   --ed-paper: #f6f4ef;
   --ed-ink: #262624;
   --ed-soft: #65625b; /* secondary text: 5.3:1 on paper (WCAG AA) */
   --ed-line: #d9d5cb;
   --ed-accent: #b8342a; /* 5.4:1 on paper (WCAG AA) */
   --ed-accent-faint: rgba(184, 52, 42, 0.35);
+  --ed-selection: rgba(184, 52, 42, 0.18);
   --ed-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
   --ed-serif: "IBM Plex Serif", Georgia, "Times New Roman", serif;
   --max-content-width: 1100px;
@@ -29,8 +32,20 @@
   --global-footer-text-color: var(--ed-soft);
   --global-footer-link-color: var(--ed-ink);
   --global-highlight-color: var(--ed-accent);
-  --global-back-to-top-bg-color: rgba(38, 38, 36, 0.55);
-  --global-back-to-top-text-color: var(--ed-paper);
+  --global-back-to-top-bg-color: var(--ed-paper);
+  --global-back-to-top-text-color: var(--ed-ink);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --ed-paper: #1b1a17;
+    --ed-ink: #e9e5da;
+    --ed-soft: #a8a296; /* secondary text: 6.9:1 on paper (WCAG AA) */
+    --ed-line: #3a372f;
+    --ed-accent: #ec7a69; /* 6.3:1 on paper (WCAG AA) */
+    --ed-accent-faint: rgba(236, 122, 105, 0.45);
+    --ed-selection: rgba(236, 122, 105, 0.3);
+  }
 }
 
 html {
@@ -87,7 +102,7 @@ button:focus-visible {
 }
 
 ::selection {
-  background: rgba(184, 52, 42, 0.18);
+  background: var(--ed-selection);
 }
 
 /* Navigation bar ------------------------------------------------------------ */
@@ -475,6 +490,10 @@ footer.sticky-bottom a {
   overflow: hidden; /* the ornament turns: its square box must not widen the page */
 }
 
+.ed-hero__figure picture {
+  display: contents;
+}
+
 .ed-hero__ornament,
 .ed-hero__photo {
   grid-area: 1 / 1;
@@ -708,6 +727,15 @@ footer.sticky-bottom a {
   height: 92px;
   width: auto;
   max-width: 100%;
+  mix-blend-mode: multiply; /* the white gaps of the drawing take the paper color */
+}
+
+@media (prefers-color-scheme: dark) {
+  .ed-diagrams img {
+    filter: invert(1);
+    mix-blend-mode: screen;
+    opacity: 0.9;
+  }
 }
 
 .ed-diagrams figcaption {
@@ -725,7 +753,22 @@ footer.sticky-bottom a {
   height: 80vh;
   min-height: 560px;
   border: 1px solid var(--ed-line);
-  background: #fff;
+  background: var(--ed-line);
+}
+
+/* Back-to-top button (its script adds the element; see the safelist in purgecss.config.js) */
+
+#back-to-top {
+  background: var(--ed-paper);
+  color: var(--ed-soft);
+  border: 1px solid var(--ed-line);
+  box-shadow: none;
+  box-sizing: border-box;
+}
+
+#back-to-top:hover {
+  color: var(--ed-accent);
+  border-color: var(--ed-accent);
 }
 
 /* Small screens ------------------------------------------------------------------- */

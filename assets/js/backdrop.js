@@ -2,7 +2,8 @@
    Draws knots and links in the page margins, behind the content. They turn in space and
    drift more slowly than the page while the visitor scrolls. Nothing moves by itself.
    With "prefers-reduced-motion: reduce" the drawing stays still.
-   The curves are the ones of herramientas/decoraciones.py, plus the figure-eight knot. */
+   The curves are the ones of herramientas/decoraciones.py, plus the figure-eight knot.
+   The palette follows the light or dark mode of the browser. */
 (function () {
   "use strict";
   var canvas = document.querySelector(".ed-backdrop");
@@ -11,14 +12,18 @@
   var ornament = document.querySelector(".ed-hero__ornament");
   var still = window.matchMedia("(prefers-reduced-motion: reduce)");
   var TAU = 2 * Math.PI, sin = Math.sin, cos = Math.cos;
-  var RED = "#b8342a", BLUE = "#2e4a7d", GREEN = "#1f7a72", OCHRE = "#c4861f", PLUM = "#7b3f6e";
+  var dark = window.matchMedia("(prefers-color-scheme: dark)");
+  var RED = 0, BLUE = 1, GREEN = 2, OCHRE = 3, PLUM = 4;
+  var LIGHT_COLORS = ["#b8342a", "#2e4a7d", "#1f7a72", "#c4861f", "#7b3f6e"];
+  var DARK_COLORS = ["#ec7a69", "#8fabe0", "#5fbcb0", "#dfae55", "#c48ab7"];
   var STEP = 4; /* points per stroke */
 
   function ring(cx, cy, height) {
     return function (t) { return [cx + cos(t), cy + sin(t), height(t)]; };
   }
 
-  /* Each knot: closed curves in space, one color per curve, and points per curve. */
+  /* Each knot: closed curves in space, one color per curve, and points per curve.
+     The height stays small, so the drawing has no cusps at any tilt that render() uses. */
   function knot(name, colors, n, curves) {
     var strands = curves.map(function (f) {
       var pts = [];
@@ -41,12 +46,12 @@
       ring(0.6, 0, function (t) { return -0.55 * sin(t); })
     ]),
     knot("trefoil", [GREEN], 240, [
-      function (t) { return [sin(t) + 2 * sin(2 * t), cos(t) - 2 * cos(2 * t), -1.3 * sin(3 * t)]; }
+      function (t) { return [sin(t) + 2 * sin(2 * t), cos(t) - 2 * cos(2 * t), -0.6 * sin(3 * t)]; }
     ]),
     knot("cinquefoil", [OCHRE], 320, [
       function (t) {
         var d = 2.8 + cos(5 * t);
-        return [d * cos(2 * t), d * sin(2 * t), -1.3 * sin(5 * t)];
+        return [d * cos(2 * t), d * sin(2 * t), -0.5 * sin(5 * t)];
       }
     ]),
     knot("borromean", [RED, OCHRE, BLUE], 160, [0, 1, 2].map(function (k) {
@@ -56,7 +61,7 @@
     knot("figure-eight", [PLUM], 280, [
       function (t) {
         var d = 2 + cos(2 * t);
-        return [d * cos(3 * t), d * sin(3 * t), 1.3 * sin(4 * t)];
+        return [d * cos(3 * t), d * sin(3 * t), 0.5 * sin(4 * t)];
       }
     ])
   ];
@@ -66,6 +71,7 @@
   var inner = !!canvas.getAttribute("data-first");
 
   function draw(shape, x, y, radius, tiltX, tiltY, spin, line) {
+    var colors = dark.matches ? DARK_COLORS : LIGHT_COLORS;
     var cx = cos(tiltX), sx = sin(tiltX), cy = cos(tiltY), sy = sin(tiltY), cz = cos(spin), sz = sin(spin);
     var strokes = [];
     shape.strands.forEach(function (pts, s) {
@@ -75,7 +81,7 @@
         return [x + radius * (cy * a + sy * d), y - radius * c, cy * d - sy * a];
       });
       for (var i = 0; i < flat.length; i += STEP) {
-        strokes.push({ pts: flat, from: i, z: flat[(i + STEP / 2) % flat.length][2], color: shape.colors[s] });
+        strokes.push({ pts: flat, from: i, z: flat[(i + STEP / 2) % flat.length][2], color: colors[shape.colors[s]] });
       }
     });
     /* From back to front: each stroke first clears a gap in what lies under it. The colored
@@ -173,6 +179,8 @@
   window.addEventListener("scroll", wake, { passive: true });
   window.addEventListener("resize", reset);
   window.addEventListener("load", reset);
-  if (still.addEventListener) still.addEventListener("change", reset);
+  [still, dark].forEach(function (query) {
+    if (query.addEventListener) query.addEventListener("change", reset);
+  });
   reset();
 })();
