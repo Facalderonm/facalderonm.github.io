@@ -1,0 +1,3 @@
+{%- comment -%} Background knots (assets/js/backdrop.js). "ornament" in the front matter sets the first knot. {%- endcomment -%}
+<canvas class="ed-backdrop"{% if page.ornament %} data-first="{{ page.ornament }}"{% endif %} aria-hidden="true"></canvas>
+<script defer src="{{ '/assets/js/backdrop.js' | relative_url | bust_file_cache }}"></script>

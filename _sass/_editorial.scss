@@ -251,12 +251,6 @@ footer.sticky-bottom a {
   margin: 0;
 }
 
-.ed-page-head__ornament {
-  width: 150px;
-  height: auto;
-  margin-bottom: 0.25rem;
-}
-
 /* Sections -------------------------------------------------------------------- */
 
 .ed-section {
@@ -407,6 +401,37 @@ footer.sticky-bottom a {
   margin: 0;
 }
 
+/* Background knots (assets/js/backdrop.js) ------------------------------------- */
+
+.ed-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  width: 100%;
+  height: 100vh;
+  height: 100lvh;
+  opacity: 0.16;
+  pointer-events: none;
+}
+
+@media (min-width: 1200px) {
+  .ed-backdrop {
+    opacity: 0.3;
+  }
+}
+
+@media (min-width: 1560px) {
+  .ed-backdrop {
+    opacity: 0.55;
+  }
+}
+
+@media print {
+  .ed-backdrop {
+    display: none;
+  }
+}
+
 /* Home: hero ------------------------------------------------------------------- */
 
 .ed-hero {
@@ -447,6 +472,7 @@ footer.sticky-bottom a {
   display: grid;
   place-items: center;
   margin: 0;
+  overflow: hidden; /* the ornament turns: its square box must not widen the page */
 }
 
 .ed-hero__ornament,
@@ -533,43 +559,38 @@ footer.sticky-bottom a {
 .ed-cards {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 2rem 1.5rem;
   border-top: 1px solid var(--ed-ink);
+  padding-top: 1.75rem;
   margin: 3.5rem 0;
 }
 
 .ed-card {
   display: block;
-  padding: 0 1.25rem 1.6rem;
-  border-left: 1px solid var(--ed-line);
   color: var(--ed-ink);
   text-decoration: none;
-}
-
-.ed-card:first-child {
-  border-left: none;
-  padding-left: 0;
 }
 
 .ed-card:hover {
   text-decoration: none;
 }
 
-.ed-card__art {
-  height: 170px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  padding: 1.25rem 0.5rem;
+.ed-card__photo {
+  overflow: hidden;
+  margin-bottom: 1rem;
 }
 
-.ed-card__art img {
-  max-height: 120px;
-  max-width: 100%;
-  transition: transform 0.25s ease;
+.ed-card__photo img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1;
+  object-fit: cover;
+  transition: transform 0.4s ease;
 }
 
-.ed-card:hover .ed-card__art img {
-  transform: rotate(-6deg) scale(1.04);
+.ed-card:hover .ed-card__photo img {
+  transform: scale(1.03);
 }
 
 .ed-card__head {
@@ -730,11 +751,6 @@ footer.sticky-bottom a {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
-  .ed-card:nth-child(3) {
-    border-left: none;
-    padding-left: 0;
-  }
-
   .ed-diagrams {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
@@ -757,10 +773,6 @@ footer.sticky-bottom a {
     grid-template-columns: minmax(0, 1fr);
   }
 
-  .ed-page-head__ornament {
-    display: none;
-  }
-
   .ed-item,
   .ed-news .ed-item {
     grid-template-columns: minmax(0, 1fr);
@@ -777,11 +789,8 @@ footer.sticky-bottom a {
     grid-template-columns: minmax(0, 1fr);
   }
 
-  .ed-card,
-  .ed-card:nth-child(3) {
-    border-left: none;
-    padding-left: 0;
-    border-bottom: 1px solid var(--ed-line);
+  .ed-card__photo img {
+    aspect-ratio: 16 / 10;
   }
 
   .navbar.navbar-light .navbar-nav .nav-item .nav-link {

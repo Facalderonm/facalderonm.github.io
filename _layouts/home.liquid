@@ -9,6 +9,7 @@ layout: default
 {%- else -%}
   {%- assign office = c.office -%}
 {%- endif -%}
+{%- include ed/backdrop.liquid %}
 <section class="ed-hero" aria-label="{{ page.title }}">
   <div class="ed-hero__text">
     <h1 class="ed-hero__name">{{ site.first_name }}<br>{{ site.last_name }}</h1>
@@ -52,7 +53,7 @@ layout: default
 <nav class="ed-cards" aria-label="{{ L.sections }}">
   {%- for card in page.cards %}
   <a class="ed-card" href="{{ card.url | relative_url }}">
-    <div class="ed-card__art"><img src="{{ card.image | prepend: '/assets/img/decor/' | relative_url }}" alt="" aria-hidden="true"></div>
+    <div class="ed-card__photo"><img src="{{ card.image | prepend: '/assets/img/photos/thumbs/' | relative_url }}" srcset="{{ card.image | prepend: '/assets/img/photos/thumbs/' | relative_url }} 520w, {{ card.image | prepend: '/assets/img/photos/' | relative_url }} 1200w" sizes="(max-width: 640px) 100vw, (max-width: 900px) 50vw, 260px" alt="" width="520" height="520" loading="lazy"></div>
     <div class="ed-card__head">
       <h2 class="ed-card__title">{{ card.title }}</h2>
       <span class="ed-card__num">[0{{ forloop.index }}]</span>
