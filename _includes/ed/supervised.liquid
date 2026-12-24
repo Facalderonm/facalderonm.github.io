@@ -1,0 +1,15 @@
+{%- assign lang = page.lang | default: 'en' -%}
+{%- assign L = site.data.i18n[lang] -%}
+<ol class="ed-list">
+  {%- for t in site.data.supervised %}
+  {%- if lang == 'es' %}{% assign degree = t.degree_es | default: t.degree %}{% else %}{% assign degree = t.degree %}{% endif %}
+  <li class="ed-item">
+    <span class="ed-item__when">[{{ t.year }}]</span>
+    <div>
+      <p class="ed-item__title">{{ t.title }}{% if t.translation and lang != 'es' %} <span class="ed-item__kind">({{ t.translation }})</span>{% endif %}</p>
+      <p class="ed-item__meta">{% for s in t.students %}<b>{{ s }}</b>{% unless forloop.last %} {{ L.and_word }} {% endunless %}{% endfor %} · {{ degree }}, {{ t.institution }} · {{ L.supervised_role }}{% for a in t.coadvisors %}{% if lang == 'es' %}{% assign role = a.role_es | default: a.role %}{% assign a_url = a.url_es | default: a.url %}{% else %}{% assign role = a.role %}{% assign a_url = a.url %}{% endif %}; {{ role }}: <a href="{{ a_url }}">{{ a.name }}</a>{% endfor %}</p>
+    </div>
+    <span class="ed-item__links"><a href="{{ t.url }}">{{ L.labels.Document | default: 'Document' }}</a></span>
+  </li>
+  {%- endfor %}
+</ol>

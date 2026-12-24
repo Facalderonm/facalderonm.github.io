@@ -1,0 +1,31 @@
+# Theses supervised by the author, newest first. Only defended and approved works that are public
+# in the repository of the university (author, 2026-12-24). The names are the ones of that record.
+# The role of the author is "Director", as in the system of the university (author, 2026-12-24).
+- year: 2026
+  title: Práctica docente con futuros docentes de matemáticas del curso Seminario de Práctica
+  translation: teaching practice with prospective mathematics teachers in the Practice Seminar course
+  students: [Doris Isabel Amaris Pérez, Karol Liliana Rojas Olarte]
+  degree: Bachelor's degree in Mathematics Education
+  degree_es: Licenciatura en Matemáticas
+  institution: Universidad Industrial de Santander
+  coadvisors:
+    - role: co-advisor
+      role_es: codirectora
+      name: Jenny Patricia Acevedo Rincón
+      url: https://profesores.uis.edu.co/en/school-mathematics/jenny-patricia-acevedo-rincon-en/index.html
+      url_es: https://profesores.uis.edu.co/escuela-matematicas/jenny-patricia-acevedo-rincon-es/index.html
+  url: https://noesis.uis.edu.co/handle/20.500.14071/49055
+- year: 2026
+  title: Círculos matemáticos para estudiantes de 9º a 11º. Propuesta de trabajo desde el Modelo 5E
+  translation: "mathematical circles for students in grades 9 to 11: a proposal based on the 5E model"
+  students: [Camila Andrea Rojas Morales, Wilder Albino Moreno]
+  degree: Bachelor's degree in Mathematics Education
+  degree_es: Licenciatura en Matemáticas
+  institution: Universidad Industrial de Santander
+  coadvisors:
+    - role: co-advisor
+      role_es: codirectora
+      name: Jenny Patricia Acevedo Rincón
+      url: https://profesores.uis.edu.co/en/school-mathematics/jenny-patricia-acevedo-rincon-en/index.html
+      url_es: https://profesores.uis.edu.co/escuela-matematicas/jenny-patricia-acevedo-rincon-es/index.html
+  url: https://noesis.uis.edu.co/handle/20.500.14071/48936

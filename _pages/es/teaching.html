@@ -8,8 +8,13 @@ nav: true
 nav_order: 3
 heading: Docencia
 scene: blackboard
-description: Cursos de Fabio Calderón en la Universidad Industrial de Santander, la Universidad de los Andes, la Universidad ECCI y la Universidad Nacional de Colombia.
+description: Cursos de Fabio Calderón en la Universidad Industrial de Santander, la Universidad de los Andes, la Universidad ECCI y la Universidad Nacional de Colombia, y trabajos de grado que ha dirigido.
 lede: >-
-  Cursos que he dictado, por institución.
+  Cursos que he dictado, por institución, y <a href="#supervised">trabajos de grado que he dirigido</a>.
 ---
 {% include ed/teaching.liquid %}
+
+<section class="ed-section" id="supervised">
+  <h2 class="ed-section-title"><span class="ed-num">0{{ site.data.teaching | size | plus: 1 }}</span>Trabajos de grado dirigidos</h2>
+  {% include ed/supervised.liquid %}
+</section>

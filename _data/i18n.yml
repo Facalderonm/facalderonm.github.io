@@ -19,6 +19,7 @@ en:
   joint_with: Joint with
   with_word: With
   and_word: and
+  supervised_role: Advisor
   virtual: Virtual
   in_person: In person
   speaker: Speaker
@@ -85,6 +86,7 @@ es:
   joint_with: Con
   with_word: Con
   and_word: "y"
+  supervised_role: Director
   virtual: Virtual
   in_person: Presencial
   speaker: Ponente

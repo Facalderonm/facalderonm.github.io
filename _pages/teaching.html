@@ -8,8 +8,14 @@ nav: true
 nav_order: 3
 heading: Teaching
 scene: blackboard
-description: Courses taught by Fabio Calderón at Universidad Industrial de Santander, Universidad de los Andes, Universidad ECCI and Universidad Nacional de Colombia.
-lede: Courses I have taught, by institution.
+description: Courses taught by Fabio Calderón at Universidad Industrial de Santander, Universidad de los Andes, Universidad ECCI and Universidad Nacional de Colombia, and theses he has supervised.
+lede: >-
+  Courses I have taught, by institution, and <a href="#supervised">theses I have supervised</a>.
 note: Course names are in Spanish, the language of instruction.
 ---
 {% include ed/teaching.liquid %}
+
+<section class="ed-section" id="supervised">
+  <h2 class="ed-section-title"><span class="ed-num">0{{ site.data.teaching | size | plus: 1 }}</span>Supervised undergraduate theses</h2>
+  {% include ed/supervised.liquid %}
+</section>
