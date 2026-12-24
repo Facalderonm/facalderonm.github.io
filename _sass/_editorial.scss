@@ -906,6 +906,27 @@ footer.sticky-bottom a {
   white-space: nowrap;
 }
 
+/* The link looks like the caption until the pointer or the focus is on it. */
+.ed-mosaic.ed-mosaic--captioned figcaption {
+  pointer-events: auto;
+}
+
+.ed-mosaic--captioned figcaption a {
+  color: inherit;
+  font-weight: inherit;
+  text-decoration: underline;
+  text-decoration-color: var(--ed-line);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.25em;
+  border: 0;
+}
+
+.ed-mosaic--captioned figcaption a:hover,
+.ed-mosaic--captioned figcaption a:focus-visible {
+  color: var(--ed-accent);
+  text-decoration-color: currentColor;
+}
+
 .ed-mosaic--captioned figcaption strong {
   display: block;
   color: var(--ed-ink);

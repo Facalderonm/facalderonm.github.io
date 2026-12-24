@@ -1,4 +1,4 @@
 {%- comment -%} Caption under a photo: event, place and date. Parameters: p (photo), lang. {%- endcomment -%}
 {%- if include.p.event -%}
-<figcaption><strong>{{ include.p.event }}</strong> {{ include.p.place }} · <span>{% if include.lang == 'es' %}{{ include.p.date_es }}{% else %}{{ include.p.date }}{% endif %}</span></figcaption>
+<figcaption><strong>{% if include.p.url %}<a href="{{ include.p.url }}">{{ include.p.event }}</a>{% else %}{{ include.p.event }}{% endif %}</strong> {{ include.p.place }} · <span>{% if include.lang == 'es' %}{{ include.p.date_es }}{% else %}{{ include.p.date }}{% endif %}</span></figcaption>
 {%- endif -%}

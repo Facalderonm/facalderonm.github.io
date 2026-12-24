@@ -57,7 +57,7 @@
   talk: true
 - number: 7
   year: '2025'
-  event: II Encuentro de Matemáticas y Ciencias de La Computación
+  event: II Encuentro de Matemáticas y Ciencias de la Computación
   event_url: https://ciencias.bogota.unal.edu.co/eventos/encuentro-de-matematicas-y-ciencias-de-la-computacion/
   institution: Universidad Nacional de Colombia
   country: Colombia
@@ -76,7 +76,7 @@
 - number: 9
   year: '2025'
   event: Seminario del Grupo de Investigación ALCOM
-  event_url: https://uis.edu.co/fc-gruinv-alcom-es/
+  event_url: https://investigacion.uis.edu.co/grupos-de-investigacion/algebra-y-combinatoria-alcom/index.html
   institution: Universidad Industrial de Santander
   country: Colombia
   date: 2025-2
@@ -94,7 +94,7 @@
 - number: 11
   year: '2025'
   event: Seminario del Grupo de Investigación ALCOM
-  event_url: https://uis.edu.co/fc-gruinv-alcom-es/
+  event_url: https://investigacion.uis.edu.co/grupos-de-investigacion/algebra-y-combinatoria-alcom/index.html
   institution: Universidad Industrial de Santander
   country: Colombia
   date: 2025-1

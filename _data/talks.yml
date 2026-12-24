@@ -47,6 +47,7 @@
   material_url: /assets/pdf/talks/2026-seminario-topologia-heinz-hopf.pdf
 - number: 5
   year: '2025'
+  kind: Minicourse
   title: 'Acciones parciales y simetrías cuánticas: de grupos a categorías monoidales'
   event: XIII Simposio Nororiental de Matemáticas
   event_url: https://eventos.uis.edu.co/simposio-nororiental-de-matematicas/
@@ -59,7 +60,7 @@
 - number: 6
   year: '2025'
   title: Simetrías cuánticas
-  event: II Encuentro de Matemáticas y Ciencias de La Computación
+  event: II Encuentro de Matemáticas y Ciencias de la Computación
   event_url: https://ciencias.bogota.unal.edu.co/eventos/encuentro-de-matematicas-y-ciencias-de-la-computacion/
   institution: Universidad Nacional de Colombia
   country: Colombia
@@ -82,7 +83,7 @@
   year: '2025'
   title: 'Entre cuerdas: El cálculo gráfico de las categorías'
   event: Seminario del Grupo de Investigación ALCOM
-  event_url: https://uis.edu.co/fc-gruinv-alcom-es/
+  event_url: https://investigacion.uis.edu.co/grupos-de-investigacion/algebra-y-combinatoria-alcom/index.html
   institution: Universidad Industrial de Santander
   country: Colombia
   date: 30 Sep, 2025
@@ -104,7 +105,7 @@
   year: '2025'
   title: Simetrías cuánticas
   event: Seminario del Grupo de Investigación ALCOM
-  event_url: https://uis.edu.co/fc-gruinv-alcom-es/
+  event_url: https://investigacion.uis.edu.co/grupos-de-investigacion/algebra-y-combinatoria-alcom/index.html
   institution: Universidad Industrial de Santander
   country: Colombia
   date: 11 Feb, 2025

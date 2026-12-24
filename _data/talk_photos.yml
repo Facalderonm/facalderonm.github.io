@@ -2,6 +2,7 @@
 # Photos chosen by the author on 2026-12-23. The files have no location data.
 - image: 2026-altencoa11-talk.jpg
   event: ALTENCOA11
+  url: https://www.udenar.edu.co/altencoa-11-2026/
   place: Universidad de Nariño
   date: October 2026
   date_es: octubre de 2026
@@ -9,6 +10,7 @@
   alt_es: Fabio Calderón durante una charla sobre acciones parciales de Hopf
 - image: 2026-altencoa11-group.jpg
   event: ALTENCOA11
+  url: https://www.udenar.edu.co/altencoa-11-2026/
   place: Universidad de Nariño
   date: October 2026
   date_es: octubre de 2026
@@ -16,6 +18,7 @@
   alt_es: Participantes de ALTENCOA11 en la entrada de la Universidad de Nariño
 - image: 2025-xiii-simposio-minicourse.jpg
   event: XIII Simposio Nororiental de Matemáticas
+  url: https://eventos.uis.edu.co/simposio-nororiental-de-matematicas/
   place: Universidad Industrial de Santander
   date: December 2025
   date_es: diciembre de 2025

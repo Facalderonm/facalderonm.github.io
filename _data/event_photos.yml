@@ -2,6 +2,7 @@
 - image: 2025-group.jpg
   size: [1000, 563]
   event: XIII Simposio Nororiental de Matemáticas
+  url: https://eventos.uis.edu.co/simposio-nororiental-de-matematicas/
   place: Universidad Industrial de Santander
   date: December 2025
   date_es: diciembre de 2025
@@ -9,5 +10,10 @@
   alt_es: Foto de grupo en un salón al final de un cursillo
 - image: 2026-colleagues.jpg
   size: [723, 964]
+  event: Cuarenta Años del Doctorado en Matemáticas
+  url: https://ciencias.bogota.unal.edu.co/noticia/departamento-de-matematicas-40-anos-del-doctorado-de-matematicas/
+  place: Universidad Nacional de Colombia
+  date: December 2026
+  date_es: diciembre de 2026
   alt: Fabio Calderón with three colleagues
   alt_es: Fabio Calderón con tres colegas
