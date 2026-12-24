@@ -1,7 +1,8 @@
 /* Background string diagrams of the Research page.
    Five diagrams of the theory of Hopf algebras, read from top to bottom: bialgebra, antipode,
    Frobenius ladder, partial action and Yang-Baxter. They change shape while the visitor
-   scrolls, always through isotopies or identities. The scene is a pure function of scroll:
+   scrolls, always through isotopies or identities. One color stands for one object: a diagram
+   in a single Hopf algebra has a single color. The scene is a pure function of scroll:
    backdrop.js calls render() and sets the size, the palette and the opacity. */
 (function () {
   var N = 26;            // samples per Bezier piece
@@ -98,11 +99,11 @@
     var K = 46, O = 64 - 12 * a;
     var A = curve([-d, y1, -d + K, y1, -vx, yc - vy, 0, yc, vx, yc + vy, d - K, y2, d, y2]);
     var B = curve([d, y1, d - K, y1, vx, yc - vy, 0, yc, -vx, yc + vy, -d + K, y2, -d, y2]);
-    ink(drop(-60, -300, -d, y1), k[0]); ink(drop(60, -300, d, y1), k[1]);
+    ink(drop(-60, -300, -d, y1), k[0]); ink(drop(60, -300, d, y1), k[0]);
     ink(curve([-d, y1, -d - O, y1, -d - O, y2, -d, y2]), k[0]);
-    ink(curve([d, y1, d + O, y1, d + O, y2, d, y2]), k[1]);
-    ink(B, k[1]); over(A, k[0], [B]);
-    ink(drop(-d, y2, -60, 300), k[2]); ink(drop(d, y2, 60, 300), k[3]);
+    ink(curve([d, y1, d + O, y1, d + O, y2, d, y2]), k[0]);
+    ink(B, k[0]); over(A, k[0], [B]);
+    ink(drop(-d, y2, -60, 300), k[0]); ink(drop(d, y2, 60, 300), k[0]);
   }
 
   // Antipode: x1 S(x2) x3. The feet of the middle string slide over the top and the bottom.
@@ -111,14 +112,15 @@
     var loop = curve([0, -h, w * q, -h, w, -h * q, w, 0, w, h * q, w * q, h, 0, h,
       -w * q, h, -w, h * q, -w, 0, -w, -h * q, -w * q, -h, 0, -h]);
     var u = 0.15 * sin(t), P = at(loop, u < 0 ? 1 + u : u), Q = at(loop, 0.5 + 0.15 * sin(t + 0.9)), M, s;
-    ink(loop, k[0], 0, 0.5); ink(loop, k[1], 0.5, 1);
+    ink(loop, k[0]);
     M = curve([P.x, P.y, P.x - P.ty * H, P.y + P.tx * H, Q.x - Q.ty * H, Q.y + Q.tx * H, Q.x, Q.y]);
     s = 0.5 + 0.2 * sin(t + 2.2);
-    ink(M, k[2], 0, s); ink(M, k[3], s, 1); ring(at(M, s), k[3]);
-    ink(drop(0, -300, 0, -h), k[4]); ink(drop(0, h, 0, 300), k[4]);
+    ink(M, k[0]); ring(at(M, s), k[0]);
+    ink(drop(0, -300, 0, -h), k[0]); ink(drop(0, h, 0, 300), k[0]);
   }
 
   // Frobenius ladder: each bridge tilts from one side of the identity to the other.
+  // Three modules, and two algebras that act on them through the bridges.
   function frobenius(t, k) {
     var i, S = [], b = 14 * sin(t + 0.5);
     for (i = -1; i < 2; i++) S.push(curve([i * 80, -300, i * 80, -200, i * (108 + b), -120, i * (108 + b), 0,
@@ -134,6 +136,7 @@
   }
 
   // Partial action: h.(k.a) = (h1.1)(h2 k.a). The unit starts inside the arch of h.
+  // One color for the Hopf algebra and one for the algebra.
   function partial(t, k) {
     var a = sin(t), y1 = -165 + 16 * sin(t + 1), w = 52 + 9 * a, hx = -78, ux = -70, uy = -78 + 28 * sin(t + 2.4);
     var my = -30 + 30 * sin(t + 0.3), mx = 24, ax = 122, f2 = 66 + 40 * sin(t + 2.2), yb = 190 + 14 * a;
@@ -143,32 +146,34 @@
       hx - w, y1 + 0.82 * v1, F.x - F.ty * 45, F.y + F.tx * 45, F.x, F.y]), k[0]);
     ink(curve([hx, y1, hx + w * 0.7, y1, mx - 38, y1 + 0.2 * v2, mx - 38, y1 + 0.58 * v2,
       mx - 38, y1 + 0.84 * v2, mx - 24, my, mx, my]), k[0]);
-    ink(curve([42, -300, 42, -210, 64, my - 120, 64, my - 45, 64, my - 20, mx + 22, my, mx, my]), k[1]);
-    ink(curve([mx, my, mx, my + 50, ax - 60, f2, ax, f2]), k[2]);
-    ink(one, k[3]); dot(ux, uy, k[3]);
-    ink(curve([112, -300, 112, -190, ax, -110, ax, f2, ax, f2 + 0.6 * (yb - f2), 84, yb, 26, yb]), k[3]);
-    ink(drop(26, yb, 26, 300), k[3]);
+    ink(curve([42, -300, 42, -210, 64, my - 120, 64, my - 45, 64, my - 20, mx + 22, my, mx, my]), k[0]);
+    ink(curve([mx, my, mx, my + 50, ax - 60, f2, ax, f2]), k[0]);
+    ink(one, k[1]); dot(ux, uy, k[1]);
+    ink(curve([112, -300, 112, -190, ax, -110, ax, f2, ax, f2 + 0.6 * (yb - f2), 84, yb, 26, yb]), k[1]);
+    ink(drop(26, yb, 26, 300), k[1]);
   }
 
-  // Yang-Baxter: the middle string slides behind the crossing of the other two.
+  // Yang-Baxter: the middle string slides through the crossing of the other two, over one and
+  // under the other. The three crossings have the same sign.
   function yangBaxter(t, k) {
     var B = 104 * sin(t), yc = 30 * sin(t + 1.3), th = 0.75 + 0.14 * sin(t + 0.6), h = 78, vx = h * sin(th), vy = h * Math.cos(th);
     var A = curve([-96, -300, -96, -190, -vx, yc - vy, 0, yc, vx, yc + vy, 96, 190, 96, 300]);
     var D = curve([96, -300, 96, -190, vx, yc - vy, 0, yc, -vx, yc + vy, -96, 190, -96, 300]);
     var M = curve([0, -300, 0, -190, B, yc - 130, B, yc, B, yc + 130, 0, 190, 0, 300]);
-    var s1 = cross(M, D), s2 = cross(M, A), e = 14 / M.L;
+    var s1 = cross(D, M), s2 = cross(D, A), e = 14 / D.L;
     var r = Math.sqrt((s1 - s2) * (s1 - s2) + e * e) / 2, mid = (s1 + s2) / 2; // smooth when s1 passes s2
-    var f = Math.max(0, Math.min(1, (2 * r * M.L - 34) / 60)), half = r * f * f * (3 - 2 * f);
-    var c = r + (1 - f) * 9 / M.L; // close crossings share one gap
-    ink(M, k[2], 0, mid - c); ink(M, k[2], mid + c, 1);
+    var f = Math.max(0, Math.min(1, (2 * r * D.L - 34) / 60)), half = r * f * f * (3 - 2 * f);
+    var c = r + (1 - f) * 9 / D.L; // close crossings share one gap
+    ink(D, k[1], 0, mid - c); ink(D, k[1], mid + c, 1);
     g.lineCap = "butt";
-    if (half > 0) ink(M, k[2], mid - half, mid + half); // the piece between two close crossings fades to nothing
+    if (half > 0) ink(D, k[1], mid - half, mid + half); // the piece between two close crossings fades to nothing
     g.lineCap = "round";
-    over(D, k[1], [M]); over(A, k[0], [M, D]);
+    over(M, k[2], [D]); over(A, k[0], [D, M]);
   }
 
-  var LEFT = [[bialgebra, [0, 1, 3, 2]], [partial, [2, 3, 4, 1]], [yangBaxter, [4, 0, 2]], [antipode, [1, 2, 0, 3, 1]], [frobenius, [3, 4, 1, 0, 2]]];
-  var RIGHT = [[antipode, [3, 1, 2, 0, 3]], [frobenius, [1, 2, 0, 3, 4]], [bialgebra, [2, 4, 0, 1]], [partial, [0, 4, 3, 1]], [yangBaxter, [1, 3, 4]]];
+  // Colors: 0 red, 1 blue, 2 green, 3 ochre, 4 plum.
+  var LEFT = [[bialgebra, [0]], [partial, [2, 1]], [yangBaxter, [4, 0, 2]], [antipode, [3]], [frobenius, [1, 2, 4, 3, 0]]];
+  var RIGHT = [[antipode, [1]], [frobenius, [4, 2, 0, 3, 1]], [bialgebra, [2]], [partial, [4, 3]], [yangBaxter, [1, 3, 0]]];
 
   function column(view, scroll, list, side, speed, start, free) {
     var H = view.wide ? view.height : 800; // phones change the height while they scroll
