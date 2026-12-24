@@ -6,14 +6,11 @@ layout: default
 {%- assign L = site.data.i18n[lang] -%}
 {%- if lang == 'es' -%}
   {%- assign office = c.office_es | default: c.office -%}
-  {%- assign hours = c.office_hours_es | default: c.office_hours -%}
 {%- else -%}
   {%- assign office = c.office -%}
-  {%- assign hours = c.office_hours -%}
 {%- endif -%}
 <section class="ed-hero" aria-label="{{ page.title }}">
   <div class="ed-hero__text">
-    <p class="ed-kicker">[ {{ L.kicker_home }} ]</p>
     <h1 class="ed-hero__name">{{ site.first_name }}<br>{{ site.last_name }}</h1>
     <p class="ed-hero__role">{{ page.role }}</p>
     <p class="ed-hero__intro">{{ page.intro }}</p>
@@ -42,13 +39,11 @@ layout: default
       <dd>{{ c.phone }}</dd>
       <dt>{{ L.office }}</dt>
       <dd>{{ office }}<br>{{ c.institution }}</dd>
-      <dt>{{ L.office_hours }}</dt>
-      <dd>{{ hours | join: '<br>' }}</dd>
     </dl>
     <p class="ed-kicker">[ {{ L.profiles }} ]</p>
     <ul class="ed-links">
       {%- for p in c.profiles %}
-      <li><a href="{{ p.url }}">{% if lang == 'es' and p.label_es %}{{ p.label_es }}{% else %}{{ p.label }}{% endif %}</a></li>
+      <li><a href="{% if lang == 'es' and p.url_es %}{{ p.url_es }}{% else %}{{ p.url }}{% endif %}">{% if lang == 'es' and p.label_es %}{{ p.label_es }}{% else %}{{ p.label }}{% endif %}</a></li>
       {%- endfor %}
     </ul>
   </aside>

@@ -4,7 +4,6 @@ en:
   switch_label: ES
   switch_title: Ver esta página en español
   toggle_nav: Toggle navigation
-  kicker_home: Mathematics
   about: About
   contact: Contact
   profiles: Profiles
@@ -13,7 +12,6 @@ en:
   email: EMAIL
   phone: PHONE
   office: OFFICE
-  office_hours: OFFICE HOURS
   cv_button: Curriculum vitae
   open_pdf: Open the PDF
   broken_note: >-
@@ -70,7 +68,6 @@ es:
   switch_label: EN
   switch_title: View this page in English
   toggle_nav: Abrir o cerrar el menú
-  kicker_home: Matemáticas
   about: Perfil
   contact: Contacto
   profiles: Perfiles
@@ -79,7 +76,6 @@ es:
   email: CORREO
   phone: TELÉFONO
   office: OFICINA
-  office_hours: HORARIO DE ATENCIÓN
   cv_button: Hoja de vida
   open_pdf: Abrir el PDF
   broken_note: >-
